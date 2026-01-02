@@ -1,0 +1,22 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+
+# Editor / temp files
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+
+# Obsidian per-window UI state (churns constantly, not shared config)
+.obsidian/workspace.json
+
+# Plugin credentials — readwise-official stores a live API token in plain text
+.obsidian/plugins/readwise-official/data.json
+
+# Knowledge corpus — local to each machine, promoted to the beeblebrox hub
+# rather than synced through this repo
+brain/
