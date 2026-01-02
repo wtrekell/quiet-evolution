@@ -20,3 +20,9 @@ Icon?
 # Knowledge corpus — local to each machine, promoted to the beeblebrox hub
 # rather than synced through this repo
 brain/
+
+# Node toolchain — Prettier
+node_modules/
+
+# Vale style packages — synced from Packages in .vale.ini, not committed
+styles/

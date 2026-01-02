@@ -1,0 +1,8 @@
+{
+  "printWidth": 120,
+  "proseWrap": "never",
+  "singleQuote": true,
+  "jsxSingleQuote": true,
+  "semi": true,
+  "bracketSpacing": false
+}
