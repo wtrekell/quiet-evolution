@@ -16,6 +16,8 @@ Formats and Functions
 
 Documenting Global Festivities
 
+![Formats and Functions](./07-i0-formats-and-functions.png)
+
 Image created with [Flux.1 dev](https://github.com/black-forest-labs/flux) and [VTracer](https://github.com/visioncortex/vtracer)
 
 ## Preface

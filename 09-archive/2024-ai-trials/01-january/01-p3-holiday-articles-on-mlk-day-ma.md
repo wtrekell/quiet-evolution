@@ -16,6 +16,8 @@ January 3 of 4: Holiday Articles on MLK Day, Makar Sankranti, and the 1952 Egypt
 
 Historian Roles on History
 
+![January 3 of 4: Holiday Articles on MLK Day, Makar Sankranti, and the 1952 Egyptian Revolution](./01-p3-holiday-articles-on-mlk-day-ma.png)
+
 Image created with [Flux.1 dev](https://github.com/black-forest-labs/flux) and [VTracer](https://github.com/visioncortex/vtracer)
 
 ## Preface

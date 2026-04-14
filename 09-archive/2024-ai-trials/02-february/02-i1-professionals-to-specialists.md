@@ -16,6 +16,8 @@ Professionals to Specialists
 
 Documenting Global Festivities
 
+![Professionals to Specialists](./02-i1-professionals-to-specialists.png)
+
 Image created with [Flux.1 dev](https://github.com/black-forest-labs/flux) and [VTracer](https://github.com/visioncortex/vtracer)
 
 ## Preface

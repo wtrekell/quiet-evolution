@@ -16,8 +16,7 @@ status: published
 
 A Demonstration From Research to Draft
 
-![Person in a red jacket stands before a large red machine embedded in a wall, displaying numeric codes inside a deep screen tunnel.](./250603-see-markup-languages-work-together.png)
-*Created with Midjourney v7 and Figma*
+![Person in a red jacket stands before a large red machine embedded in a wall, displaying numeric codes inside a deep screen tunnel.](./250603-see-markup-languages-work-together.png) _Created with Midjourney v7 and Figma_
 
 Structure makes a measurable difference in AI responses. I've simplified these prompts so you can test them yourself and see how markup languages change the quality of what you get back. These aren't prompts I'd actually use in practice. They're here to show how a complex workflow might function using **XML for data mining** → **JSON for data refinement** → **Markdown for draft creation**.
 
@@ -28,13 +27,13 @@ Here's a basic XML prompt to conduct research for this article:
 ```text
 <research_workflow>
   <objective>Gather comprehensive data for blog post about markup languages in AI prompting</objective>
- 
+
   <step number="1">
     <action>Research current markup language usage in AI</action>
     <focus>Practical applications, not theoretical concepts</focus>
     <output>List of 8-10 real use cases with specific examples</output>
   </step>
- 
+
   <step number="2">
     <action>Identify key benefits and challenges</action>
     <requirements>
@@ -44,7 +43,7 @@ Here's a basic XML prompt to conduct research for this article:
     </requirements>
     <output>Structured comparison of advantages vs obstacles</output>
   </step>
- 
+
   <step number="3">
     <action>Collect implementation examples</action>
     <criteria>
@@ -58,13 +57,13 @@ Here's a basic XML prompt to conduct research for this article:
       <item>Troubleshooting guidance</item>
     </output>
   </step>
- 
+
   <step number="4">
     <action>Synthesize decision framework</action>
     <focus>When to choose which format and why</focus>
     <output>Clear decision tree with practical criteria</output>
   </step>
-</research_workflow>    
+</research_workflow>
 ```
 
 This XML structure organizes the AI's thinking through explicit tags that prevent mixing up requirements with examples. Some models might start writing the blog post mentioned in the objective instead of doing research. That's fine since the structure still gives you consistent, organized output to work with.
@@ -134,26 +133,32 @@ Replace "**PASTE YOUR REFINED JSON OUTPUT FROM STEP 2 HERE**" with your refined 
 # Article Creation Task
 
 ## Source Material
+
 PASTE YOUR REFINED JSON OUTPUT FROM STEP 2 HERE
 
 ## Objective
+
 Transform the research insights above into a compelling blog post about markup languages for AI prompting
 
 ## Content Constraints
+
 - Focus on web-based AI interfaces only
 - Exclude CLI tools, API implementations, or technical setup
 - Target consumer AI tools (ChatGPT, Claude, Gemini, etc.)
 
 ## Target Audience
+
 UX designers with 2-5 years experience who are curious about AI integration
 
 ## Article Requirements
+
 - **Length**: 1,200-1,500 words
 - **Tone**: Practical educator sharing real experience
 - **Structure**: Problem → Solution → Implementation → Next Steps
 - **Examples**: Include specific code snippets and real scenarios
 
 ## Required Sections
+
 1. **Hook**: Open with a relatable problem scenario
 2. **Context**: Why markup matters for AI communication
 3. **Comparison**: When to use XML vs JSON vs Markdown
@@ -162,12 +167,14 @@ UX designers with 2-5 years experience who are curious about AI integration
 6. **Next Steps**: Actionable recommendations for readers
 
 ## Success Criteria
+
 - Readers can immediately apply one technique after reading
 - Decision framework helps them choose the right approach
 - Examples are copy-pasteable and immediately useful
 - Tone remains encouraging and practical throughout
 
 ## Output Format
+
 Complete draft article ready for human editing and fact-checking
 ```
 
@@ -206,6 +213,6 @@ The beauty of this workflow is its flexibility. Replace the markup research topi
 - Team process improvements- Markdown/JSON for structured proposals
 - Design system guidelines- Markdown/JSON for comprehensive documentation
 
-*This is structured prompting in practice. What will you write about next?*
+_This is structured prompting in practice. What will you write about next?_
 
 ~ William

@@ -16,6 +16,8 @@ February 3 of 8: Daily-Observances Template for the Spring Festival
 
 Professionals to Specialists
 
+![February 3 of 8: Daily-Observances Template for the Spring Festival](./02-p3-daily-observances-template-fo.png)
+
 Image created with [Flux.1 dev](https://github.com/black-forest-labs/flux) and [VTracer](https://github.com/visioncortex/vtracer)
 
 ## Preface

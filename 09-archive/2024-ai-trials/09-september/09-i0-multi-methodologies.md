@@ -16,6 +16,8 @@ Multi Methodologies
 
 Documenting Global Festivities
 
+![Multi Methodologies](./09-i0-multi-methodologies.png)
+
 Image created with [Flux.1 dev](https://github.com/black-forest-labs/flux) and [VTracer](https://github.com/visioncortex/vtracer)
 
 ## Preface

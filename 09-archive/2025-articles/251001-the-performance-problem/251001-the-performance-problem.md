@@ -14,8 +14,7 @@ status: published
 
 # The Performance Problem
 
-![A blue humanoid robot stands against a purple wall covered with charts and graphs, symbolizing AI transparency and data analysis.](./251001-the-performance-problem.png)
-*Artwork created with Midjourney v7, Pixelmator Pro, and Figma*
+![A blue humanoid robot stands against a purple wall covered with charts and graphs, symbolizing AI transparency and data analysis.](./251001-the-performance-problem.png) _Artwork created with Midjourney v7, Pixelmator Pro, and Figma_
 
 ## When AI Pretends to Think
 

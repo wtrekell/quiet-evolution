@@ -16,6 +16,8 @@ August 1 of 3: Orchestrating Workflows With Claude
 
 Thought Chains
 
+![August 1 of 3: Orchestrating Workflows With Claude](./08-p1-orchestrating-workflows-with-c.png)
+
 Image created with [Flux.1 dev](https://github.com/black-forest-labs/flux) and [VTracer](https://github.com/visioncortex/vtracer)
 
 ## Preface
@@ -156,19 +158,19 @@ I'll now review each section to ensure the word counts are within the specified 
 1. Introduction:
 
 1. Hook: 51 words (within 50-75 range)
-2. Body: 129 words (within 125-200 range)
+1. Body: 129 words (within 125-200 range)
 
 1. Historical and Cultural Background:
 
 1. Body: 184 words (within 175-225 range)
-2. Modern Practices and Traditions:
+1. Modern Practices and Traditions:
 
 1. Body: 187 words (within 175-225 range)
-2. Comparisons: 127 words (within 125-175 range)
-3. Global Perspectives:
+1. Comparisons: 127 words (within 125-175 range)
+1. Global Perspectives:
 
 1. Body: 220 words (within 175-225 range)
-4. Conclusion:
+1. Conclusion:
 
 1. Body: 129 words (within 100-130 range)
 
@@ -177,18 +179,18 @@ All sections are within the specified word count ranges.
 1. Introduction
 
 1. Hook - Actual count is 49
-2. Body - Actual count is 90
-2. Historical and Cultural Background:
+1. Body - Actual count is 90
+1. Historical and Cultural Background:
 
 1. Actual count is 149
-3. Modern Practices and Traditions:
+1. Modern Practices and Traditions:
 
 1. Body - Actual count is 137
-2. Comparisons - Actual count is 78
-4. Global Perspectives:
+1. Comparisons - Actual count is 78
+1. Global Perspectives:
 
 1. Actual word count is 211
-5. Conclusion
+1. Conclusion
 
 1. Actual word count is 186
 

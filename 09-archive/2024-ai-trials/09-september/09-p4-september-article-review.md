@@ -16,6 +16,8 @@ September 4 of 4: September Article Review
 
 Multi Methodologies
 
+![September 4 of 4: September Article Review](./09-p4-september-article-review.png)
+
 Image created with [Flux.1 dev](https://github.com/black-forest-labs/flux) and [VTracer](https://github.com/visioncortex/vtracer)
 
 ## Preface
@@ -140,8 +142,6 @@ The tools behind the articles. No affiliations.
 - <u>Type.ai</u> `*`: Text editor
 
 Paid items indicated by `*`
-
-
 
 ### Template Comparison
 

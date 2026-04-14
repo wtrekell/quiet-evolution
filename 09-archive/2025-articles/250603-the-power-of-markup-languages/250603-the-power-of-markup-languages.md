@@ -16,8 +16,7 @@ status: published
 
 Speaking AI's Language Through Structured Formatting
 
-![A child in a red coat stands in front of a large, vintage, pink machine with a screen displaying a grid of glowing numbers. The background is a smooth gradient of teal, and oversized ampersand symbols frame the scene on both sides.](./250603-the-power-of-markup-languages.png)
-*Created with Midjourney v7, Pixelmator Pro, & Figma*
+![A child in a red coat stands in front of a large, vintage, pink machine with a screen displaying a grid of glowing numbers. The background is a smooth gradient of teal, and oversized ampersand symbols frame the scene on both sides.](./250603-the-power-of-markup-languages.png) _Created with Midjourney v7, Pixelmator Pro, & Figma_
 
 > TL;DR:AI benefits significantly from structured input rather than walls of text. Use Markdown for most cases (lightweight, readable), JSON when you need precise data types, and XML for complex multi-step processes when everything else fails. Structure improves clarity and consistency in AI collaboration.
 
@@ -33,10 +32,12 @@ Markdown consistently reduces frustrating moments when AI fixates on irrelevant 
 
 ```markdown
 # Main Heading
-## Secondary Heading 
+
+## Secondary Heading
+
 ### Smaller Heading
 
-**Bold text** and *italic text*
+**Bold text** and _italic text_
 
 - Bulleted list item
 - Another list item
@@ -71,7 +72,7 @@ When precision matters more than readability, JSON delivers. JSON works when Mar
     "goal": "Your main objective here",
     "constraints": [
       "First limitation or requirement",
-      "Second limitation or requirement", 
+      "Second limitation or requirement",
       "Third limitation or requirement"
     ],
     "context": "Background information the AI needs",

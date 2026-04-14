@@ -16,6 +16,8 @@ Thought Chains
 
 Documenting Global Festivities
 
+![Thought Chains](./08-i0-thought-chains.png)
+
 Image created with [Flux.1 dev](https://github.com/black-forest-labs/flux) and [VTracer](https://github.com/visioncortex/vtracer)
 
 ## Preface

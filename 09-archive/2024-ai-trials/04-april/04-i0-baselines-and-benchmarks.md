@@ -16,6 +16,8 @@ Baselines and Benchmarks
 
 Documenting Global Festivities
 
+![Baselines and Benchmarks](./04-i0-baselines-and-benchmarks.png)
+
 Image created with [Flux.1 dev](https://github.com/black-forest-labs/flux) and [VTracer](https://github.com/visioncortex/vtracer)
 
 ## Preface

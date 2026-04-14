@@ -16,8 +16,7 @@ status: published
 
 Why Your AI Partner Still Feels Like a Tool
 
-![Illustration of an AI robot wearing a vest and tie, representing the gap in AI prompting between a simple tool and a true professional partner](./250611-the-role-prompting-gap-pt1.png)
-*Created with Figma & Midjourney v7*
+![Illustration of an AI robot wearing a vest and tie, representing the gap in AI prompting between a simple tool and a true professional partner](./250611-the-role-prompting-gap-pt1.png) _Created with Figma & Midjourney v7_
 
 "Add a role to your prompt," they said. "Tell the AI to be an expert," they suggested. So you tried it. Your responses improved, but something was still missing. It's like following a design process that checks all the boxes but leaves you staring at something that doesn't feel right. Been there.
 
@@ -46,9 +45,9 @@ You are a UX designer. Help me design the onboarding flow for my app.
 A "Senior UX Designer with 12 years of experience" needs different communication than a "Junior UX Designer with 2 years of experience." The senior role requires in-depth analysis with clear frameworks and strategic focus rather than tactical tips. The junior role benefits from encouragement and beginner-friendly guidance.
 
 ```yaml
-Generic: "You are a UX designer"
-Better: "You are a Senior UX Designer with 12 years of experience"
-Best: "You are a Senior UX Designer with 12 years of experience in SaaS products, specializing in onboarding flows for complex enterprise tools"
+Generic: 'You are a UX designer'
+Better: 'You are a Senior UX Designer with 12 years of experience'
+Best: 'You are a Senior UX Designer with 12 years of experience in SaaS products, specializing in onboarding flows for complex enterprise tools'
 ```
 
 ### Defining Clear Goals and Constraints
@@ -56,9 +55,9 @@ Best: "You are a Senior UX Designer with 12 years of experience in SaaS products
 A UX Operations Manager optimizing team productivity needs organizational frameworks and governance templates. This differs from a mid-level designer focused on professional advancement who'll benefit from practical implementation strategies.
 
 ```yaml
-Generic: "Help me design an onboarding flow"
-Better: "Design an onboarding flow that reduces time-to-value"
-Best: "Design an onboarding flow that reduces time-to-value for enterprise users while working within our existing design system constraints"
+Generic: 'Help me design an onboarding flow'
+Better: 'Design an onboarding flow that reduces time-to-value'
+Best: 'Design an onboarding flow that reduces time-to-value for enterprise users while working within our existing design system constraints'
 ```
 
 ### Using Pain Points to Drive High-Value Responses
@@ -66,9 +65,9 @@ Best: "Design an onboarding flow that reduces time-to-value for enterprise users
 When roles understand specific pain points like stakeholder buy-in difficulties, resource constraints, or maintaining design quality under tight deadlines, they can frame responses as direct solutions rather than generic advice.
 
 ```yaml
-Generic: "Be helpful with design decisions"
-Better: "Help solve onboarding design challenges"
-Best: "Address common onboarding pain points like stakeholder alignment issues, technical constraints, and user drop-off during complex flows"
+Generic: 'Be helpful with design decisions'
+Better: 'Help solve onboarding design challenges'
+Best: 'Address common onboarding pain points like stakeholder alignment issues, technical constraints, and user drop-off during complex flows'
 ```
 
 **Better Prompt:**

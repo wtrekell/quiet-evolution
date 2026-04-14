@@ -16,6 +16,8 @@ June 3 of 3: Eid al-Adha—Sacrifices Great and Small
 
 Mock Human
 
+![June 3 of 3: Eid al-Adha—Sacrifices Great and Small](./06-p3-eid-al-adha-sacrifices-great-a.png)
+
 Image created with [Flux.1 dev](https://github.com/black-forest-labs/flux) and [VTracer](https://github.com/visioncortex/vtracer)
 
 ## Preface

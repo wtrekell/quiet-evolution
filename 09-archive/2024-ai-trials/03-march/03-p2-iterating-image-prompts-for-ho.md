@@ -16,6 +16,8 @@ March 2 of 2: Iterating Image Prompts for Holi—Quality, Sensitivity, and Overs
 
 Unveiling the Perils Within
 
+![March 2 of 2: Iterating Image Prompts for Holi—Quality, Sensitivity, and Oversight](./03-p2-iterating-image-prompts-for-ho.png)
+
 Image created with [Flux.1 dev](https://github.com/black-forest-labs/flux) and [VTracer](https://github.com/visioncortex/vtracer)
 
 ## Preface
@@ -24,7 +26,7 @@ This post was part of a year-long [initiative where I experimented with AI to cr
 
 ---
 
-*The Holi image gallery was lost in the export.*
+_The Holi image gallery was lost in the export._
 
 Let's recap. I originally planned to work with different tones this past month, but with the challenges I encountered in the prior month and the approach of Holi, a celebration I've been looking forward to, I invited Leonardo and StableDiffusion to join the party, with special appearances by Midjourney v5.2. I was pleasantly surprised with the images for Spring Festival, and equally horrified by the results that received for Holika Dahan. It felt as if all the advantages I had seen in the models in a previous iteration had disappeared, only to be replaced by additional issues.
 
@@ -54,7 +56,7 @@ With the image descriptions ready, I used Leonardo.ai's Kino model, Midjourney v
 
 For **Midjourney**, I provided the original descriptions without any edits or specialized parameters, only defining the aspect ratio.
 
-*Images from Midjourney can be found within their respective articles.*
+_Images from Midjourney can be found within their respective articles._
 
 I had intended to research optimizing prompts for **Leonardo**, but the readily available guidance focused mainly on the built-in prompt creator. To supplement this and considering that most images featured people, I used PhotoReal v2, a recently released model.
 

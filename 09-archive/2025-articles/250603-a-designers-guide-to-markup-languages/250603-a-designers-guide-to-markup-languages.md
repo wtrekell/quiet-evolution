@@ -17,8 +17,7 @@ status: published
 
 by Claude 4 Sonnet
 
-![Woman with glasses and a bun reading a book in a dark room surrounded by purple-toned UI screens and potted plants.](./250603-a-designers-guide-to-markup-languages.png)
-*Created with Midjourney v7 using the first paragraph of this article*
+![Woman with glasses and a bun reading a book in a dark room surrounded by purple-toned UI screens and potted plants.](./250603-a-designers-guide-to-markup-languages.png) _Created with Midjourney v7 using the first paragraph of this article_
 
 ## Executive Summary
 
@@ -132,16 +131,16 @@ The choice of markup language affects three critical factors:
 
 ```yaml
 interview_session:
-  participant_id: "P001"
+  participant_id: 'P001'
   demographics:
     age: 32
-    role: "Product Manager"
+    role: 'Product Manager'
   pain_points:
-    - "Difficult to find relevant features"
-    - "Too many clicks to complete tasks"
+    - 'Difficult to find relevant features'
+    - 'Too many clicks to complete tasks'
   goals:
-    - "Streamline workflow"
-    - "Reduce cognitive load"
+    - 'Streamline workflow'
+    - 'Reduce cognitive load'
 ```
 
 **Benefits**: YAML is known for its simplicity and human-readable format, making it easier for non-technical team members to understand
@@ -154,15 +153,18 @@ interview_session:
 # Homepage Content Strategy
 
 ## Target Audience
+
 - First-time visitors seeking quick understanding
 - Returning users looking for specific features
 
 ## Content Hierarchy
+
 1. **Hero Section**: Value proposition (30 words max)
 2. **Features**: 3 key benefits with icons
 3. **Social Proof**: Customer testimonials
 
 ## Tone & Voice
+
 - **Tone**: Friendly, professional, confident
 - **Voice**: Clear, concise, action-oriented
 ```
@@ -216,12 +218,12 @@ interview_session:
 
 ```yaml
 persona:
-  name: "Sarah Chen"
-  archetype: "Efficiency Seeker"
+  name: 'Sarah Chen'
+  archetype: 'Efficiency Seeker'
   context:
     age: 28
-    location: "San Francisco"
-    tech_comfort: "High"
+    location: 'San Francisco'
+    tech_comfort: 'High'
   behaviors:
     - Uses keyboard shortcuts extensively
     - Prefers minimal interfaces
@@ -253,11 +255,13 @@ persona:
 # E-commerce IA Structure
 
 ## Primary Navigation
+
 - **Shop** (mega menu with categories)
 - **About** (company story, team)
 - **Support** (FAQ, contact, returns)
 
 ## Category Taxonomy
+
 - Electronics → Mobile → Smartphones → iPhone
 - Breadcrumb: Home > Electronics > Mobile > Smartphones > iPhone 14
 ```
@@ -350,13 +354,13 @@ Start Here: What's your primary goal?
 
 ### Practical Criteria Matrix
 
-| Scenario | XML | JSON | YAML | Markdown |
-|---|---|---|---|---|
-| Complex Design Briefs | ⭐⭐⭐⭐⭐ | ⭐⭐⭐⭐ | ⭐⭐⭐ | ⭐⭐⭐⭐ |
-| Token Efficiency | ⭐⭐ | ⭐⭐⭐ | ⭐⭐⭐ | ⭐⭐⭐⭐⭐ |
-| Learning Curve | ⭐⭐⭐ | ⭐⭐ | ⭐⭐⭐⭐ | ⭐⭐⭐⭐⭐ |
-| AI Model Support | ⭐⭐⭐⭐⭐ | ⭐⭐⭐⭐ | ⭐⭐⭐⭐ | ⭐⭐⭐⭐⭐ |
-| Development Handoff | ⭐⭐⭐ | ⭐⭐⭐⭐⭐ | ⭐⭐⭐ | ⭐⭐⭐⭐ |
+| Scenario              | XML        | JSON       | YAML     | Markdown   |
+| --------------------- | ---------- | ---------- | -------- | ---------- |
+| Complex Design Briefs | ⭐⭐⭐⭐⭐ | ⭐⭐⭐⭐   | ⭐⭐⭐   | ⭐⭐⭐⭐   |
+| Token Efficiency      | ⭐⭐       | ⭐⭐⭐     | ⭐⭐⭐   | ⭐⭐⭐⭐⭐ |
+| Learning Curve        | ⭐⭐⭐     | ⭐⭐       | ⭐⭐⭐⭐ | ⭐⭐⭐⭐⭐ |
+| AI Model Support      | ⭐⭐⭐⭐⭐ | ⭐⭐⭐⭐   | ⭐⭐⭐⭐ | ⭐⭐⭐⭐⭐ |
+| Development Handoff   | ⭐⭐⭐     | ⭐⭐⭐⭐⭐ | ⭐⭐⭐   | ⭐⭐⭐⭐   |
 
 ## Implementation Templates
 
@@ -368,7 +372,7 @@ Start Here: What's your primary goal?
     <name>Mobile App Redesign</name>
     <timeline>6 weeks</timeline>
   </project>
-  
+
   <requirements>
     <functional>
       <feature>User authentication</feature>
@@ -379,7 +383,7 @@ Start Here: What's your primary goal?
       <performance>Load time under 3 seconds</performance>
     </non_functional>
   </requirements>
-  
+
   <constraints>
     <technical>React Native framework</technical>
     <business>Launch by Q2 2025</business>
@@ -393,25 +397,31 @@ Start Here: What's your primary goal?
 # Design System Component Request
 
 ## Context
+
 Create a new component for our design system.
 
 ## Specifications
+
 - **Component Type**: Navigation breadcrumb
 - **Platforms**: Web, iOS, Android
 - **Priority**: High
 
 ## Requirements
+
 ### Visual Design
+
 - Typography: Body-2 (14px)
 - Color: Gray-600 for inactive, Blue-600 for active
 - Spacing: 8px between items
 
 ### Behavior
+
 - Clickable items navigate to respective pages
 - Current page item is not clickable
 - Responsive: Stack vertically on mobile
 
 ## Deliverables
+
 1. Figma component
 2. Implementation notes
 3. Usage guidelines
@@ -422,10 +432,10 @@ Create a new component for our design system.
 ```yaml
 design_review:
   session_info:
-    date: "2025-06-03"
-    participants: ["designer", "pm", "engineer"]
-    duration: "60min"
-  
+    date: '2025-06-03'
+    participants: ['designer', 'pm', 'engineer']
+    duration: '60min'
+
   review_criteria:
     usability:
       - navigation_clarity
@@ -436,10 +446,10 @@ design_review:
     technical:
       - implementation_feasibility
       - performance_impact
-  
+
   feedback_format:
-    structure: "problem -> impact -> suggestion"
-    priority_levels: ["critical", "high", "medium", "low"]
+    structure: 'problem -> impact -> suggestion'
+    priority_levels: ['critical', 'high', 'medium', 'low']
 ```
 
 ## Advantages vs. Obstacles
@@ -573,15 +583,23 @@ design_specs:
 
 ```markdown
 <!-- ❌ Inconsistent -->
+
 # Main Heading
+
 ### Subheading (skipped level 2)
+
 - List item
+
 * Different bullet style
 
 <!-- ✅ Consistent -->
+
 # Main Heading
+
 ## Subheading
+
 ### Sub-subheading
+
 - List item
 - Another list item
 ```
@@ -647,7 +665,7 @@ Remember: the best markup language is the one your team will consistently use to
 - YAML Syntax Guide
 - JSON for AI Prompting
 
-*This guide synthesizes current research and practical experience from UX teams worldwide. As AI models continue to evolve, these recommendations may change—always test with your specific tools and workflows.*
+_This guide synthesizes current research and practical experience from UX teams worldwide. As AI models continue to evolve, these recommendations may change—always test with your specific tools and workflows._
 
 Return to the [parent demonstration article](../250603-see-markup-languages-work-together/250603-see-markup-languages-work-together.md).
 

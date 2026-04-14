@@ -16,6 +16,8 @@ August 2 of 3: Prompt Refinements and Evaluator Opinions
 
 Thought Chains
 
+![August 2 of 3: Prompt Refinements and Evaluator Opinions](./08-p2-prompt-refinements-and-evalua.png)
+
 Image created with [Flux.1 dev](https://github.com/black-forest-labs/flux) and [VTracer](https://github.com/visioncortex/vtracer)
 
 ## Preface

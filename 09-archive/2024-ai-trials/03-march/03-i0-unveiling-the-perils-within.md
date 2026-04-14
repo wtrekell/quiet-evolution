@@ -16,6 +16,8 @@ Unveiling the Perils Within
 
 Documenting Global Festivities
 
+![Unveiling the Perils Within](./03-i0-unveiling-the-perils-within.png)
+
 Image created with [Flux.1 dev](https://github.com/black-forest-labs/flux) and [VTracer](https://github.com/visioncortex/vtracer)
 
 ## Preface
@@ -44,7 +46,7 @@ In [March Pt 2](https://quietevolution.substack.com/p/2024-ai-trials-march-pt-2)
 
 For March I've included an image gallery that features AI-generated images of the Holi festival, capturing its vibrant essence. These images, not included in the main articles, showcase the capabilities and limitations of AI in recreating cultural celebrations.
 
-*(Artwork created with Midjourney v6 alpha)*
+_(Artwork created with Midjourney v6 alpha)_
 
 ---
 

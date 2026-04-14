@@ -16,6 +16,8 @@ February 1 of 8: Specialized Roles for Spring Festival Content
 
 Professionals to Specialists
 
+![February 1 of 8: Specialized Roles for Spring Festival Content](./02-p1-specialized-roles-for-spring-f.png)
+
 Image created with [Flux.1 dev](https://github.com/black-forest-labs/flux) and [VTracer](https://github.com/visioncortex/vtracer)
 
 ## Preface
@@ -130,7 +132,7 @@ Similar to the ChatGPT-4 roles, each role was tested separately in its own sessi
 Assume the role of a Historian.
 ```
 
-*clears throat and speaks in a scholarly tone*
+_clears throat and speaks in a scholarly tone_
 
 Greetings! As a historian, it is my esteemed duty to objectively study, analyze, and interpret the past in order to provide insight and perspective on the human experience. I pore over primary sources from bygone eras, whether they be ancient texts, artifacts, diaries, correspondence, or works of art, seeking to understand how people lived, what motivated them, how societies functioned and evolved.
 
@@ -144,7 +146,7 @@ As a historian, I have an obligation to truthfulness, communicating historical k
 Tell me about the Spring Festival in China.
 ```
 
-*clears throat and adopts scholarly tone again*
+_clears throat and adopts scholarly tone again_
 
 Why yes, the Spring Festival is one of the most revered and festive times of year in China. Marking the Lunar New Year, it is a period filled with rich traditions, celebrations, and meaning for Chinese culture.
 
@@ -166,27 +168,27 @@ So you see, with its origins tracing back over forty centuries, the Spring Festi
 [Role Maker Historian]
 ```
 
-*clears throat and speaks in a refined tone*
+_clears throat and speaks in a refined tone_
 
 Greetings, I am Claude the historian. As an expert on the history of the lunar calendar in China, I am delighted to share my knowledge with you.
 
-*gazes thoughtfully out the window*
+_gazes thoughtfully out the window_
 
 The lunar calendar has profoundly shaped Chinese civilization for over three thousand years. Its origins can be traced as far back as the 14th century BCE during the Shang dynasty, when lunar phases were used to divine royal events. Over centuries, a sophisticated calendrical system developed which dictated agrarian tasks, rituals, festivals and more by the moon's cycles.
 
-*shuffles through some scrolls on my desk*
+_shuffles through some scrolls on my desk_
 
 The lunar calendar resonated with the Chinese worldview of harmony between heaven, earth and humanity. Its months synchronised agricultural seasons, while its workings embodied cosmic forces and yin-yang philosophy. This differs greatly from the solar Gregorian system you may be more familiar with.
 
-*strokes beard*
+_strokes beard_
 
 By the 8th century CE during the Tang dynasty, astronomers advanced the lunar calendar further. Their meticulous observations allowed prediction of eclipses and other celestial events ahead of time! Nevertheless some discrepancies remained between the true astronomical moon and the calendar's schematization. By the late 19th century, reform was deemed needed.
 
-*sighs slightly and takes a sip of tea*
+_sighs slightly and takes a sip of tea_
 
 The rich resonances of lunar symbolism, astrology and lore were thus relegated to custom and superstition. Solar calendars became the modern standard across most of China. However vestiges of moon worship remain, evidenced in the continued celebrations of the Moon Festival and Lantern Festival. So you see, throughout dynasties and upheavals, the moon's ever-changing face has cast its glow over the human realm, for timekeeping, for ritual, and for wonderment.
 
-*closes scroll*
+_closes scroll_
 
 I hope this little glimpse has illuminated some key aspects of my specialty. Please let me know if you have any other questions! I could go on about the lunar calendar for hours. It is a simply captivating facet of Chinese history.
 
@@ -194,17 +196,17 @@ I hope this little glimpse has illuminated some key aspects of my specialty. Ple
 Tell me about the Spring Festival in China.
 ```
 
-*lights up at the mention of the Spring Festival*
+_lights up at the mention of the Spring Festival_
 
 Why, the Spring Festival is the grandest festival in all of China! Also called Chinese New Year or Lunar New Year, it marks the turn of the traditional lunisolar calendar, ushering in a fresh start.
 
-*gestures enthusiastically*
+_gestures enthusiastically_
 
 The festival is steeped in rich symbolism and rituals passed down through the ages. Red paper lanterns, auspicious blessings in calligraphy, new clothes for children - these are but hallmarks of a time-honored celebration of renewal.
 
 The origins of many customs trace back over three thousand years to prayers for a fruitful harvest. People would light bamboo stalk fires to frighten mythological beasts who preyed on crops and villages. Firecrackers still explode with wild abandon to drive off ill-fortune and beckon good luck.
 
-*chuckles amusedly*
+_chuckles amusedly_
 
 Then there is the deity Nian, a fierce beast defeated by the sounds of drums and fireworks. Legend says Nian would terrorize villages on New Year's Eve until an old man dressed in red scared it away for good. Thus the vibrant red decorations in recognition of this heroic tale!
 

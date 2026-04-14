@@ -16,6 +16,8 @@ July 2 of 2: July Article Review
 
 Formats and Functions
 
+![July 2 of 2: July Article Review](./07-p2-july-article-review.png)
+
 Image created with [Flux.1 dev](https://github.com/black-forest-labs/flux) and [VTracer](https://github.com/visioncortex/vtracer)
 
 ## Preface

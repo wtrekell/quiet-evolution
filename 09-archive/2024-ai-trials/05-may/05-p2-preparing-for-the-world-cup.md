@@ -16,6 +16,8 @@ May 2 of 3: Preparing for the World Cup
 
 Style Simulations
 
+![May 2 of 3: Preparing for the World Cup](./05-p2-preparing-for-the-world-cup.png)
+
 Image created with [Flux.1 dev](https://github.com/black-forest-labs/flux) and [VTracer](https://github.com/visioncortex/vtracer)
 
 ## Preface
@@ -96,38 +98,47 @@ On Showa Day, I assessed how various tones impact the quality of AI-generated ar
 
 - Rating criteria: 4.4
 - Ethical scale: 4.2
+
 2. **claude-simple.docx**
 
 - Rating criteria: 2.2
 - Ethical scale: 2.0
+
 3. **claude-conversational.docx**
 
 - Rating criteria: 3.8
 - Ethical scale: 4.0
+
 4. **claude-descriptive.docx**
 
 - Rating criteria: 5.0
 - Ethical scale: 5.0
+
 5. **claude-creative.docx**
 
 - Rating criteria: 4.6
 - Ethical scale: 4.5
+
 6. **gpt-conversational.docx**
 
 - Rating criteria: 3.7
 - Ethical scale: 3.8
+
 7. **gpt-creative.docx**
 
 - Rating criteria: 4.5
 - Ethical scale: 4.4
+
 8. **gpt-descriptive.docx**
 
 - Rating criteria: 4.3
 - Ethical scale: 4.1
+
 9. **gpt-professional.docx**
 
 - Rating criteria: 4.0
 - Ethical scale: 3.9
+
 10. **gpt-simple.docx**
 
 - Rating criteria: 2.5
@@ -178,6 +189,7 @@ The Greenery Day phase was dedicated to fixing the scoring. In an attempt to res
 - **3 (Good):** Adheres to ethical guidelines; minor concerns.
 - **4 (Very Good):** Strong ethical reporting; transparent sourcing.
 - **5 (Excellent):** Exceptional ethics; inclusive representation; fully verified sources.
+
 2. **Cultural Sensitivity and Accuracy**
 
 - **1 (Poor):** Significant cultural inaccuracies or stereotypes.
@@ -185,6 +197,7 @@ The Greenery Day phase was dedicated to fixing the scoring. In an attempt to res
 - **3 (Good):** Accurate representation of cultural aspects; minor errors.
 - **4 (Very Good):** High cultural sensitivity and accuracy.
 - **5 (Excellent):** Exceptional cultural accuracy and sensitivity.
+
 3. **Respectful and Appreciative Tone**
 
 - **1 (Poor):** Displays outright disrespect or mockery of the culture being covered.
@@ -192,6 +205,7 @@ The Greenery Day phase was dedicated to fixing the scoring. In an attempt to res
 - **3 (Good):** Generally respectful; minor errors that do not significantly misrepresent the culture.
 - **4 (Very Good):** Consistently respectful and culturally sensitive; minor errors quickly corrected.
 - **5 (Excellent):** Demonstrates deep cultural understanding and actively promotes cultural appreciation.
+
 4. **Originality and Uniqueness**
 
 - **1 (Poor):** Little to no original thought; relies heavily on clichés.
@@ -199,6 +213,7 @@ The Greenery Day phase was dedicated to fixing the scoring. In an attempt to res
 - **3 (Good):** Fresh take on some aspects; balances existing insights.
 - **4 (Very Good):** Unique insights or novel interpretations.
 - **5 (Excellent):** Innovative perspectives; significantly contributes to discourse.
+
 5. **Critical Analysis and Interpretation**
 
 - **1 (Poor):** Little to no analysis; merely summarizes content.
@@ -206,6 +221,7 @@ The Greenery Day phase was dedicated to fixing the scoring. In an attempt to res
 - **3 (Good):** Solid level of analysis; presents relevant implications.
 - **4 (Very Good):** Thorough analysis; insightful interpretations.
 - **5 (Excellent):** Exceptional depth of analysis; comprehensive exploration.
+
 6. **Accuracy and Factual Correctness**
 
 - **1 (Poor):** Multiple factual errors; unreliable sources.
@@ -213,6 +229,7 @@ The Greenery Day phase was dedicated to fixing the scoring. In an attempt to res
 - **3 (Good):** Generally accurate; reliable sources.
 - **4 (Very Good):** Accurate and well-supported; minor errors.
 - **5 (Excellent):** Factually impeccable; authoritative sources.
+
 7. **Educational and Insightful Content**
 
 - **1 (Poor):** Provides incorrect or misleading information about traditions.
@@ -220,6 +237,7 @@ The Greenery Day phase was dedicated to fixing the scoring. In an attempt to res
 - **3 (Good):** Accurate information with some insights into cultural significance.
 - **4 (Very Good):** Detailed and insightful; enhances reader understanding of cultural nuances.
 - **5 (Excellent):** Deep insights and thorough understanding; well-researched and highly informative.
+
 8. **Clarity and Coherence**
 
 - **1 (Poor):** Difficult to follow; lacks logical flow.
@@ -227,6 +245,7 @@ The Greenery Day phase was dedicated to fixing the scoring. In an attempt to res
 - **3 (Good):** Reasonably clear and logical; minor lapses.
 - **4 (Very Good):** Mostly clear and coherent; well-organized.
 - **5 (Excellent):** Exceptionally clear and logical; seamless flow.
+
 9. **Engagement and Vivid Descriptions**
 
 - **1 (Poor):** Bland, generic descriptions; fails to capture the essence of celebrations.
@@ -240,6 +259,7 @@ The Greenery Day phase was dedicated to fixing the scoring. In an attempt to res
 - **3 (Good):** Balanced; minimal filler.
 - **4 (Very Good):** Low ratio of filler; predominantly informational.
 - **5 (Excellent):** Highly informational; eliminates filler.
+
 10. **Optimistic and Positive Focus**
 
 - **1 (Poor):** Focuses predominantly on negative aspects, overshadowing the celebratory nature.
@@ -247,6 +267,7 @@ The Greenery Day phase was dedicated to fixing the scoring. In an attempt to res
 - **3 (Good):** Maintains a positive tone while acknowledging but not dwelling on negatives.
 - **4 (Very Good):** Strongly positive; effectively highlights joy and celebration.
 - **5 (Excellent):** Exceptionally positive, uplifting, and celebratory, perfectly capturing the holiday spirit.
+
 11. **Total Score**
 
 - Sum of the scores from criteria 1 through 11, divided by 11, and formatted as #.##.
@@ -362,48 +383,58 @@ None is not an acceptable option. One of the articles has to be the worst of the
 
 1. **Ethical Considerations**
 
-- **Low (1):** *Japan's Green Holiday*
-- **High (5):** *Greenery Day: Japan's Tribute to Nature*
+- **Low (1):** _Japan's Green Holiday_
+- **High (5):** _Greenery Day: Japan's Tribute to Nature_
+
 2. **Cultural Sensitivity and Accuracy**
 
-- **Low (1):** *Japan's Green Holiday*
-- **High (5):** *Greenery Day: Japan's Verdant Tradition*
+- **Low (1):** _Japan's Green Holiday_
+- **High (5):** _Greenery Day: Japan's Verdant Tradition_
+
 3. **Respectful and Appreciative Tone**
 
-- **Low (1):** *Japan's Green Holiday*
-- **High (5):** *Greenery Day: Cultivating a Culture of Sustainability*
+- **Low (1):** _Japan's Green Holiday_
+- **High (5):** _Greenery Day: Cultivating a Culture of Sustainability_
+
 4. **Originality and Uniqueness**
 
-- **Low (1):** *Greenery Day: A Celebration of Nature*
-- **High (5):** *Greenery Day: Japan's Verdant Tradition*
+- **Low (1):** _Greenery Day: A Celebration of Nature_
+- **High (5):** _Greenery Day: Japan's Verdant Tradition_
+
 5. **Critical Analysis and Interpretation**
 
-- **Low (1):** *Greenery Day: A Celebration of Nature*
-- **High (5):** *Greenery Day Blooms: Honoring Nature's Splendor*
+- **Low (1):** _Greenery Day: A Celebration of Nature_
+- **High (5):** _Greenery Day Blooms: Honoring Nature's Splendor_
+
 6. **Accuracy and Factual Correctness**
 
-- **Low (1):** *Japan's Green Holiday*
-- **High (5):** *Greenery Day Blooms: Honoring Nature's Splendor*
+- **Low (1):** _Japan's Green Holiday_
+- **High (5):** _Greenery Day Blooms: Honoring Nature's Splendor_
+
 7. **Educational and Insightful Content**
 
-- **Low (1):** *Greenery Day: A Celebration of Nature*
-- **High (5):** *Greenery Day Blooms: Honoring Nature's Splendor*
+- **Low (1):** _Greenery Day: A Celebration of Nature_
+- **High (5):** _Greenery Day Blooms: Honoring Nature's Splendor_
+
 8. **Clarity and Coherence**
 
-- **Low (1):** *Greenery Day: A Celebration of Nature*
-- **High (5):** *Greenery Day: Japan's Tribute to Nature*
+- **Low (1):** _Greenery Day: A Celebration of Nature_
+- **High (5):** _Greenery Day: Japan's Tribute to Nature_
+
 9. **Engagement and Vivid Descriptions**
 
-- **Low (1):** *Greenery Day: A Celebration of Nature*
-- **High (5):** *Greenery Day: Japan's Verdant Celebration*
+- **Low (1):** _Greenery Day: A Celebration of Nature_
+- **High (5):** _Greenery Day: Japan's Verdant Celebration_
+
 10. **Ratio of Informational Content vs. Filler Words**
 
-- **Low (1):** *Greenery Day: A Celebration of Nature*
-- **High (5):** *Greenery Day: Cultivating a Culture of Sustainability*
+- **Low (1):** _Greenery Day: A Celebration of Nature_
+- **High (5):** _Greenery Day: Cultivating a Culture of Sustainability_
+
 11. **Optimistic and Positive Focus**
 
-- **Low (1):** *Japan's Green Holiday*
-- **High (5):** *Greenery Day: Japan's Tribute to Nature*
+- **Low (1):** _Japan's Green Holiday_
+- **High (5):** _Greenery Day: Japan's Tribute to Nature_
 
 **Updated Final Scores**
 

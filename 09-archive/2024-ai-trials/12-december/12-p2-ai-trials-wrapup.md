@@ -16,6 +16,8 @@ December 2 of 2: AI Trials Wrapup
 
 Almost Autonomous
 
+![December 2 of 2: AI Trials Wrapup](./12-p2-ai-trials-wrapup.png)
+
 Image created with [Flux.1 dev](https://github.com/black-forest-labs/flux) and [VTracer](https://github.com/visioncortex/vtracer)
 
 ## Preface

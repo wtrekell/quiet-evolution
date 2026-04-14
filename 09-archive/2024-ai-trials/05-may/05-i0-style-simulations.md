@@ -16,6 +16,8 @@ Style Simulations
 
 Documenting Global Festivities
 
+![Style Simulations](./05-i0-style-simulations.png)
+
 Image created with [Flux.1 dev](https://github.com/black-forest-labs/flux) and [VTracer](https://github.com/visioncortex/vtracer)
 
 ## Preface

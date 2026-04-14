@@ -16,6 +16,8 @@ July 1 of 2: Starting Fresh With Each Model
 
 Formats and Functions
 
+![July 1 of 2: Starting Fresh With Each Model](./07-p1-starting-fresh-with-each-model.png)
+
 Image created with [Flux.1 dev](https://github.com/black-forest-labs/flux) and [VTracer](https://github.com/visioncortex/vtracer)
 
 ## Preface

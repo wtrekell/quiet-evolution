@@ -16,6 +16,8 @@ Midpoint Reflections
 
 Documenting Global Festivities
 
+![Midpoint Reflections](./06-i2-midpoint-reflections.png)
+
 Image created with [Flux.1 dev](https://github.com/black-forest-labs/flux) and [VTracer](https://github.com/visioncortex/vtracer)
 
 ## Preface
@@ -26,7 +28,7 @@ I started a project six months ago to test AI platforms and understand their pot
 >
 > **"Dig deeper – I'll hold your scotch."**
 
-*My approach evolved through exploring various prompting techniques. While "cheatsheets" and claims of "simple prompts" were clearly basic, they served as initial signposts, guiding me towards more substantive experiments with roles, templates, tones, and beyond.*
+_My approach evolved through exploring various prompting techniques. While "cheatsheets" and claims of "simple prompts" were clearly basic, they served as initial signposts, guiding me towards more substantive experiments with roles, templates, tones, and beyond._
 
 Additionally, the past year has seen a number of releases, notably Anthropic's Claude iterations and OpenAI's GPT-4 updates. These advancements enhanced AI's ability to understand context and solve problems. As new models emerged, I expanded testing to include various model versions, adding another dimension to my experiments.
 

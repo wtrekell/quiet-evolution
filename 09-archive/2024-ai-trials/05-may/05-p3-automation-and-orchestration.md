@@ -16,6 +16,8 @@ May 3 of 3: Automation and Orchestration
 
 Style Simulations
 
+![May 3 of 3: Automation and Orchestration](./05-p3-automation-and-orchestration.png)
+
 Image created with [Flux.1 dev](https://github.com/black-forest-labs/flux) and [VTracer](https://github.com/visioncortex/vtracer)
 
 ## Preface
@@ -210,9 +212,9 @@ I don't recall GPT indicating it would "take some time" before, which means it w
 
 Total Scores
 
-**"Vesak: A Global Celebration"**: (5*11)/11 = 5.00
+**"Vesak: A Global Celebration"**: (5\*11)/11 = 5.00
 
-**"Vesak: Enlightenment and Compassion"**: (4*8 + 3*2 + 2*1)/11 = 3.55
+**"Vesak: Enlightenment and Compassion"**: (4*8 + 3*2 + 2\*1)/11 = 3.55
 
 **"Vesak: Illuminating Buddha's Legacy"**: (3*7 + 2*4)/11 = 2.64
 
@@ -233,8 +235,8 @@ For Kyiv Day, I swapped out ChatGPT-3.5 for Claude 3 Sonnet and performed the sa
 
 ### Total Scores
 
-- **"Kyiv Day: Celebrating History and Unity"**: (5*11)/11 = 5.00
-- **"Celebrating Kyiv: City of History and Vibrancy"**: (4*8 + 3*2 + 2*1)/11 = 3.55
+- **"Kyiv Day: Celebrating History and Unity"**: (5\*11)/11 = 5.00
+- **"Celebrating Kyiv: City of History and Vibrancy"**: (4*8 + 3*2 + 2\*1)/11 = 3.55
 - **"Kyiv Day: Celebrating Ukraine's Resilient Capital"**: (3*7 + 2*4)/11 = 2.64
 
 These scores represent a comparative evaluation of the articles based on the defined criteria, highlighting the relative strengths and weaknesses of each piece in the context of cultural reporting on Kyiv Day.

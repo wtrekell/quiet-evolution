@@ -16,6 +16,8 @@ June 1 of 3: The Problem With Using AI For Content
 
 Mock Human
 
+![June 1 of 3: The Problem With Using AI For Content](./06-p1-the-problem-with-using-ai-for.png)
+
 Image created with [Flux.1 dev](https://github.com/black-forest-labs/flux) and [VTracer](https://github.com/visioncortex/vtracer)
 
 ## Preface

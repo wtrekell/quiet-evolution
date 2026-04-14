@@ -16,6 +16,8 @@ Leveling the Playing Field
 
 Documenting Global Festivities
 
+![Leveling the Playing Field](./02-i2-leveling-the-playing-field.png)
+
 Image created with [Flux.1 dev](https://github.com/black-forest-labs/flux) and [VTracer](https://github.com/visioncortex/vtracer)
 
 ## Preface

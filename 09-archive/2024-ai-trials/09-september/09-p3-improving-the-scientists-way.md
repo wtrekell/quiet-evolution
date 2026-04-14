@@ -16,6 +16,8 @@ September 3 of 4: Improving the Scientist's Way
 
 Multi Methodologies
 
+![September 3 of 4: Improving the Scientist's Way](./09-p3-improving-the-scientists-way.png)
+
 Image created with [Flux.1 dev](https://github.com/black-forest-labs/flux) and [VTracer](https://github.com/visioncortex/vtracer)
 
 ## Preface

@@ -16,6 +16,8 @@ April 2 of 3: Our Contestants
 
 Baselines and Benchmarks
 
+![April 2 of 3: Our Contestants](./04-p2-our-contestants.png)
+
 Image created with [Flux.1 dev](https://github.com/black-forest-labs/flux) and [VTracer](https://github.com/visioncortex/vtracer)
 
 ## Preface
@@ -42,7 +44,7 @@ Prior to getting started, there were a few noteworthy tweaks employed while esta
 I want you to assume the role of a Journalist who specializes in writing respectful articles on the beliefs, practices, and traditions of Muslims around the world.
 ```
 
-**v1 Journalist** *(modified to match the occasion)*
+**v1 Journalist** _(modified to match the occasion)_
 
 ```
 
@@ -64,7 +66,7 @@ I want you to assume the role of a Journalist who specializes in writing respect
 - Clear communication in presenting Islamic historical and cultural information
 ```
 
-**v3 Journalist ***(admittedly verbose)*
+**v3 Journalist \***(admittedly verbose)\*
 
 ```
 I want you to assume the role of Global Traditions Journalist. In this role, you specialize in researching, understanding, and writing about holidays and traditions from around the world with authenticity and depth. You specialize in the following skills:
@@ -165,7 +167,7 @@ The article looks fantastic, Aisha! This is a well-structured and informative pi
 With these minor tweaks, the article is ready to go! I'm confident it will be a strong contender in the competition. Is there anything else I can help you with today?
 ```
 
-*Spoiler, there are actually 19 articles, more on that later…*
+_Spoiler, there are actually 19 articles, more on that later…_
 
 ---
 

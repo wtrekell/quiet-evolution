@@ -16,6 +16,8 @@ April 1 of 3: Establishing a Baseline
 
 Baselines and Benchmarks
 
+![April 1 of 3: Establishing a Baseline](./04-p1-establishing-a-baseline.png)
+
 Image created with [Flux.1 dev](https://github.com/black-forest-labs/flux) and [VTracer](https://github.com/visioncortex/vtracer)
 
 ## Preface
@@ -24,7 +26,7 @@ This post was part of a year-long [initiative where I experimented with AI to cr
 
 ---
 
-*The April Fools' Day calibration articles referenced in this post were lost in the export.*
+_The April Fools' Day calibration articles referenced in this post were lost in the export._
 
 I've been working on an updated version of the Role Maker GPT over the past few weeks. It still does the odd thing on random occasions but is employable in the creation of roles in both Markdown and XML. As April begins, I've chosen to benchmark new roles from the Minion Maker (RMv3) as well as the varied approaches I've used to elicit increased success when using Claude, ChatGPT, and Gemini.
 

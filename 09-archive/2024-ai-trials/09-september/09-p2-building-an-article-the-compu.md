@@ -16,6 +16,8 @@ September 2 of 4: Building an Article the Computer Scientist's Way
 
 Multi Methodologies
 
+![September 2 of 4: Building an Article the Computer Scientist's Way](./09-p2-building-an-article-the-compu.png)
+
 Image created with [Flux.1 dev](https://github.com/black-forest-labs/flux) and [VTracer](https://github.com/visioncortex/vtracer)
 
 ## Preface
@@ -87,9 +89,9 @@ I know what you're thinking. I haven't produced 120 articles with these template
 
 **GPT:**
 
-Here's the breakdown of the math expressed in a structured format:**2 Scorers (Claude and GPT) * 2 Prompt Types (One-Shot and Few-Shot) * 2 Templates (C and GPT) * 3 Sets (BI, DD, GC) * 1 Score per Article = 48 Total Scores**
+Here's the breakdown of the math expressed in a structured format:**2 Scorers (Claude and GPT) _ 2 Prompt Types (One-Shot and Few-Shot) _ 2 Templates (C and GPT) _ 3 Sets (BI, DD, GC) _ 1 Score per Article = 48 Total Scores**
 
-For those still reading and counting *(a.k.a. Ron)*, I did supply 1 article as a shot for 12 articles, and 4 articles as shots for 12 articles to 2 AI. 120 shots.
+For those still reading and counting _(a.k.a. Ron)_, I did supply 1 article as a shot for 12 articles, and 4 articles as shots for 12 articles to 2 AI. 120 shots.
 
 What I find most interesting when reviewing the 48 together is that both AIs consistently favored many of the same articles across the few-shot prompts. This preference emerged naturally, without scoring them as a single set or even in a single session.
 

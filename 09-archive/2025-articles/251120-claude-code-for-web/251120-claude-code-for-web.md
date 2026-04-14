@@ -16,8 +16,7 @@ status: published
 
 Research Preview With $1,000 to Burn
 
-![Two humanoid robots stand facing each other and holding hands with a large sun setting behind them.](./251120-claude-code-for-web.png)
-*Artwork created with Figma, Pixelmator Pro, and Midjourney v7.*
+![Two humanoid robots stand facing each other and holding hands with a large sun setting behind them.](./251120-claude-code-for-web.png) _Artwork created with Figma, Pixelmator Pro, and Midjourney v7._
 
 What happens when you give a designer who can’t write Python the equivalent of a hand cannon in the form of an AI coding assistant, a stack of credits, and limited time to burn through them?
 
@@ -45,7 +44,7 @@ I’ve used the IDE version on several projects, and I’ve had to learn more th
 
 It was finished in less than fifteen minutes. No manual git commands, no copying between windows, no instructions beyond the initial prompt. It operated without friction and delivered clean results.
 
-*Cost: 11 Credits.*
+_Cost: 11 Credits._
 
 ## CrewAI Flow
 
@@ -53,7 +52,7 @@ I moved on to something larger: a CrewAI workflow with 8 phases and distinct age
 
 I tried working on something else in a different session and coming back, refreshing the page, and even letting it sit overnight. I couldn’t get them to start back up, and it’s fair to say it wasn’t uncommon on tasks of this size. After three or four occurrences, I decided to move on to something else.
 
-*Cost: Unknown.*
+_Cost: Unknown._
 
 I didn’t file a bug, provide feedback, or contact support, but credits magically reappeared in my account, customer service at its best.
 
@@ -119,6 +118,6 @@ I’m pretty excited to have been invited to look at this. The thought of being 
 
 I’m 10 credits away from dropping below $800 with 4 days left to spend them. I’ve been told roulette is the best way to lose money in a casino. Time to spin the wheel.
 
-*Did you get a chance to try Claude Code for Web? What was your best, or worst, experience with preview software? And at what point does capability outweigh the friction during development?*
+_Did you get a chance to try Claude Code for Web? What was your best, or worst, experience with preview software? And at what point does capability outweigh the friction during development?_
 
 ~ William

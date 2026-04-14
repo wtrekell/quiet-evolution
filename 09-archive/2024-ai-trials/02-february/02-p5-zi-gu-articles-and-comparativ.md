@@ -16,6 +16,8 @@ February 5 of 8: Zi Gu Articles and Comparative Model Strengths
 
 Leveling the Playing Field
 
+![February 5 of 8: Zi Gu Articles and Comparative Model Strengths](./02-p5-zi-gu-articles-and-comparativ.png)
+
 Image created with [Flux.1 dev](https://github.com/black-forest-labs/flux) and [VTracer](https://github.com/visioncortex/vtracer)
 
 ## Preface
@@ -44,11 +46,11 @@ The article draft on the third day of the Spring Festival, focusing on offerings
 
 **Title and Subtitle**: These are engaging and set a thematic tone that intrigues the reader about Chigou's significance.
 
-**Introduction**: It sets a vivid scene but could briefly ***contextualize Chigou within the Spring***** **Festival** *****wider celebrations*** for clarity.
+**Introduction**: It sets a vivid scene but could briefly **\*contextualize Chigou within the Spring\*\*\*** **Festival** **\***wider celebrations\*\*\* for clarity.
 
-**Historical Background**: The transformation of Chigou from a mortal dog to a deity is compelling. ***Incorporating a bit more about the deity's role in the pantheon*** and its reflection on human-nature-divine relationships could enrich this section.
+**Historical Background**: The transformation of Chigou from a mortal dog to a deity is compelling. **_Incorporating a bit more about the deity's role in the pantheon_** and its reflection on human-nature-divine relationships could enrich this section.
 
-**Imagery Descriptions**: The imagery brings the narrative to life. Slight adjustments to ***ensure respectful and factual representations*** would maintain the article's tone, ***focusing on the deity's revered status rather than a menacing presence***.
+**Imagery Descriptions**: The imagery brings the narrative to life. Slight adjustments to **_ensure respectful and factual representations_** would maintain the article's tone, **_focusing on the deity's revered status rather than a menacing presence_**.
 
 **Persisting Rural Traditions**: This beautifully illustrates the tradition's continuity. Adding contemporary practices or urban observances could provide a comprehensive view of Chigou's observance today.
 
@@ -64,7 +66,7 @@ Based on my review, here are some suggested revisions to further strengthen the 
 
 Well-crafted hook drawing readers in with an air of mystery and intrigue surrounding the day's unique essence.
 
-***Tighten up the content paragraph to be more concise*** (around 100 words).
+**_Tighten up the content paragraph to be more concise_** (around 100 words).
 
 Photo description nicely sets the tone.
 

@@ -16,8 +16,7 @@ status: published
 
 Making Sense of AI Beyond the Hype
 
-![Older man with gray hair and glasses leaning over a table lined with multicolored glass bottles, against a split white and blue gridded background, flanked by large stylized ampersands.](./250601-seeking-signal-in-ai-static.png)
-*Created with Midjourney v7 & Pixelmator Pro*
+![Older man with gray hair and glasses leaning over a table lined with multicolored glass bottles, against a split white and blue gridded background, flanked by large stylized ampersands.](./250601-seeking-signal-in-ai-static.png) _Created with Midjourney v7 & Pixelmator Pro_
 
 By mid-2023, the noise around artificial intelligence (AI) had become as common as Facebook ads and Twitter trolls. Swarms of LinkedIn posts screamed that “99% of people are using ChatGPT wrong!” while clickbait articles promised “Just add this role, tone, or your favorite candy bar, and you’ll master AI overnight and retire by lunchtime!”
 
@@ -39,7 +38,7 @@ Everything changed when I listened to [The Knowledge Project](https://fs.blog/kn
 
 I love ChatGPT, but maybe not for the reasons people think. So I use it as a thought partner to help me ask better questions. The key thing is not that it can answer questions; it's that it gives me a tool to ask even better questions in the same way that Yo-Yo Ma can coax more beautiful music out of a cello than you or I could.
 
-I had only considered AI as *a tool to do things for me*, not *an assistant to work with me*.
+I had only considered AI as _a tool to do things for me_, not _an assistant to work with me_.
 
 > Forget training ChatGPT. It's training Adam. Oh yeah, it's training that, but I'm getting better and better at asking questions, going, "Oh, that's right." The way to think about it [is], it's a super-smart, lightning-fast research assistant.It doesn't come up with insights.
 

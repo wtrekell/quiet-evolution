@@ -14,8 +14,7 @@ A collection of bespoke visual assets crafted in 2025 to enrich the narrative an
 
 ## TL;DR
 
-**In 3 sentences or less:**
-This directory archives original, human-crafted visual assets from 2025 for the Syntax & Empathy publication. These bespoke images visually reinforce the publication's identity and key messages, enhancing content engagement on design leadership, AI, and technical workflows. It provides a foundational visual language for the publication, distinguishing human-made art from AI-generated content in the broader archive.
+**In 3 sentences or less:** This directory archives original, human-crafted visual assets from 2025 for the Syntax & Empathy publication. These bespoke images visually reinforce the publication's identity and key messages, enhancing content engagement on design leadership, AI, and technical workflows. It provides a foundational visual language for the publication, distinguishing human-made art from AI-generated content in the broader archive.
 
 **Key takeaway:** Custom visual assets are essential for establishing brand identity and clarifying complex concepts within technical and design content.
 
@@ -25,8 +24,8 @@ This directory archives original, human-crafted visual assets from 2025 for the 
 
 ## At a Glance
 
-| | |
-|---|---|
+|  |  |
+| --- | --- |
 | **What** | A curated collection of original visual assets created in 2025 for Syntax & Empathy. |
 | **Why** | To provide bespoke illustrations and graphics that enhance content, reinforce brand identity, and make complex ideas accessible. |
 | **Who** | Design professionals and content creators looking for visual resources. |
@@ -68,12 +67,15 @@ In 2025, as Syntax & Empathy was being developed, a dedicated effort was made to
 <summary><strong>Detailed Topic Breakdown</strong> (click to expand)</summary>
 
 ### Visual Branding
+
 The assets in this directory are central to establishing and maintaining the visual brand identity of Syntax & Empathy. They ensure a cohesive aesthetic across all platform elements, from articles to promotional materials, creating a recognizable and professional image.
 
 ### Conceptual Illustration
+
 Several images, such as `syntax.png` and `empathy.png`, are specifically designed to visually interpret and communicate the abstract core concepts of the publication. These illustrations help to demystify complex ideas and make them more memorable for the audience.
 
 ### Content Enhancement
+
 These visuals are intended to be integrated into various content types, including articles, blog posts, and newsletters. They serve to break up text, provide visual context, and increase reader engagement, ultimately making the information more digestible and impactful for design professionals.
 
 </details>
@@ -83,11 +85,13 @@ These visuals are intended to be integrated into various content types, includin
 ## Key Takeaways
 
 **You'll learn:**
+
 1. The importance of bespoke visual assets in establishing and reinforcing a brand's identity.
 2. How abstract concepts like 'syntax' and 'empathy' can be effectively communicated through visual illustration.
 3. Strategies for using custom imagery to enhance content engagement and accessibility for a professional audience.
 
 **You'll be able to:**
+
 - Identify the visual assets that define the Syntax & Empathy brand.
 - Understand the purpose and context behind each original illustration.
 - Select appropriate visuals for articles, newsletters, or promotional materials within the publication.
@@ -112,13 +116,12 @@ This directory contains the following original visual assets:
 ### Recommended Path
 
 **For the complete experience:**
+
 1. Browse the individual `.png` files to explore the artwork and their associated descriptions.
 
 ### Alternative Paths
 
-**If you're short on time:** Quickly scan the file names and descriptions in the 'What's Inside' section.
-**If you're looking for specific information:** Look for assets by filename related to a concept (e.g., `syntax.png` for syntax visuals).
-**If you want visual context first:** Open any `.png` file directly to view the artwork.
+**If you're short on time:** Quickly scan the file names and descriptions in the 'What's Inside' section. **If you're looking for specific information:** Look for assets by filename related to a concept (e.g., `syntax.png` for syntax visuals). **If you want visual context first:** Open any `.png` file directly to view the artwork.
 
 **Tip:** Each image is self-contained; there is no specific viewing order required.
 
@@ -143,6 +146,7 @@ This directory contains the following original visual assets:
 ### Within This Repository
 
 **Related content:**
+
 - [../2025-articles/](../2025-articles/) - Archive of articles from 2025 that may utilize these visual assets.
 - [../2024-ai-trials/](../2024-ai-trials/) - 2024 AI trials archive with monthly entries.
 
@@ -151,6 +155,7 @@ This directory contains the following original visual assets:
 ## What's Next
 
 **After viewing this, you might want to:**
+
 1. [../2025-articles/](../2025-articles/) - Explore articles from 2025 to see how these visuals might be integrated into content.
 2. Use these assets in your own content creation, ensuring alignment with the publication's visual branding guidelines.
 
@@ -178,8 +183,8 @@ N/A
 <details>
 <summary><strong>Content Information</strong> (click to expand)</summary>
 
-| | |
-|---|---|
+|  |  |
+| --- | --- |
 | **Created** | 2025-01-01 |
 | **Last Updated** | 2025-12-31 |
 | **Version** | 1.0 |

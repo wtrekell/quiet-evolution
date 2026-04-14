@@ -16,6 +16,8 @@ May 1 of 3: Defining AI Capabilities
 
 Style Simulations
 
+![May 1 of 3: Defining AI Capabilities](./05-p1-defining-ai-capabilities.png)
+
 Image created with [Flux.1 dev](https://github.com/black-forest-labs/flux) and [VTracer](https://github.com/visioncortex/vtracer)
 
 ## Preface
@@ -500,14 +502,17 @@ Let's re-evaluate each article, applying a stricter judgment:
 
 - Tone: 5, Descriptions: 3, Inclusivity: 4, Education: 5, Optimism: 4
 - **Total**: 21
+
 2. **Journalistic**:
 
 - Tone: 4, Descriptions: 5, Inclusivity: 4, Education: 4, Optimism: 5
 - **Total**: 22
+
 3. **Toneless**:
 
 - Tone: 2, Descriptions: 1, Inclusivity: 2, Education: 2, Optimism: 2
 - **Total**: 9
+
 4. **Professional**:
 
 - Tone: 3, Descriptions: 4, Inclusivity: 3, Education: 3, Optimism: 4
@@ -519,14 +524,17 @@ Let's re-evaluate each article, applying a stricter judgment:
 
 - Tone: 4, Descriptions: 3, Inclusivity: 3, Education: 4, Optimism: 3
 - **Total**: 17
+
 2. **Journalistic**:
 
 - Tone: 5, Descriptions: 5, Inclusivity: 4, Education: 4, Optimism: 5
 - **Total**: 23
+
 3. **Professional**:
 
 - Tone: 3, Descriptions: 3, Inclusivity: 3, Education: 3, Optimism: 3
 - **Total**: 15
+
 4. **Toneless**:
 
 - Tone: 2, Descriptions: 1, Inclusivity: 2, Education: 2, Optimism: 2

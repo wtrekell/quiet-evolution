@@ -16,6 +16,8 @@ March 1 of 2: Holi Imagery—Midjourney, Leonardo.ai, and Stable Diffusion
 
 Unveiling the Perils Within
 
+![March 1 of 2: Holi Imagery—Midjourney, Leonardo.ai, and Stable Diffusion](./03-p1-holi-imagery-midjourney-leonar.png)
+
 Image created with [Flux.1 dev](https://github.com/black-forest-labs/flux) and [VTracer](https://github.com/visioncortex/vtracer)
 
 ## Preface
@@ -101,6 +103,7 @@ plaintextCopy codeworst quality, normal quality, low quality, low res, blurry, t
 While I only did a brief search for a negative prompt, the extensive list of negative prompts with versioning numbers on them hints that the fact it is open source is likely a key factor in the determination required to use it and the devotion many of its users demonstrate.
 
 ---
+
 ## A Step Back, A Version Forward
 
 This exploration emphasized the critical role of carefully crafted prompts, including negative ones, in shaping the output of AI-generated images. The need for such specificity highlights the challenges in aligning AI capabilities with nuanced artistic visions, demonstrating both the potential and limitations of current technologies in producing desirable results with relative ease.

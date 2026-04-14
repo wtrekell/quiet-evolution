@@ -16,6 +16,8 @@ Measuring Sound
 
 Documenting Global Festivities
 
+![Measuring Sound](./10-i0-measuring-sound.png)
+
 Image created with [Flux.1 dev](https://github.com/black-forest-labs/flux) and [VTracer](https://github.com/visioncortex/vtracer)
 
 ## Preface

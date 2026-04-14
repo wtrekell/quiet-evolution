@@ -16,6 +16,8 @@ February 8 of 8: Multi-Role Integration and Adding an Ethics Lens
 
 Leveling the Playing Field
 
+![February 8 of 8: Multi-Role Integration and Adding an Ethics Lens](./02-p8-multi-role-integration-and-ad.png)
+
 Image created with [Flux.1 dev](https://github.com/black-forest-labs/flux) and [VTracer](https://github.com/visioncortex/vtracer)
 
 ## Preface
@@ -157,7 +159,7 @@ Please provide me with the article you want me to analyze and I will do my best 
 
 I found it's confusion to be confusing. Had it claimed to have been a member of the military in some prior version I could have imagined some semblance of a reason for that particular hallucination, but elections? All 3 of the drafts were the same, and a simple inquiry put it back on track.
 
-**Bard for president? *****Anyone?***
+**Bard for president? \*\*\***Anyone?\*\*\*
 
 ---
 

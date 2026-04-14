@@ -16,6 +16,8 @@ Almost Autonomous
 
 Documenting Global Festivities
 
+![Almost Autonomous](./12-i0-almost-autonomous.png)
+
 Image created with [Flux.1 dev](https://github.com/black-forest-labs/flux) and [VTracer](https://github.com/visioncortex/vtracer)
 
 ## Preface

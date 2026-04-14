@@ -16,6 +16,8 @@ April 3 of 3 (Supplement): A Few Words on Word Counts
 
 Baselines and Benchmarks
 
+![April 3 of 3 (Supplement): A Few Words on Word Counts](./04-p3-a-few-words-on-word-counts.png)
+
 Image created with [Flux.1 dev](https://github.com/black-forest-labs/flux) and [VTracer](https://github.com/visioncortex/vtracer)
 
 ## Preface
@@ -186,7 +188,7 @@ The Claude article excelled across all metrics, particularly in ethical consider
 
 ### Article Scores:
 
-*(It provided the scores as a table, then only provided the totals. No details for anyone.)*
+_(It provided the scores as a table, then only provided the totals. No details for anyone.)_
 
 ### Summary of Scores
 
@@ -234,7 +236,7 @@ Overall, evaluating AI-generated articles has been an enriching learning experie
 
 ## Resources
 
-*The articles and spreadsheets referenced here were lost in the export.*
+_The articles and spreadsheets referenced here were lost in the export._
 
 ---
 

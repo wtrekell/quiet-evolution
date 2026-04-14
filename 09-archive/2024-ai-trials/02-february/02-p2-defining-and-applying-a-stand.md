@@ -16,6 +16,8 @@ February 2 of 8: Defining and Applying a Standardized Rating System
 
 Professionals to Specialists
 
+![February 2 of 8: Defining and Applying a Standardized Rating System](./02-p2-defining-and-applying-a-stand.png)
+
 Image created with [Flux.1 dev](https://github.com/black-forest-labs/flux) and [VTracer](https://github.com/visioncortex/vtracer)
 
 ## Preface

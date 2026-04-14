@@ -16,6 +16,8 @@ August 3 of 3: August Article Review
 
 Thought Chains
 
+![August 3 of 3: August Article Review](./08-p3-august-article-review.png)
+
 Image created with [Flux.1 dev](https://github.com/black-forest-labs/flux) and [VTracer](https://github.com/visioncortex/vtracer)
 
 ## Preface
@@ -113,6 +115,7 @@ Overall Performance:
 - The chat-gpt-fs template provides more comprehensive guidance and allows for more in-depth articles.
 - The AI-generated template is more concise and flexible, suitable for shorter, web-friendly content.
 - Both templates effectively emphasize cultural sensitivity and engaging writing.
+
 2. Articles:
 
 - Both articles successfully present informative, culturally sensitive content about Janmashtami.
@@ -140,7 +143,7 @@ The creation of scoring criteria for evaluating articles mirrored the template d
 
 File naming convention available in the appendix### **Outline of the Process to Establish the Final Scoring System**
 
-*Outline provided by ChatGPT-4o with extreme edits to ensure it would fit in one galaxy.*
+_Outline provided by ChatGPT-4o with extreme edits to ensure it would fit in one galaxy._
 
 1. **Initial Identification of Key Criteria**
 
@@ -152,6 +155,7 @@ File naming convention available in the appendix### **Outline of the Process to 
 - Language and Terminology
 - Tone and Perspective
 - Holistic Engagement
+
 2. **Prioritization and Weight Assignment**
 3. **Development of Detailed Scoring Rubrics**
 4. **Incorporation of Specific Considerations**
@@ -203,25 +207,11 @@ In the end, I was able to get Claude to a place where the scores had a better sp
 
 **Claude's as Editor:**
 
-File naming convention available in the appendix1. AU-JK-SP-C: 9.96/10.00
-2. AU-JK-CoT-FS-C: 9.61/10.00
-3. AU-JK-SP-GPT: 9.46/10.00
-4. AU-JK-CoT-ZP-C: 9.09/10.00
-5. AU-JK-CoT-FS-C-GPT: 8.55/10.00
-6. AU-JK-CoT-FS-GPT-C: 7.99/10.00
-7. AU-JK-CoT-ZP-GPT: 7.76/10.00
-8. AU-JK-CoT-FS-GPT: 7.31/10.00
+File naming convention available in the appendix1. AU-JK-SP-C: 9.96/10.00 2. AU-JK-CoT-FS-C: 9.61/10.00 3. AU-JK-SP-GPT: 9.46/10.00 4. AU-JK-CoT-ZP-C: 9.09/10.00 5. AU-JK-CoT-FS-C-GPT: 8.55/10.00 6. AU-JK-CoT-FS-GPT-C: 7.99/10.00 7. AU-JK-CoT-ZP-GPT: 7.76/10.00 8. AU-JK-CoT-FS-GPT: 7.31/10.00
 
 **ChatGPT as Editor:**
 
-File naming convention available in the appendix1. AU-JK-CoT-FS-C: 8.91/10
-2. AU-JK-SP-C: 8.91/10
-3. AU-JK-CoT-FS-GPT: 8.54/10
-4. AU-JK-SP-GPT: 8.54/10
-5. AU-JK-CoT-FS-GPT-C: 7.68/10
-6. AU-JK-CoT-ZP-GPT: 7.42/10
-7. AU-JK-CoT-ZP-C: 7.08/10
-8. AU-JK-CoT-FS-C-GPT: 7.08/10
+File naming convention available in the appendix1. AU-JK-CoT-FS-C: 8.91/10 2. AU-JK-SP-C: 8.91/10 3. AU-JK-CoT-FS-GPT: 8.54/10 4. AU-JK-SP-GPT: 8.54/10 5. AU-JK-CoT-FS-GPT-C: 7.68/10 6. AU-JK-CoT-ZP-GPT: 7.42/10 7. AU-JK-CoT-ZP-C: 7.08/10 8. AU-JK-CoT-FS-C-GPT: 7.08/10
 
 Despite the tie appearing in the final results, I am again excited by the fact that the two AI scored at different ranges with rubrics that weren't entirely dissimilar, but the same articles essentially landed in the same order with the caveat that Claude appears to favor the super prompt output where GPT leaned towards the CoT prompt outputs.
 

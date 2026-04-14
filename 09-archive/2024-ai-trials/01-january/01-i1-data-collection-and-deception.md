@@ -16,6 +16,8 @@ Data Collection and Deception
 
 Documenting Global Festivities
 
+![Data Collection and Deception](./01-i1-data-collection-and-deception.png)
+
 Image created with [Flux.1 dev](https://github.com/black-forest-labs/flux) and [VTracer](https://github.com/visioncortex/vtracer)
 
 ## Preface

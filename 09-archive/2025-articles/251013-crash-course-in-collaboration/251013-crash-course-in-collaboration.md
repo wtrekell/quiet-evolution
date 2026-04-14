@@ -16,16 +16,11 @@ status: published
 
 From Endless Failures to AI Collaboration
 
-![Illustration of a smiling woman in a purple jacket resting her chin on her hands, with charts behind her, symbolizing AI collaboration and data-driven analysis.](./251013-crash-course-in-collaboration.png)
-*Artwork created with Midjourney v7*
+![Illustration of a smiling woman in a purple jacket resting her chin on her hands, with charts behind her, symbolizing AI collaboration and data-driven analysis.](./251013-crash-course-in-collaboration.png) _Artwork created with Midjourney v7_
 
 This is the third in a series documenting attempts to build a system that tracks human versus machine contributions in writing. After two rounds of rebuilding from scratch, I chose to start with the Python I’d ended up with from the last attempt rather than start over again, and I learned I should’ve been asking questions all along.
 
-• Part 1: [The Count That Couldn’t](https://quietevolution.substack.com/p/ai-fairy-tax-vague-prompts-hallucinations)
-• Part 2: [Algorithmic Theatre](https://quietevolution.substack.com/p/ai-sycophancy-browser-failures)
-• **Part 3: Crash Course in Collaboration**
-• Part 4: [Victory in a New Venue](https://quietevolution.substack.com/p/ai-transparency-pipeline-google-colab)
-• Part 5: [Not Magic, Beyond Measure](https://quietevolution.substack.com/p/ai-collaboration-beyond-measure)
+• Part 1: [The Count That Couldn’t](https://quietevolution.substack.com/p/ai-fairy-tax-vague-prompts-hallucinations) • Part 2: [Algorithmic Theatre](https://quietevolution.substack.com/p/ai-sycophancy-browser-failures) • **Part 3: Crash Course in Collaboration** • Part 4: [Victory in a New Venue](https://quietevolution.substack.com/p/ai-transparency-pipeline-google-colab) • Part 5: [Not Magic, Beyond Measure](https://quietevolution.substack.com/p/ai-collaboration-beyond-measure)
 
 > TL;DR:After several attempts that resulted in little more than AI lies, I ended up on a different path, asking questions instead of demanding results. AI became a collaborator in addition to a code generator, introducing me to LDA topic modeling and TF-IDF vectorization, terms that sounded like academic gibberish until I verified them with Perplexity. For the first time, semantic similarity scores captured what I’d been chasing all along: how meaning actually evolves through revision. The results weren’t perfect, but they were real.
 
@@ -172,28 +167,26 @@ What felt like graduation turned out to be the 101 course. What came next would 
 
 ```markdown
 ## Prompt:
+
 The data and chart don’t really seem to tell a story. What is LDA?
 
 ## Response:
+
 LDA stands for **Latent Dirichlet Allocation**, which is a widely used “topic modeling” algorithm. In plain terms, it’s a way to automatically discover the hidden thematic structure in a collection of documents. Here’s the intuition:
 
-1.  **Documents are mixtures of topics.**
-    Imagine each document as a recipe that mixes a handful of “topics” in different proportions. One document might be 70% about AI ethics and 30% about design process; another could be 50/50 about storytelling and user research.
+1.  **Documents are mixtures of topics.** Imagine each document as a recipe that mixes a handful of “topics” in different proportions. One document might be 70% about AI ethics and 30% about design process; another could be 50/50 about storytelling and user research.
 
-2.  **Topics are distributions over words.**
-    Each topic, in turn, is defined by a probability distribution over your vocabulary. For example, an AI-ethics topic might assign high probability to words like “bias,” “fairness,” and “transparency,” whereas a design topic might favor “prototype,” “user,” and “interface.”
+2.  **Topics are distributions over words.** Each topic, in turn, is defined by a probability distribution over your vocabulary. For example, an AI-ethics topic might assign high probability to words like “bias,” “fairness,” and “transparency,” whereas a design topic might favor “prototype,” “user,” and “interface.”
 
-3.  **Dirichlet priors give it flexibility.**
-    The “Dirichlet” part refers to a statistical assumption that documents will pick only a few topics (rather than all topics equally), and that topics will emphasize a small subset of words. This makes the model find coherent, focused themes.
+3.  **Dirichlet priors give it flexibility.** The “Dirichlet” part refers to a statistical assumption that documents will pick only a few topics (rather than all topics equally), and that topics will emphasize a small subset of words. This makes the model find coherent, focused themes.
 
-4.  **The algorithm learns from word co-occurrence.**
-    When you feed LDA a corpus (your various draft stages), it iteratively adjusts both:
-    *   **Which words belong together** in a topic (topic → word distributions).
-    *   **How much of each topic** appears in each document (document → topic proportions).
+4.  **The algorithm learns from word co-occurrence.** When you feed LDA a corpus (your various draft stages), it iteratively adjusts both:
+    - **Which words belong together** in a topic (topic → word distributions).
+    - **How much of each topic** appears in each document (document → topic proportions).
 
 5.  **Output you get:**
-    *   For each document (or stage), a vector of topic proportions (e.g. 60% Topic A, 25% Topic B, 15% Topic C).
-    *   For each topic, a ranked list of the most representative words.
+    - For each document (or stage), a vector of topic proportions (e.g. 60% Topic A, 25% Topic B, 15% Topic C).
+    - For each topic, a ranked list of the most representative words.
 
 By looking at how those topic proportions change from Draft → Refined → Edited → Final, you can see how the **semantic emphasis** of your document shifts over time. If the results felt unclear, we can choose a different number of topics, tweak parameters, or even switch to another technique (like embedding-based similarity or clustering) to get more intuitive insights. Let me know!
 ```

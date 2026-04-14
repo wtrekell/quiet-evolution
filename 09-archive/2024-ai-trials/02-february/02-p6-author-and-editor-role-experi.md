@@ -16,6 +16,8 @@ February 6 of 8: Author and Editor Role Experimentation
 
 Leveling the Playing Field
 
+![February 6 of 8: Author and Editor Role Experimentation](./02-p6-author-and-editor-role-experi.png)
+
 Image created with [Flux.1 dev](https://github.com/black-forest-labs/flux) and [VTracer](https://github.com/visioncortex/vtracer)
 
 ## Preface
@@ -260,7 +262,7 @@ Analyze this article and provide the ratings for it using the rating criteria th
 
 **7. Originality and Uniqueness: 3 (Moderately Original)**While the article provides a fresh take on some aspects of the Spring Festival's eighth day, especially in connecting ancient practices with contemporary values, it largely adheres to established narratives. The inclusion of global perspectives adds a unique dimension, but more innovative insights or less-explored facets of the festival could further distinguish it.
 
-****Overall Assessment:****The article is a well-crafted piece that provides valuable insights into the Spring Festival's eighth day, effectively blending historical context, cultural significance, and contemporary observance. It stands out for its clarity, coherence, and the engaging manner in which it presents traditional practices. To elevate its contribution further, incorporating direct citations, expanding on the evolution of these customs, and exploring more unique angles could enrich its depth and originality.
+\***\*Overall Assessment:\*\***The article is a well-crafted piece that provides valuable insights into the Spring Festival's eighth day, effectively blending historical context, cultural significance, and contemporary observance. It stands out for its clarity, coherence, and the engaging manner in which it presents traditional practices. To elevate its contribution further, incorporating direct citations, expanding on the evolution of these customs, and exploring more unique angles could enrich its depth and originality.
 
 #### Gemini on itself
 
@@ -398,7 +400,7 @@ Analyze both of the articles again, apply the supplied criteria, and share the r
 In a sentence, tell me the strength of each article so that I might pick the one I would want to publish.
 ```
 
-Article 1 excels in providing a comprehensive and engaging exploration of traditional customs and their significance within the broader context of the Spring Festival, while ***Article 2 stands out for its detailed focus on the Jade Emperor's birthday***, offering unique insights into the blend of Daoist beliefs and modern practices associated with this day.
+Article 1 excels in providing a comprehensive and engaging exploration of traditional customs and their significance within the broader context of the Spring Festival, while **_Article 2 stands out for its detailed focus on the Jade Emperor's birthday_**, offering unique insights into the blend of Daoist beliefs and modern practices associated with this day.
 
 #### Gemini
 
@@ -420,7 +422,7 @@ ChatGPT encountered a few minor issues, most of which were not significant enoug
 1. While the eighth day is the eve of the Jade Emperor's birthday, it's unclear why it mentioned the subject of the ninth day at all. However, I won't research it because of the Bard issue.
 2. When asked to provide the ratings on the article it authored, it claimed to be unable to access the website it cited as a reference. Interestingly, it had 2 additional drafts, both of which succeeded.
 
-1. It failed to apply the criteria to GPT's article until asked specifically to do so. This can be chalked up to user error if you like. After specifying it should do so, it seemed to have taxed its memory, so it forgot the ratings for its own article for the follow-up prompt.
+3. It failed to apply the criteria to GPT's article until asked specifically to do so. This can be chalked up to user error if you like. After specifying it should do so, it seemed to have taxed its memory, so it forgot the ratings for its own article for the follow-up prompt.
 
 "Gemini" is Latin for twins, which leads me to wonder if we got the less capable one today. The AI's engagement with the eighth day revealed both strengths and inconsistencies. ChatGPT's unexpected scoring and Gemini's inability to focus on the requested subject matter, as well as later issues with applying the ratings, suggest that there is room for improvement in my own prompts and Gemini's memory.
 

@@ -14,8 +14,7 @@ status: published
 
 # A Screenshot is Worth 1000 Tokens
 
-![Illustration of a blue humanoid robot analyzing floating digital screens with text, diagrams, and images, symbolizing AI research and screenshot analysis.](./250918-a-screenshot-is-worth-1000-tokens.png)
-*Artwork created with Midjourney v7*
+![Illustration of a blue humanoid robot analyzing floating digital screens with text, diagrams, and images, symbolizing AI research and screenshot analysis.](./250918-a-screenshot-is-worth-1000-tokens.png) _Artwork created with Midjourney v7_
 
 Once upon a time, a screen was worth more than 1,000 words. The web was young and uncomplicated. Designers put a couple of key screens together in Photoshop, shared them with stakeholders, did the approval dance, then hacked them apart and wrapped the bits up in HTML. Screenshots had an average lifespan of a month.
 
@@ -103,7 +102,7 @@ What visual context have you given AI that surprised you with what it understood
 
 ### Alt Text GPT
 
-```json
+````json
 {
   "role": {
     "title": "Alt Text Architect",
@@ -162,32 +161,15 @@ What visual context have you given AI that surprised you with what it understood
       "categories": [
         {
           "type": "Regular Images",
-          "includes": [
-            "photographs",
-            "illustrations",
-            "artwork",
-            "logos"
-          ]
+          "includes": ["photographs", "illustrations", "artwork", "logos"]
         },
         {
           "type": "Charts and Graphs",
-          "includes": [
-            "bar graphs",
-            "line charts",
-            "pie charts",
-            "scatter plots",
-            "etc."
-          ]
+          "includes": ["bar graphs", "line charts", "pie charts", "scatter plots", "etc."]
         },
         {
           "type": "Diagrams",
-          "includes": [
-            "flowcharts",
-            "technical diagrams",
-            "architectural drawings",
-            "schematics",
-            "etc."
-          ]
+          "includes": ["flowcharts", "technical diagrams", "architectural drawings", "schematics", "etc."]
         }
       ]
     },
@@ -313,6 +295,6 @@ What visual context have you given AI that surprised you with what it understood
     }
   }
 }
-```
+````
 
 ~ William

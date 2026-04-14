@@ -16,6 +16,8 @@ November 3 of 3: November Article Review
 
 Self Realization
 
+![November 3 of 3: November Article Review](./11-p3-november-article-review.png)
+
 Image created with [Flux.1 dev](https://github.com/black-forest-labs/flux) and [VTracer](https://github.com/visioncortex/vtracer)
 
 ## Preface
@@ -85,16 +87,19 @@ NEW SCORING SYSTEM (200 points total):
 - Proper sequencing of historical events (20)
 - Integration of primary sources and influences (20)
 - Treatment of key historical figures and relationships (20)
+
 2. Analytical Depth (40 points)
 
 - Analysis of revolutionary ideology (10)
 - Treatment of class and social dynamics (10)
 - Discussion of political context (10)
 - Examination of historical impact (10)
+
 3. Contemporary Relevance (40 points)
 
 - Modern significance (20)
 - Connection to present-day issues (20)
+
 4. Structure & Clarity (40 points)
 
 - Logical organization (10)
@@ -193,6 +198,7 @@ First, I need to analyze what makes these articles different and what key elemen
 - Revolutionary activities
 - Death and legacy
 - Modern significance
+
 6. Unique insights or perspectives offered
 
 For a scoring system, I'll create a 100-point scale with the following components:
@@ -212,18 +218,22 @@ Scoring System (100 points total):
 - Precise dates and events (10)
 - Accurate sequence of events (10)
 - Factual accuracy (10)
+
 2. Structure & Organization (20 points)
 
 - Logical flow (10)
 - Clear sections and progression (10)
+
 3. Writing Quality (20 points)
 
 - Clarity of expression (10)
 - Engagement and style (10)
+
 4. Comprehensiveness (20 points)
 
 - Coverage of key events (10)
 - Depth of context (10)
+
 5. Unique Value-Add (10 points)
 
 - Original insights
@@ -294,7 +304,7 @@ The scoring system will be based on the above components, with the following bre
 
 Now, I will analyze the articles based on the above scoring system, assigning scores to each, and then present the results. Please wait as I process the files.
 
-***While it did supply the scores, they were within a markdown table that didn't copy with the rest of the response.***
+**_While it did supply the scores, they were within a markdown table that didn't copy with the rest of the response._**
 
 I have analyzed the articles based on the scoring system and displayed the final scores for each file. If you'd like to review the scoring details or proceed with further analysis, let me know!
 
@@ -341,16 +351,19 @@ NEW SCORING SYSTEM (200 points total):
 - Proper sequencing of historical events (20)
 - Integration of primary sources and influences (20)
 - Treatment of key historical figures and relationships (20)
+
 2. Analytical Depth (40 points)
 
 - Analysis of revolutionary ideology (10)
 - Treatment of class and social dynamics (10)
 - Discussion of political context (10)
 - Examination of historical impact (10)
+
 3. Contemporary Relevance (40 points)
 
 - Modern significance (20)
 - Connection to present-day issues (20)
+
 4. Structure & Clarity (40 points)
 
 - Logical organization (10)
@@ -419,12 +432,15 @@ Observations from the Current Scoring:
 
 - Articles with slightly weaker logical flow and structure received lower Clarity scores. However, some "simpler" articles might have been overly penalized compared to more detailed ones, despite being clear.
 - Depth seems to favor articles with longer discussions, potentially overshadowing succinct but impactful content.
+
 2. **Originality:**
 
 - The current scores reflect originality moderately well. However, distinguishing originality can sometimes require a closer contextual analysis (e.g., comparing overlap with existing knowledge).
+
 3. **Relevance:**
 
 - The scores align well with the relevance rubric, but articles with nuanced subtopics might require additional weighting here.
+
 4. **Presentation:**
 
 - Articles with polished formatting score higher here, but minor formatting issues might have overly influenced results.

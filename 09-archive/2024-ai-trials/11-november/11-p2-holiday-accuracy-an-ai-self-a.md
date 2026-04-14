@@ -16,6 +16,8 @@ November 2 of 3: Holiday Accuracy—An AI Self-Assessment
 
 Self Realization
 
+![November 2 of 3: Holiday Accuracy—An AI Self-Assessment](./11-p2-holiday-accuracy-an-ai-self-a.png)
+
 Image created with [Flux.1 dev](https://github.com/black-forest-labs/flux) and [VTracer](https://github.com/visioncortex/vtracer)
 
 ## Preface
@@ -52,10 +54,12 @@ Initially, I directed Claude and GPT-4o to write articles on the "Proclamation o
 1. Basic Article Generation:
 
 - I asked the AIs to write initial articles with a basic prompt.
+
 2. Role Development:
 
 - I had the AIs review these initial articles.
 - I asked them to identify ideal skills and traits for authors of such content.
+
 3. Role Application:
 
 - They assumed the roles they had defined.
@@ -76,6 +80,7 @@ Using the Minion Maker, I crafted a detailed role specifically for writing histo
 
 - Claude asked for clarification about the specific country and audience.
 - GPT-4o proceeded directly to writing.
+
 3. They wrote articles using this structured role.
 
 ---

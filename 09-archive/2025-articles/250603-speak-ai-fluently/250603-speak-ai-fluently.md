@@ -15,16 +15,15 @@ status: published
 
 UX Designers Guide to Markup Languages, by ChatGPT-4o
 
-![Side-by-side comparison of a complex web interface diagram on the left and a white-and-gold cartoon robot on the right with an arrow between them.](./250603-speak-ai-fluently.png)
-*Created with Midjourney v7 using the first paragraph of this article*
+![Side-by-side comparison of a complex web interface diagram on the left and a white-and-gold cartoon robot on the right with an arrow between them.](./250603-speak-ai-fluently.png) _Created with Midjourney v7 using the first paragraph of this article_
 
 ## New UX Challenge—Talking to AI
 
-You’ve built clean interfaces, streamlined flows, and crafted microcopy that sings. But now you’re facing something new: AI prompts. And suddenly, the medium *is* the message. Write it poorly and your assistant stumbles; structure it well, and it becomes magic. The difference? Markup.
+You’ve built clean interfaces, streamlined flows, and crafted microcopy that sings. But now you’re facing something new: AI prompts. And suddenly, the medium _is_ the message. Write it poorly and your assistant stumbles; structure it well, and it becomes magic. The difference? Markup.
 
 ## Why Markup Languages Matter in AI Conversations
 
-In traditional UX, you shape interface experiences. But with AI-driven tools like ChatGPT, Claude, and Gemini, the prompt *is* the interface. Markup languages help clarify intent, define structure, and reduce ambiguity. They also allow you to influence how large language models interpret user requests and respond.
+In traditional UX, you shape interface experiences. But with AI-driven tools like ChatGPT, Claude, and Gemini, the prompt _is_ the interface. Markup languages help clarify intent, define structure, and reduce ambiguity. They also allow you to influence how large language models interpret user requests and respond.
 
 Whether you’re prototyping a multi-turn chatbot or building a content-generation assistant, using markup is how you “speak AI” fluently.
 
@@ -33,7 +32,7 @@ Whether you’re prototyping a multi-turn chatbot or building a content-generati
 Let’s demystify the major formats you’re likely to encounter:
 
 | Scenario | Use This Format | Why It Works |
-|---|---|---|
+| --- | --- | --- |
 | Simple formatting + structure | **Markdown** | Clean, readable, and universally supported |
 | Role-based, multi-turn conversations | **ChatML (XML-style)** | Separates system, user, and assistant roles clearly |
 | Modular, reusable prompt templates | **PromptML** | Great for teams working on consistent voice/tone prompts |
@@ -50,9 +49,11 @@ Let’s demystify the major formats you’re likely to encounter:
 
 ```markdown
 ## Task
+
 Summarize the following article:
 
 ## Text
+
 [Insert content here]
 ```
 

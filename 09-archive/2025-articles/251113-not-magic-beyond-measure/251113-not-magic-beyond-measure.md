@@ -16,16 +16,11 @@ status: published
 
 Measuring AI Collaboration in Writing: Real-World Lessons
 
-![Human and robot side by side in an office surrounded by data charts, illustrating AI collaboration and content attribution in professional writing projects.](./251113-not-magic-beyond-measure.png)
-*Artwork created with Figma, Pixelmator Pro, and Midjourney v7*
+![Human and robot side by side in an office surrounded by data charts, illustrating AI collaboration and content attribution in professional writing projects.](./251113-not-magic-beyond-measure.png) _Artwork created with Figma, Pixelmator Pro, and Midjourney v7_
 
 This is the final piece in a series documenting my attempts to build a system that tracks human and AI contributions in writing. After four months and several failed attempts, I have something that works. It measures everything with fourteen decimal places of accuracy. What I found wasn’t what I’d originally started searching for.
 
-• Part 1: [The Count That Couldn’t](https://quietevolution.substack.com/p/ai-fairy-tax-vague-prompts-hallucinations)
-• Part 2: [Algorithmic Theatre](https://quietevolution.substack.com/p/ai-sycophancy-browser-failures)
-• Part 3: [Crash Course in Collaboration](https://quietevolution.substack.com/p/ai-collaboration-crash-course)
-• Part 4: [Victory in a New Venue](https://quietevolution.substack.com/p/ai-transparency-pipeline-google-colab)
-• **Part 5: Not Magic, Beyond Measurement**
+• Part 1: [The Count That Couldn’t](https://quietevolution.substack.com/p/ai-fairy-tax-vague-prompts-hallucinations) • Part 2: [Algorithmic Theatre](https://quietevolution.substack.com/p/ai-sycophancy-browser-failures) • Part 3: [Crash Course in Collaboration](https://quietevolution.substack.com/p/ai-collaboration-crash-course) • Part 4: [Victory in a New Venue](https://quietevolution.substack.com/p/ai-transparency-pipeline-google-colab) • **Part 5: Not Magic, Beyond Measure**
 
 > TL;DR:The system works. It tracks AI contributions with semantic analysis and TF-IDF vectorization, revealing only 1.1–8.5% of AI content survived while 16.9–81.9% came from human editing. The numbers are consistent and reproducible. But they don’t measure the aggravation and delight in my notes, the full experience documented in the AI session logs, or how the foundation of every article came from my experiences before AI ever saw a word. The meaning was never in the percentages.
 
@@ -146,7 +141,7 @@ The real measurement happened elsewhere. In learning to recognize when AI is giv
 
 The fairy tale was believing it’d eliminate the work. The reality is it helped develop the work into something I couldn’t have done alone. Not by magic but through collaboration.
 
-And [maybe](https://github.com/syntax-and-empathy/companion/blob/main/02-articles/251109-on-authenticity/1109-not-magic-beyond-measurement/03-output/ai-v-human-v3.md#ai-vs-human) that’s measurement enough.
+And maybe that’s measurement enough.
 
 **Perplexity:** [The Fairy Tale Tax](https://www.perplexity.ai/page/ai-fairy-tale-tax-adtKSoItRB2mOwJClrQe6g)
 

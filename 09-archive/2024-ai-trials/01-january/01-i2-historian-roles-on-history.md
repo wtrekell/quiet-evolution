@@ -16,6 +16,8 @@ Historian Roles on History
 
 Documenting Global Festivities
 
+![Historian Roles on History](./01-i2-historian-roles-on-history.png)
+
 Image created with [Flux.1 dev](https://github.com/black-forest-labs/flux) and [VTracer](https://github.com/visioncortex/vtracer)
 
 ## Preface

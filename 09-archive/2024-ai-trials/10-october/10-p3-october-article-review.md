@@ -16,6 +16,8 @@ October 3 of 3: October Article Review
 
 Measuring Sound
 
+![October 3 of 3: October Article Review](./10-p3-october-article-review.png)
+
 Image created with [Flux.1 dev](https://github.com/black-forest-labs/flux) and [VTracer](https://github.com/visioncortex/vtracer)
 
 ## Preface
@@ -66,6 +68,7 @@ Claude surprised me by creating a dashboard with supplementary information and i
 
 - Analyst 1 used a narrower scoring range (6.52-8.59)
 - Analyst 2 used a wider range (4.80-9.45)
+
 2. **Content Type Patterns:**
 
 - Cultural/community-focused articles scored higher
@@ -81,6 +84,7 @@ The meta-analysis from o1-preview included text-based charts, they made me sad. 
 - First-hand cultural accounts scored highest (8.90-9.45)
 - Authority-based narratives scored lowest (4.80-5.20)
 - Religious perspectives maintained middle-range scores (7.30-7.90)
+
 2. Temporal Trends:
 
 - Colonial-era pieces showed more cultural bias and scored lower

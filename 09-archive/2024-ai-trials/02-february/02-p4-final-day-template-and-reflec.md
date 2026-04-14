@@ -16,6 +16,8 @@ February 4 of 8: Final-Day Template and Reflection Criteria
 
 Professionals to Specialists
 
+![February 4 of 8: Final-Day Template and Reflection Criteria](./02-p4-final-day-template-and-reflec.png)
+
 Image created with [Flux.1 dev](https://github.com/black-forest-labs/flux) and [VTracer](https://github.com/visioncortex/vtracer)
 
 ## Preface
@@ -300,7 +302,7 @@ You're welcome! I'm glad we could collaborate to produce a respectful and accura
 
 It's common for customers and users to assume they are at fault when something goes awry. I've witnessed this scenario unfold numerous times in my professional career. However, there are instances where the user inadvertently causes issues for one reason or another. During the update of the role based on my observations in this run, I discovered that the image instructions had been lost. It's unclear whether the updates were needed or if the performance would have met expectations had they been included. Nevertheless, the updates are an enhancement, and I've already invested enough time into resolving this issue.
 
-*contemplates this turn of events while stroking goatee*
+_contemplates this turn of events while stroking goatee_
 
 While composing this article I had reason to reference the prior article, and it turns out that the portion of the instructions Claude had repeated were, in fact, the ones on images. At any rate, they've been restored on my local files until such a time as they become irrelevant.
 

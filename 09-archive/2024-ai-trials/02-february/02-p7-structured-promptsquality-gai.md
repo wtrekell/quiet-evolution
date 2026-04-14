@@ -16,6 +16,8 @@ February 7 of 8: Structured Prompts—Quality Gains and Harder Error Correction
 
 Leveling the Playing Field
 
+![February 7 of 8: Structured Prompts—Quality Gains and Harder Error Correction](./02-p7-structured-promptsquality-gai.png)
+
 Image created with [Flux.1 dev](https://github.com/black-forest-labs/flux) and [VTracer](https://github.com/visioncortex/vtracer)
 
 ## Preface

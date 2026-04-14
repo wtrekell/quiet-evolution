@@ -16,16 +16,11 @@ status: published
 
 From Vague Prompts & Poor Planning to Hallucinations & False Fixes
 
-![Illustration of a woman in a purple blazer analyzing broken charts on a blue wall, symbolizing AI hallucinations and failed prompt experiments.](./250901-the-count-that-couldnt.png)
-*Artwork created with Midjourney v6.1*
+![Illustration of a woman in a purple blazer analyzing broken charts on a blue wall, symbolizing AI hallucinations and failed prompt experiments.](./250901-the-count-that-couldnt.png) _Artwork created with Midjourney v6.1_
 
 This first in a five-part series documenting my attempt to measure the AI and human contributions in AI-augmented writing. What began as a simple experiment with vague prompts and weak planning turned into a cautionary tale about hallucinations, lost context, and the real cost of trusting AI too much.
 
-• **Part 1: The Count That Couldn’t**
-• Part 2: [Algorithmic Theatre](https://quietevolution.substack.com/p/ai-sycophancy-browser-failures)
-• Part 3: [Crash Course in Collaboration](https://quietevolution.substack.com/p/ai-collaboration-crash-course)
-• Part 4: [Victory in a New Venue](https://quietevolution.substack.com/p/ai-transparency-pipeline-google-colab)
-• Part 5: [Not Magic, Beyond Measure](https://quietevolution.substack.com/p/ai-collaboration-beyond-measure)
+• **Part 1: The Count That Couldn’t** • Part 2: [Algorithmic Theatre](https://quietevolution.substack.com/p/ai-sycophancy-browser-failures) • Part 3: [Crash Course in Collaboration](https://quietevolution.substack.com/p/ai-collaboration-crash-course) • Part 4: [Victory in a New Venue](https://quietevolution.substack.com/p/ai-transparency-pipeline-google-colab) • Part 5: [Not Magic, Beyond Measure](https://quietevolution.substack.com/p/ai-collaboration-beyond-measure)
 
 > TL;DR:After 45 hours, my initial attempt to measure the true author of contributions to articles had failed. What began as a simple JSON object became a mess of Python scripts, fictional functions, and AI claiming success while churning out empty files. The hard lesson is that the “Human Tax” of inadequate preparation can cost as much as any “AI Tax.”
 
@@ -45,7 +40,7 @@ I started with JSON because that’s what I was familiar with. I started with co
 
 I mentioned it to ChatGPT, which added JSON and improved the results. Then it was sentences, then paragraphs. Soon I had a JSON object that grew over 11,000 characters and collapsed every time I fed it versions of an actual post.
 
-XML had worked for me with heavier processes in the past, so I switched to Claude, which is optimized for it [[1]](https://quietevolution.substack.com/p/ai-fairy-tax-vague-prompts-hallucinations#§citations-and-resources). The entire system groaned under the weight of trying to juggle content analysis and visualization. The results were marginally better, enough to produce a few weak visualizations before we’d blown past the context window.
+XML had worked for me with heavier processes in the past, so I switched to Claude, which is optimized for it [1](https://quietevolution.substack.com/p/ai-fairy-tax-vague-prompts-hallucinations#§citations-and-resources). The entire system groaned under the weight of trying to juggle content analysis and visualization. The results were marginally better, enough to produce a few weak visualizations before we’d blown past the context window.
 
 ## An AI Trust Exercise
 
@@ -62,11 +57,11 @@ To avoid the same complexity that had doomed earlier attempts, I split the proce
 ```text
 Previous  | Current   | Word          | Sentence      | Paragraph
 Version   | Version   | Retention (%) | Retention (%) | Retention (%)
---------- | --------- | ------------- | ------------- | ------------- 
-Draft     | Refined   | 39.48         | 2.22          | 0.0      
-Refined   | Edited    | 43.35         | 0.0           | 0.0      
-Edited    | Final     | 53.9          | 0.0           | 0.0      
-Draft     | Final     | 48.52         | 1.11          | 3.45     
+--------- | --------- | ------------- | ------------- | -------------
+Draft     | Refined   | 39.48         | 2.22          | 0.0
+Refined   | Edited    | 43.35         | 0.0           | 0.0
+Edited    | Final     | 53.9          | 0.0           | 0.0
+Draft     | Final     | 48.52         | 1.11          | 3.45
 ```
 
 The first script went surprisingly well. With clear, sequential instructions, the AI produced something I could actually run. It processed all four versions of a test article without complaint, returning word counts, character counts, and other metrics. For someone who couldn’t read Python, it felt like magic after the prior experience.
@@ -81,12 +76,12 @@ The second script shattered the illusion completely. What seemed like magic was 
 - Version 5 dropped functionality and pointed at files that didn’t exist.
 
 ```text
-Index       | Draft      | Refined     | Edited     | Final 
+Index       | Draft      | Refined     | Edited     | Final
 ----------- | ---------- | ----------- | ---------- | ----------
 Draft       | 1.0        | 0.356       | 0.5427     | 0.4361
 Refined     | 0.356      | 1.0         | 0.328      | 0.3109
 Edited      | 0.5427     | 0.328       | 1.0        | 0.5531
-Final       | 0.4361     | 0.3109      | 0.5531     | 1.0   
+Final       | 0.4361     | 0.3109      | 0.5531     | 1.0
 ```
 
 Through it all, the AI kept congratulating itself. Each “finished” run produced CSVs with half-empty columns, calculations that didn’t add up, or percentages that broke math itself.

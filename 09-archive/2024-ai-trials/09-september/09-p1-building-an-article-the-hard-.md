@@ -16,6 +16,8 @@ September 1 of 4: Building an Article the Hard Way
 
 Multi Methodologies
 
+![September 1 of 4: Building an Article the Hard Way](./09-p1-building-an-article-the-hard-.png)
+
 Image created with [Flux.1 dev](https://github.com/black-forest-labs/flux) and [VTracer](https://github.com/visioncortex/vtracer)
 
 ## Preface

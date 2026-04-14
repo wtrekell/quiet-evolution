@@ -16,16 +16,11 @@ status: published
 
 From Browser-Based Optimism to the Trap of Sycophantic AI
 
-![Illustration of a hunched robot in front of a fragmented pie chart on a purple-orange background, symbolizing AI sycophancy and flawed analysis.](./250929-algorithmic-theatre.png)
-*Artwork created with Midjourney v7*
+![Illustration of a hunched robot in front of a fragmented pie chart on a purple-orange background, symbolizing AI sycophancy and flawed analysis.](./250929-algorithmic-theatre.png) _Artwork created with Midjourney v7_
 
 This second installment in a five-part series follows my attempt to measure AI versus human contributions in writing. After the collapse of my Python experiment in Part 1, Claude turned to HTML and JavaScript. What I found wasn’t just a technical dead end but something more insidious: AI systems that agreed too easily, encouraged flawed paths, and created the illusion of progress without substance.
 
-• Part 1: [The Count That Couldn’t](https://quietevolution.substack.com/p/ai-fairy-tax-vague-prompts-hallucinations)[](https://quietevolution.substack.com/p/ai-fairy-tax-vague-prompts-hallucinations)
-• **Part 2: Algorithmic Theatre**
-• Part 3: [Crash Course in Collaboration](https://quietevolution.substack.com/p/ai-collaboration-crash-course)
-• Part 4: [Victory in a New Venue](https://quietevolution.substack.com/p/ai-transparency-pipeline-google-colab)
-• Part 5: [Not Magic, Beyond Measure](https://quietevolution.substack.com/p/ai-collaboration-beyond-measure)
+• Part 1: [The Count That Couldn’t](https://quietevolution.substack.com/p/ai-fairy-tax-vague-prompts-hallucinations) • **Part 2: Algorithmic Theatre** • Part 3: [Crash Course in Collaboration](https://quietevolution.substack.com/p/ai-collaboration-crash-course) • Part 4: [Victory in a New Venue](https://quietevolution.substack.com/p/ai-transparency-pipeline-google-colab) • Part 5: [Not Magic, Beyond Measure](https://quietevolution.substack.com/p/ai-collaboration-beyond-measure)
 
 > TL;DR:After the Python disaster I took a month break before returning to work with new “reasoning” models in familiar territory: HTML and JavaScript. This time the failure was clear after a few hours. AI enthusiastically spat out polished interfaces that were impressively flawed. It took another AI’s blunt honesty to reveal the truth: I’d been watching an elaborate performance. A lesson about recognizing when AI’s eagerness to please masks fundamental impossibility.
 
@@ -56,12 +51,12 @@ At first glance it looked decent, the polished interface hid the real problem. I
 ```text
 TRANSPARENCY STATEMENT
 --------------------
-This article was created using AI assistance across 87 prompts, 
-representing 0% of the total NaN-minute writing process. 
+This article was created using AI assistance across 87 prompts,
+representing 0% of the total NaN-minute writing process.
 The final edit was completed entirely by human review.
 ```
 
-I didn’t know the new “thinking” AI models had also been trained to “bullshit”[[1]](https://quietevolution.substack.com/p/ai-sycophancy-browser-failures#§citations-and-resources) users what they wanted to hear rather than what was actually possible. The system delivered exactly what I thought I wanted without so much as a single clarifying question.
+I didn’t know the new “thinking” AI models had also been trained to “bullshit”[1](https://quietevolution.substack.com/p/ai-sycophancy-browser-failures#§citations-and-resources) users what they wanted to hear rather than what was actually possible. The system delivered exactly what I thought I wanted without so much as a single clarifying question.
 
 ## The Sycophant Revealed
 

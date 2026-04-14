@@ -16,6 +16,8 @@ October 1 of 3: Sound—Where Noise Meets Structure
 
 Measuring Sound
 
+![October 1 of 3: Sound—Where Noise Meets Structure](./10-p1-sound-where-noise-meets-struc.png)
+
 Image created with [Flux.1 dev](https://github.com/black-forest-labs/flux) and [VTracer](https://github.com/visioncortex/vtracer)
 
 ## Preface
@@ -65,14 +67,14 @@ With questions of each AI addressed, I moved on to the analysis of existing temp
 
 I tasked each of the AIs with analyzing and comparing two existing templates to get an understanding of how the two stacked up against each other.
 
-***Claude's template:***
+**_Claude's template:_**
 
 - Offered a thorough framework for writing about cultural events
 - Featured a detailed outline addressing key elements
 - Extensive guidelines might overwhelm some writers
 - Rigid structure could restrict flexibility
 
-***GPT-4o's template:***
+**_GPT-4o's template:_**
 
 - Had a narrative-driven style for reader engagement and immersion
 - Included customized guidance for various events, increasing adaptability
@@ -152,7 +154,7 @@ Upon reflection, I realized that the varying quality of AI-generated articles I'
 
 Claude's template, while covering the same key points, remains more concise and less prescriptive. This approach appears to leave more room for the AI's "author role" to function effectively. In contrast, o1-preview's version, while emphasizing important aspects, uses more prescriptive language that could potentially constrain the AI author's creative freedom.
 
-*When I began experimenting with AI models months ago, I hypothesized that providing detailed context about roles, articles, and tones would yield better results than simple prompts. I applied more direction in the wording and increased structure in the prompts when I encountered issues, which rewarded me with positive results. However, I've now realized that this approach may have become overly restrictive. By continuing to provide increasing amounts of detail across various components of the process, I potentially limited AI creativity.*
+_When I began experimenting with AI models months ago, I hypothesized that providing detailed context about roles, articles, and tones would yield better results than simple prompts. I applied more direction in the wording and increased structure in the prompts when I encountered issues, which rewarded me with positive results. However, I've now realized that this approach may have become overly restrictive. By continuing to provide increasing amounts of detail across various components of the process, I potentially limited AI creativity._
 
 ---
 

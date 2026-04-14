@@ -16,6 +16,8 @@ December 1 of 2: Autonomy and the AI Trials
 
 Almost Autonomous
 
+![December 1 of 2: Autonomy and the AI Trials](./12-p1-autonomy-and-the-ai-trials.png)
+
 Image created with [Flux.1 dev](https://github.com/black-forest-labs/flux) and [VTracer](https://github.com/visioncortex/vtracer)
 
 ## Preface

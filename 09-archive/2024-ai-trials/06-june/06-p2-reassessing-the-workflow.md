@@ -16,6 +16,8 @@ June 2 of 3: Reassessing the Workflow
 
 Mock Human
 
+![June 2 of 3: Reassessing the Workflow](./06-p2-reassessing-the-workflow.png)
+
 Image created with [Flux.1 dev](https://github.com/black-forest-labs/flux) and [VTracer](https://github.com/visioncortex/vtracer)
 
 ## Preface
@@ -59,7 +61,7 @@ I received an updated outline of the experiments, including a multi-part recomme
 
 **Expected Outcome**: Insights into how maintaining a consistent tone affects the quality and Note:
 
-*This role was employed without any built-in instructions to provide direction. Multiple prompts were necessary to refine the output.*
+_This role was employed without any built-in instructions to provide direction. Multiple prompts were necessary to refine the output._
 
 ---
 
@@ -220,12 +222,15 @@ Analyzing the tone and writing style of the 12 articles, we observe varying degr
 1. **c1b1.docx, c1b2.docx, c1b3.docx**:
 
 - The tone is uniformly professional and respectful, effectively capturing the cultural richness of Eid celebrations. The style is engaging, with c1b1.docx showing particular depth in its exploration of cultural nuances. The consistency in respectful and enriching language is notable across these articles.
+
 2. **c2e1.docx, c2e2.docx, c2e3.docx**:
 
 - These articles maintain a factual and educational tone with a clear intent to inform and engage the reader about Eid in Egypt. The style is descriptive and vivid, especially in c2e1.docx, which excels in presenting a dynamic picture of the celebrations. There is slight variability in the depth of cultural insight, but overall, the consistency in maintaining an informative and respectful tone is evident.
+
 3. **g1b1.docx, g1b2.docx, g1b3.docx**:
 
 - The writing style is richly detailed and well-structured, particularly in g1b1.docx and g1b3.docx, which provide thorough insights into the celebrations. The tone across these articles is consistently warm and inclusive, though g1b2.docx falls slightly short in engagement and depth compared to its counterparts.
+
 4. **g2e1.docx, g2e2.docx, g2e3.docx**:
 
 - These articles present a clear and articulate portrayal of Eid celebrations, with a focus on unity and community spirit. The tone is consistently celebratory and inclusive, promoting a sense of communal harmony. The writing style in g2e1.docx stands out for its ability to weave historical context seamlessly with modern practices, offering a holistic view of the festival.

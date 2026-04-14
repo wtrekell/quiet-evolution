@@ -14,6 +14,8 @@ status: published
 
 Documenting Global Festivities
 
+![Documenting Global Festivities](./0-p0-documenting-global-festivities.png)
+
 Image created with [Flux.1 dev](https://github.com/black-forest-labs/flux) and [VTracer](https://github.com/visioncortex/vtracer)
 
 ## Preface
@@ -24,7 +26,7 @@ This post was part of a year-long [initiative where I experimented with AI to cr
 
 In 2024, I conducted a project to experiment with AI to gain a better understanding of its capabilities and how it might be used in real-world scenarios.
 
-*Although my professional experience isn't directly in AI, I am deeply interested in its potential. This series will explore how these celebrations can serve as practical examples to observe the capabilities and limitations of current AI technologies. Each month, I will document how these AI models perform in generating relevant content and images, offering insights into their evolving capabilities and areas needing improvement.*
+_Although my professional experience isn't directly in AI, I am deeply interested in its potential. This series will explore how these celebrations can serve as practical examples to observe the capabilities and limitations of current AI technologies. Each month, I will document how these AI models perform in generating relevant content and images, offering insights into their evolving capabilities and areas needing improvement._
 
 Throughout the year, I will share observations on the effectiveness of these AI tools, examining both successes and challenges. This approach aims to realistically assess and document AI's progress and practicality in a dynamic, real-world context.
 

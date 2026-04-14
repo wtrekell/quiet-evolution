@@ -17,24 +17,23 @@ status: published
 
 An Experiment in Creative Collaboration
 
-![Prompt engineering, AI collaboration, UX brainstorming—blue robot and woman in a suit analyze a wall of sticky notes and design ideas.](./250704-when-ai-brainstorming-stole-the-story.png)
-*Created with Figma, Pixelmator Pro, and Midjourney v7*
+![Prompt engineering, AI collaboration, UX brainstorming—blue robot and woman in a suit analyze a wall of sticky notes and design ideas.](./250704-when-ai-brainstorming-stole-the-story.png) _Created with Figma, Pixelmator Pro, and Midjourney v7_
 
 Early last week, I was struggling to get a few AI agents to identify the need for a new agent, define it, and set it on a task. I got two talking and the third agent created, but the instructions on what it was expected to do got lost. That's a story for another time though.
 
-While wrestling with those agents, I realized I'd been putting off planning a series of articles about practical AI use in office environments beyond single-task workflows.ar tasks. Rather than keep spinning my wheels hunting for the perfect topic, I pivoted. What if I made the *process* of AI-powered brainstorming the experiment itself?
+While wrestling with those agents, I realized I'd been putting off planning a series of articles about practical AI use in office environments beyond single-task workflows.ar tasks. Rather than keep spinning my wheels hunting for the perfect topic, I pivoted. What if I made the _process_ of AI-powered brainstorming the experiment itself?
 
 > TL;DR:Using ChatGPT o3, I developed a comprehensive prompt using three creative frameworks, but had to negotiate for complete results when the AI initially provided arbitrary sampling instead of a comprehensive list. Testing the final prompt across several AI models revealed that two of the three converged on topics I'd recently been exploring and that had also appeared in recent Anthropic research.
 
 ### Oh GPT o3, Prompt me Please
 
-I had ChatGPT o3 create a prompt which showed the process for using three creative frameworks to create article ideas. I specifically asked for a prompt that would have each AI give me *all* the results in one response to see if outputs would get mangled before I got started in earnest.
+I had ChatGPT o3 create a prompt which showed the process for using three creative frameworks to create article ideas. I specifically asked for a prompt that would have each AI give me _all_ the results in one response to see if outputs would get mangled before I got started in earnest.
 
 Unsurprisingly, o3 had decided to limit results to nine ideas. When I asked about it, the AI explained it was balancing "signal-to-noise." I explained the fundamental problem. The AI was making editorial decisions without showing its work, leaving me no way to evaluate the quality of the 9 I received against the options I'd never see.
 
 > How would I know if I was getting the best ideas,the worst ones, or just the first three that popped out?
 
-The AI proposed a compromise: generate *all* the ideas first, score each on Trend Fit, Novelty, and Practical Impact, then rank them to surface the best performers. When I confirmed "That means it would have to provide all of them, show me the scores, and expand on the 9," it delivered a solution that satisfied my need for oversight without producing the brainstorming equivalent of "War & Peace." This approach offered transparent, scored ranking that moved from arbitrary sampling to deliberate selection. Oddly, I got a novel anyway. This is just the simplified outline:
+The AI proposed a compromise: generate _all_ the ideas first, score each on Trend Fit, Novelty, and Practical Impact, then rank them to surface the best performers. When I confirmed "That means it would have to provide all of them, show me the scores, and expand on the 9," it delivered a solution that satisfied my need for oversight without producing the brainstorming equivalent of "War & Peace." This approach offered transparent, scored ranking that moved from arbitrary sampling to deliberate selection. Oddly, I got a novel anyway. This is just the simplified outline:
 
 - Intro: Brief role instruction for UX/product/service designers
 - Task Overview: Step-by-step process for research, ideation, scoring, selection
@@ -45,7 +44,7 @@ The AI proposed a compromise: generate *all* the ideas first, score each on Tren
 
 The resulting prompt was comprehensive, to say the least. To reduce the risk of each AI wandering off in its own direction, I asked for it to XML-size the prompt and throw in some fries.
 
-*See the full Markdown and XML prompts*
+_See the full Markdown and XML prompts_
 
 ## Prompt Frameworks Brainstorming Storm
 
@@ -178,27 +177,27 @@ You are a research assistant for UX, product, and service designers.
 
 1. **Quick scan:** Search the web for the most current topics, pain points, and emerging trends in UX, product, and service design (use any browser/search tool available).
 
-2. **Ideation:** Using what you just learned, brainstorm **15 article concepts**—**five per framework**:  
-   - **SCAMPER** (draw from its seven verbs)  
-   - **Six Thinking Hats**  
-   - **Lotus Blossom** (start with a central UX theme and branch)  
-   For every idea, give:  
-   - A catchy **title**  
-   - A 1-to-2 sentence **summary**  
+2. **Ideation:** Using what you just learned, brainstorm **15 article concepts**—**five per framework**:
+   - **SCAMPER** (draw from its seven verbs)
+   - **Six Thinking Hats**
+   - **Lotus Blossom** (start with a central UX theme and branch)
+   For every idea, give:
+   - A catchy **title**
+   - A 1-to-2 sentence **summary**
    - The **specific principle** (e.g., “SCAMPER – Combine”)
 
-3. **Score & rank:** For all 15 ideas, assign a 0-10 score for each of:  
-   - **Trend Fit** (relevance to the trends you found)  
-   - **Novelty** (freshness vs. what’s already out there)  
-   - **Practical Impact** (how actionable it is for designers)  
-   Add them for a **Total Score**.  
+3. **Score & rank:** For all 15 ideas, assign a 0-10 score for each of:
+   - **Trend Fit** (relevance to the trends you found)
+   - **Novelty** (freshness vs. what’s already out there)
+   - **Practical Impact** (how actionable it is for designers)
+   Add them for a **Total Score**.
    **Sort ideas within each framework by Total Score (highest→lowest).**
 
 4. **Select winners:** Take the **top three ideas in each framework** (9 winners total).
 
-5. **Expand winners:** For each of the nine winners, provide a concise expansion with:  
-   - **Who it helps most** (target reader)  
-   - **3-4 takeaway bullets** (what they’ll learn/act on)  
+5. **Expand winners:** For each of the nine winners, provide a concise expansion with:
+   - **Who it helps most** (target reader)
+   - **3-4 takeaway bullets** (what they’ll learn/act on)
    - **Suggested visual or example** to include in the article
 
 6. **Output everything in ONE response** using **all three sections below, in this order, and nothing else.**
@@ -228,11 +227,11 @@ You are a research assistant for UX, product, and service designers.
 ## Expanded Concepts (Top 9)
 
 ### The Frictionless Feedback Loop — SCAMPER • Substitute
-**Who it helps most:** Product managers and UX researchers in SaaS  
-**Key takeaways:**  
-- Embed feedback directly into product touchpoints  
-- Reduce user drop-off with intuitive, one-tap surveys  
-- Analyze and act on qualitative data in real time  
+**Who it helps most:** Product managers and UX researchers in SaaS
+**Key takeaways:**
+- Embed feedback directly into product touchpoints
+- Reduce user drop-off with intuitive, one-tap surveys
+- Analyze and act on qualitative data in real time
 **Suggested visual:** Annotated flow diagram of an in-app feedback journey
 
 ### …
@@ -333,14 +332,14 @@ You are a research assistant for UX, product, and service designers.
 ## Expanded Concepts (Top 9)
 
 ### {Title of Winner 1} — SCAMPER • Substitute
-**Who it helps most:** {Target reader}  
-**Key takeaways:**  
-- Bullet 1  
-- Bullet 2  
-- Bullet 3  
+**Who it helps most:** {Target reader}
+**Key takeaways:**
+- Bullet 1
+- Bullet 2
+- Bullet 3
 **Suggested visual:** {Visual/exercise/example}
 
-### {Title of Winner 2} — SCAMPER • …  
+### {Title of Winner 2} — SCAMPER • …
 …
     ]]></section>
   </markdownTemplates>

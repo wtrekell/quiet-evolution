@@ -16,6 +16,8 @@ November 1 of 3: Identifying Hallucinations
 
 Self Realization
 
+![November 1 of 3: Identifying Hallucinations](./11-p1-identifying-hallucinations.png)
+
 Image created with [Flux.1 dev](https://github.com/black-forest-labs/flux) and [VTracer](https://github.com/visioncortex/vtracer)
 
 ## Preface

@@ -16,16 +16,11 @@ status: published
 
 The Solution That Finally Counted: Google Colab
 
-![Illustration of a robot facing a large orange and purple line chart with sharp data fluctuations, symbolizing AI pipelines, measurement, and reproducible transparency.](./251102-victory-in-a-new-venue.png)
-*Artwork created with Figma and Midjourney v7*
+![Illustration of a robot facing a large orange and purple line chart with sharp data fluctuations, symbolizing AI pipelines, measurement, and reproducible transparency.](./251102-victory-in-a-new-venue.png) _Artwork created with Figma and Midjourney v7_
 
 This is the fourth in a series documenting my attempts to build a system that tracks human versus AI contributions in writing. After learning to collaborate rather than command, I discovered the missing piece wasn’t better prompts or smarter models. It was letting the AI specify the right environment to actually execute what it promised.
 
-• Part 1: [The Count That Couldn’t](https://quietevolution.substack.com/p/ai-fairy-tax-vague-prompts-hallucinations)
-• Part 2: [Algorithmic Theatre](https://quietevolution.substack.com/p/ai-sycophancy-browser-failures)
-• Part 3: [Crash Course in Collaboration](https://quietevolution.substack.com/p/ai-collaboration-crash-course)
-• **Part 4: Victory in a New Venue**
-• Part 5: [Not Magic, Beyond Measure](https://quietevolution.substack.com/p/ai-collaboration-beyond-measure)
+• Part 1: [The Count That Couldn’t](https://quietevolution.substack.com/p/ai-fairy-tax-vague-prompts-hallucinations) • Part 2: [Algorithmic Theatre](https://quietevolution.substack.com/p/ai-sycophancy-browser-failures) • Part 3: [Crash Course in Collaboration](https://quietevolution.substack.com/p/ai-collaboration-crash-course) • **Part 4: Victory in a New Venue** • Part 5: [Not Magic, Beyond Measure](https://quietevolution.substack.com/p/ai-collaboration-beyond-measure)
 
 > TL;DR:After five failed attempts across three languages, moving to Google Colab opened doors I didn’t know existed. I’d never even heard of it before. A mysterious cell ran for 90 minutes and delivered 3,647 lines of analysis with fourteen decimals of precision. Consistent and reproducible. The solution wasn’t better prompts or smarter code. It was letting the AI specify the right venue, then learning that segmentation, visibility, and patience aren’t obstacles to collaboration. They’re what makes it work.
 
@@ -43,7 +38,7 @@ The notebook let me split scripts into stages. What would’ve been multiple fil
 
 I watched as Claude transformed from code generator to educator. It wasn’t just solving my problem. It was ensuring I understood the solution.
 
-Claude produced a Python scripts, some  twice the size of anything I’d received before, each designed to run in its own cell in the notebook followed by a request for confirmation.
+Claude produced a Python scripts, some twice the size of anything I’d received before, each designed to run in its own cell in the notebook followed by a request for confirmation.
 
 Each function included what it did, in some cases it would add why it mattered. After months of black-box solutions, I had a patient tutor explaining every step. This was acknowledging the actual complexity of the problem and helping the dope that showed up with a silly little script understand the purpose of the code.
 
