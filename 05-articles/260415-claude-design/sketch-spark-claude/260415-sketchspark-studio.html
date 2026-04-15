@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=1280" />
+    <title>SketchSpark — Studio</title>
+    <link rel="stylesheet" href="src/qe-tokens.css" />
+    <link rel="stylesheet" href="src/app.css" />
+
+    <script
+      src="https://unpkg.com/react@18.3.1/umd/react.development.js"
+      integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L"
+      crossorigin="anonymous"
+    ></script>
+    <script
+      src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js"
+      integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm"
+      crossorigin="anonymous"
+    ></script>
+    <script
+      src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js"
+      integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y"
+      crossorigin="anonymous"
+    ></script>
+  </head>
+  <body>
+    <div id="root"></div>
+
+    <script type="text/babel" src="src/Brandmark.jsx"></script>
+    <script type="text/babel" src="src/Shell.jsx"></script>
+    <script type="text/babel" src="src/Mockups.jsx"></script>
+    <script type="text/babel" src="src/InputView.jsx"></script>
+    <script type="text/babel" src="src/GenerateView.jsx"></script>
+    <script type="text/babel" src="src/ResultsView.jsx"></script>
+    <script type="text/babel" src="src/RefineView.jsx"></script>
+
+    <script type="text/babel">
+      const {useState, useEffect} = React;
+
+      // Fix: Brandmark is exported as default from its module. Since we're loading via
+      // script tag (no module system), it assigns to window. But the file uses
+      // 'export default' which Babel won't handle without a module. Redeclare here:
+      // (Brandmark.jsx uses 'export default' — we need to patch it)
+
+      const TWEAK_DEFAULTS = /*EDITMODE-BEGIN*/ {
+        theme: 'dark',
+        density: 'compact',
+        resultsLayout: 'filmstrip',
+      }; /*EDITMODE-END*/
+
+      function App() {
+        const [theme, setTheme] = useState(TWEAK_DEFAULTS.theme);
+        const [density, setDensity] = useState(TWEAK_DEFAULTS.density);
+        const [resultsLayout, setResultsLayout] = useState(TWEAK_DEFAULTS.resultsLayout);
+        const [tweaksOpen, setTweaksOpen] = useState(false);
+
+        const [view, setView] = useState(() => localStorage.getItem('ss_view') || 'upload');
+        const [sketch, setSketch] = useState(0);
+        const [selectedOption, setSelectedOption] = useState(0);
+
+        useEffect(() => {
+          localStorage.setItem('ss_view', view);
+        }, [view]);
+
+        useEffect(() => {
+          document.documentElement.setAttribute('data-theme', theme);
+          document.documentElement.setAttribute('data-density', density);
+        }, [theme, density]);
+
+        // Tweaks host integration
+        useEffect(() => {
+          function onMsg(e) {
+            const d = e.data || {};
+            if (d.type === '__activate_edit_mode') setTweaksOpen(true);
+            if (d.type === '__deactivate_edit_mode') setTweaksOpen(false);
+          }
+          window.addEventListener('message', onMsg);
+          window.parent.postMessage({type: '__edit_mode_available'}, '*');
+          return () => window.removeEventListener('message', onMsg);
+        }, []);
+
+        function persistTweak(key, val) {
+          window.parent.postMessage({type: '__edit_mode_set_keys', edits: {[key]: val}}, '*');
+        }
+
+        const strategies = ['faithful', 'grid', 'editorial', 'minimal'];
+        const labels = ['Faithful', 'Card Grid', 'Editorial Stack', 'Minimal Focus'];
+
+        const sessionName =
+          view === 'upload'
+            ? 'new-session'
+            : view === 'generate'
+              ? 'overview.png · generating'
+              : view === 'results'
+                ? 'overview.png · 4 options'
+                : 'overview.png · refining ' + labels[selectedOption];
+
+        return (
+          <div className='app' data-screen-label={'sketchspark-' + view}>
+            <Chrome
+              viewName={view}
+              setViewName={setView}
+              theme={theme}
+              setTheme={(v) => {
+                setTheme(v);
+                persistTweak('theme', v);
+              }}
+              density={density}
+              setDensity={(v) => {
+                setDensity(v);
+                persistTweak('density', v);
+              }}
+              sessionName={sessionName}
+            />
+            <Sidebar viewName={view} setViewName={setView} />
+
+            <main className='main'>
+              {view === 'upload' && (
+                <InputView onStart={() => setView('generate')} sketch={sketch} setSketch={setSketch} />
+              )}
+              {view === 'generate' && (
+                <GenerateView onDone={() => setView('results')} goBack={() => setView('upload')} sketch={sketch} />
+              )}
+              {view === 'results' && (
+                <ResultsView
+                  onSelect={(i) => {
+                    setSelectedOption(i);
+                    setView('refine');
+                  }}
+                  goBack={() => setView('generate')}
+                  sketch={sketch}
+                  layout={resultsLayout}
+                  density={density}
+                />
+              )}
+              {view === 'refine' && (
+                <RefineView
+                  selectedIdx={selectedOption}
+                  strategies={strategies}
+                  labels={labels}
+                  goBack={() => setView('results')}
+                  density={density}
+                />
+              )}
+            </main>
+
+            {tweaksOpen && (
+              <TweaksPanel
+                theme={theme}
+                setTheme={(v) => {
+                  setTheme(v);
+                  persistTweak('theme', v);
+                }}
+                density={density}
+                setDensity={(v) => {
+                  setDensity(v);
+                  persistTweak('density', v);
+                }}
+                resultsLayout={resultsLayout}
+                setResultsLayout={(v) => {
+                  setResultsLayout(v);
+                  persistTweak('resultsLayout', v);
+                }}
+                view={view}
+                setView={setView}
+              />
+            )}
+          </div>
+        );
+      }
+
+      function TweaksPanel({theme, setTheme, density, setDensity, resultsLayout, setResultsLayout, view, setView}) {
+        return (
+          <div
+            style={{
+              position: 'fixed',
+              bottom: 20,
+              right: 20,
+              zIndex: 200,
+              width: 280,
+              background: 'var(--qe-bg-elev)',
+              border: '1px solid var(--qe-border)',
+              borderRadius: 10,
+              boxShadow: 'var(--qe-shadow-lg)',
+              padding: 14,
+              fontSize: 12,
+            }}
+          >
+            <div style={{display: 'flex', alignItems: 'center', gap: 6, marginBottom: 10}}>
+              <div style={{fontFamily: 'var(--qe-font-serif)', fontStyle: 'italic', fontWeight: 600, fontSize: 16}}>
+                Tweaks
+              </div>
+              <div style={{flex: 1}} />
+              <span style={{fontSize: 10, color: 'var(--qe-fg-3)', fontFamily: 'var(--qe-font-mono)'}}>qe·v2</span>
+            </div>
+
+            <TweakRow label='Theme'>
+              <MiniSeg
+                value={theme}
+                setValue={setTheme}
+                options={[
+                  ['light', 'Light'],
+                  ['dark', 'Dark'],
+                ]}
+              />
+            </TweakRow>
+
+            <TweakRow label='Density'>
+              <MiniSeg
+                value={density}
+                setValue={setDensity}
+                options={[
+                  ['comfortable', 'Cozy'],
+                  ['compact', 'Compact'],
+                ]}
+              />
+            </TweakRow>
+
+            <TweakRow label='Results layout'>
+              <MiniSeg
+                value={resultsLayout}
+                setValue={setResultsLayout}
+                options={[
+                  ['grid22', '2×2'],
+                  ['featured', 'Featured'],
+                  ['filmstrip', 'Filmstrip'],
+                ]}
+              />
+            </TweakRow>
+
+            <div style={{marginTop: 10, paddingTop: 10, borderTop: '1px dashed var(--qe-border)'}}>
+              <TweakRow label='Jump to step'>
+                <select
+                  value={view}
+                  onChange={(e) => setView(e.target.value)}
+                  style={{
+                    width: '100%',
+                    padding: '4px 6px',
+                    fontSize: 11,
+                    border: '1px solid var(--qe-border)',
+                    borderRadius: 4,
+                    background: 'var(--qe-bg)',
+                    color: 'var(--qe-fg-1)',
+                    fontFamily: 'inherit',
+                  }}
+                >
+                  <option value='upload'>1 · Input</option>
+                  <option value='generate'>2 · Generate</option>
+                  <option value='results'>3 · Results</option>
+                  <option value='refine'>4 · Refine</option>
+                </select>
+              </TweakRow>
+            </div>
+          </div>
+        );
+      }
+      function TweakRow({label, children}) {
+        return (
+          <div style={{marginTop: 8}}>
+            <div
+              style={{
+                fontSize: 10,
+                color: 'var(--qe-fg-2)',
+                textTransform: 'uppercase',
+                letterSpacing: '0.1em',
+                marginBottom: 4,
+              }}
+            >
+              {label}
+            </div>
+            {children}
+          </div>
+        );
+      }
+      function MiniSeg({value, setValue, options}) {
+        return (
+          <div
+            style={{
+              display: 'flex',
+              background: 'var(--qe-bg-sunken)',
+              border: '1px solid var(--qe-border)',
+              borderRadius: 4,
+              padding: 2,
+            }}
+          >
+            {options.map(([v, l]) => (
+              <button
+                key={v}
+                onClick={() => setValue(v)}
+                style={{
+                  flex: 1,
+                  padding: '4px 0',
+                  fontSize: 11,
+                  background: v === value ? 'var(--qe-teal)' : 'transparent',
+                  color: v === value ? 'var(--qe-cream-warm)' : 'var(--qe-fg-1)',
+                  border: 'none',
+                  borderRadius: 3,
+                  cursor: 'pointer',
+                  fontFamily: 'inherit',
+                }}
+              >
+                {l}
+              </button>
+            ))}
+          </div>
+        );
+      }
+
+      // Brandmark was defined with `export default` in JSX. Babel-standalone treats
+      // `export default` in the global script as an error. Re-declare a local one:
+      // (Actually the file uses `import React` too — swap via shim before loading)
+
+      ReactDOM.createRoot(document.getElementById('root')).render(<App />);
+    </script>
+  </body>
+</html>

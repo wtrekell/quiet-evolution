@@ -1,0 +1,211 @@
+/* ============================================================
+   Quiet Evolution — Colors & Type (adapted for SketchSpark)
+   Pacific Northwest: deep water, moss, fog, cedar.
+   ============================================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Fira+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Fira+Code:wght@400;500&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&display=swap');
+
+:root {
+  /* Raw palette */
+  --qe-teal: rgb(70, 117, 140);
+  --qe-teal-dark: rgb(52, 90, 108);
+  --qe-teal-deeper: rgb(34, 60, 74);
+  --qe-teal-ink: rgb(22, 38, 48);
+  --qe-teal-soft: rgb(205, 221, 228);
+
+  --qe-sage: rgb(125, 161, 149);
+  --qe-sage-soft: rgb(210, 223, 217);
+  --qe-sage-deep: rgb(90, 122, 112);
+
+  --qe-pacific: rgb(110, 159, 170);
+  --qe-thistle: rgb(149, 126, 143);
+  --qe-cedar: rgb(178, 83, 52);
+  --qe-cedar-soft: rgb(229, 196, 182);
+  --qe-sun: rgb(249, 226, 175);
+
+  --qe-cream: rgb(255, 254, 250);
+  --qe-cream-warm: rgb(255, 251, 242);
+  --qe-cream-dim: rgb(244, 240, 232);
+  --qe-white: rgb(255, 255, 255);
+  --qe-ink: rgb(58, 58, 58);
+  --qe-ink-soft: rgb(99, 99, 99);
+  --qe-ink-faint: rgb(160, 160, 160);
+  --qe-ink-whisper: rgb(220, 216, 208);
+  --qe-black: rgb(0, 0, 0);
+
+  /* Semantic tokens - default LIGHT theme */
+  --qe-bg: var(--qe-cream);
+  --qe-bg-elev: var(--qe-white);
+  --qe-bg-sunken: var(--qe-cream-dim);
+  --qe-chrome: var(--qe-teal-deeper); /* app chrome (sidebar/topbar) - darker even in light */
+  --qe-chrome-fg: var(--qe-cream-warm);
+  --qe-chrome-border: rgba(255, 251, 242, 0.08);
+
+  --qe-surface: var(--qe-cream);
+  --qe-surface-alt: var(--qe-teal-soft);
+
+  --qe-fg-1: var(--qe-ink);
+  --qe-fg-2: var(--qe-ink-soft);
+  --qe-fg-3: var(--qe-ink-faint);
+  --qe-fg-inverse: var(--qe-cream-warm);
+  --qe-brand: var(--qe-teal);
+  --qe-brand-alt: var(--qe-sage);
+  --qe-accent: var(--qe-cedar);
+
+  --qe-rule: var(--qe-sage);
+  --qe-rule-soft: var(--qe-teal-soft);
+  --qe-border: var(--qe-ink-whisper);
+  --qe-border-strong: var(--qe-ink);
+  --qe-focus-ring: rgba(70, 117, 140, 0.35);
+
+  /* Type families */
+  --qe-font-serif: 'Lora', Georgia, 'Times New Roman', serif;
+  --qe-font-sans: 'Fira Sans', ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --qe-font-mono: 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Type scale */
+  --qe-fs-display: 96px;
+  --qe-fs-h1: 44px;
+  --qe-fs-h2: 32px;
+  --qe-fs-h3: 24px;
+  --qe-fs-h4: 20px;
+  --qe-fs-lead: 18px;
+  --qe-fs-body: 14px; /* denser pro-tool body */
+  --qe-fs-small: 13px;
+  --qe-fs-caption: 12px;
+  --qe-fs-micro: 11px;
+
+  /* Radii */
+  --qe-radius-sm: 4px;
+  --qe-radius-md: 8px;
+  --qe-radius-lg: 14px;
+  --qe-radius-xl: 24px;
+  --qe-radius-pill: 999px;
+
+  /* Spacing */
+  --qe-space-1: 4px;
+  --qe-space-2: 8px;
+  --qe-space-3: 12px;
+  --qe-space-4: 16px;
+  --qe-space-5: 20px;
+  --qe-space-6: 28px;
+  --qe-space-7: 40px;
+  --qe-space-8: 56px;
+  --qe-space-9: 80px;
+
+  --qe-rule-thick: 6px;
+  --qe-rule-medium: 5px;
+  --qe-rule-thin: 3px;
+
+  --qe-shadow-sm: 0 1px 2px rgba(34, 60, 74, 0.08);
+  --qe-shadow-md: 0 6px 22px rgba(34, 60, 74, 0.1);
+  --qe-shadow-lg: 0 20px 50px rgba(34, 60, 74, 0.16);
+
+  /* Density (default = comfortable) */
+  --d-row-h: 40px;
+  --d-ctrl-h: 32px;
+  --d-pad-x: 14px;
+  --d-gap: 12px;
+  --d-panel-pad: 20px;
+}
+
+/* Compact density */
+[data-density='compact'] {
+  --d-row-h: 32px;
+  --d-ctrl-h: 26px;
+  --d-pad-x: 10px;
+  --d-gap: 8px;
+  --d-panel-pad: 14px;
+  --qe-fs-body: 13px;
+  --qe-fs-small: 12px;
+}
+
+/* Dark chrome */
+[data-theme='dark'] {
+  --qe-bg: var(--qe-teal-ink);
+  --qe-bg-elev: var(--qe-teal-deeper);
+  --qe-bg-sunken: rgb(14, 26, 34);
+  --qe-chrome: rgb(12, 22, 28);
+  --qe-chrome-fg: var(--qe-cream-warm);
+  --qe-chrome-border: rgba(255, 251, 242, 0.06);
+
+  --qe-surface: var(--qe-teal-deeper);
+  --qe-surface-alt: rgb(40, 70, 86);
+
+  --qe-fg-1: var(--qe-cream-warm);
+  --qe-fg-2: rgba(255, 251, 242, 0.72);
+  --qe-fg-3: rgba(255, 251, 242, 0.48);
+  --qe-fg-inverse: var(--qe-ink);
+
+  --qe-border: rgba(255, 251, 242, 0.1);
+  --qe-border-strong: rgba(255, 251, 242, 0.28);
+  --qe-rule: var(--qe-sage-deep);
+  --qe-rule-soft: rgba(125, 161, 149, 0.22);
+  --qe-focus-ring: rgba(125, 161, 149, 0.45);
+
+  --qe-shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.5);
+  --qe-shadow-md: 0 6px 22px rgba(0, 0, 0, 0.55);
+  --qe-shadow-lg: 0 20px 50px rgba(0, 0, 0, 0.65);
+}
+
+/* Base */
+html,
+body {
+  margin: 0;
+  background: var(--qe-bg);
+  color: var(--qe-fg-1);
+  font-family: var(--qe-font-sans);
+  font-size: var(--qe-fs-body);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+* {
+  box-sizing: border-box;
+}
+button {
+  font-family: inherit;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(125, 161, 149, 0.35);
+  border-radius: 6px;
+  border: 2px solid transparent;
+  background-clip: padding-box;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(125, 161, 149, 0.55);
+  border: 2px solid transparent;
+  background-clip: padding-box;
+}
+
+/* Rules */
+.qe-rule-thick {
+  height: var(--qe-rule-thick);
+  background: var(--qe-rule);
+  width: 100%;
+}
+.qe-rule-medium {
+  height: var(--qe-rule-medium);
+  background: var(--qe-rule);
+  width: 100%;
+}
+.qe-rule-thin {
+  height: var(--qe-rule-thin);
+  background: var(--qe-rule);
+  width: 100%;
+}
+
+/* Focus */
+:focus-visible {
+  outline: 2px solid var(--qe-focus-ring);
+  outline-offset: 2px;
+}
