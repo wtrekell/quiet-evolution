@@ -1,0 +1,13 @@
+{
+  "name": "case-study-critic",
+  "terms": [
+    "case-study-critic"
+  ],
+  "paths": [
+    "*/agents/case-study-critic.md"
+  ],
+  "exclude": [
+    "*/_displaced/*",
+    "*/.sessions/*"
+  ]
+}

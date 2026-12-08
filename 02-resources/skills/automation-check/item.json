@@ -1,0 +1,27 @@
+{
+  "name": "automation-check",
+  "terms": [
+    "automation-check"
+  ],
+  "paths": [
+    "*/skills/automation-check/*",
+    "/Users/trekell/.claude/skills/automation-check",
+    "/Users/trekell/.claude/skills/automation-check/*",
+    "/Users/trekell/Repositories/proteus/dotfiles/claude/.claude/skills/automation-check",
+    "/Users/trekell/Repositories/proteus/dotfiles/claude/.claude/skills/automation-check/*",
+    "/Users/trekell/Repositories/proteus/toolchain/dotfiles/claude/.claude/skills/automation-check",
+    "/Users/trekell/Repositories/proteus/toolchain/dotfiles/claude/.claude/skills/automation-check/*",
+    "/Users/trekell/evolve/.claude/skills/automation-check",
+    "/Users/trekell/evolve/.claude/skills/automation-check/*"
+  ],
+  "exclude": [],
+  "library": {
+    "category": "skills",
+    "versions": [
+      "skills/261101-140216/proteus-dotfiles-automation-check_v1.0.0",
+      "skills/261101-203849/proteus-dotfiles-automation-check_v2.0.0",
+      "skills/261106-102006/proteus-dotfiles-automation-check_v3.0.0",
+      "skills/261126-092831/evolve-automation-check_v4.0.0"
+    ]
+  }
+}

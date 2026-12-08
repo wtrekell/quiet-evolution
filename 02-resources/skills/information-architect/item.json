@@ -1,0 +1,19 @@
+{
+  "name": "information-architect",
+  "terms": [
+    "information-architect"
+  ],
+  "paths": [
+    "*/skills/information-architect/*",
+    "/Users/trekell/Repositories/proteus/02-claude-code/arden-trillian/skills/information-architect",
+    "/Users/trekell/Repositories/proteus/02-claude-code/arden-trillian/skills/information-architect/*"
+  ],
+  "exclude": [],
+  "library": {
+    "category": "skills",
+    "versions": [
+      "skills/260927-145736/proteus-arden-trillian-information-architect_v1.0.0",
+      "skills/261006-130411/proteus-arden-trillian-information-architect_v2.0.0"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "name": "hook-require-git-approval",
+  "terms": [
+    "require-git-approval"
+  ],
+  "paths": [
+    "*/hooks/require-git-approval.py",
+    "*/hooks/test_require_git_approval.py",
+    "/Users/trekell/.claude/hooks/require-git-approval.py",
+    "/Users/trekell/.claude/hooks/test_require_git_approval.py",
+    "/Users/trekell/Repositories/marathon/tycho/claude-files/hooks/require-git-approval.py",
+    "/Users/trekell/Repositories/marathon/tycho/claude-files/hooks/test_require_git_approval.py",
+    "/Users/trekell/Repositories/proteus/dotfiles/claude/.claude/hooks/require-git-approval.py",
+    "/Users/trekell/Repositories/proteus/dotfiles/claude/.claude/hooks/test_require_git_approval.py",
+    "/Users/trekell/Repositories/proteus/toolchain/dotfiles/claude/.claude/hooks/require-git-approval.py",
+    "/Users/trekell/Repositories/proteus/toolchain/dotfiles/claude/.claude/hooks/test_require_git_approval.py",
+    "/Users/trekell/evolve/.claude/hooks/require-git-approval.py",
+    "/Users/trekell/evolve/.claude/hooks/test_require_git_approval.py"
+  ],
+  "exclude": [],
+  "library": {
+    "category": "hooks",
+    "versions": [
+      "hooks/261101-140216/proteus-dotfiles-hook-require-git-approval_v1.0.0",
+      "hooks/261101-200733/proteus-dotfiles-hook-require-git-approval_v2.0.0",
+      "hooks/261112-150436/proteus-dotfiles-hook-require-git-approval_v3.0.0",
+      "hooks/261115-121301/proteus-dotfiles-hook-require-git-approval_v4.0.0",
+      "hooks/261126-165447/evolve-hook-require-git-approval_v5.0.0",
+      "hooks/261130-160611/marathon-tycho-hook-require-git-approval_v6.0.0"
+    ]
+  }
+}

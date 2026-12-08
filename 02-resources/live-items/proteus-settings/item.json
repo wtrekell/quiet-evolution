@@ -1,0 +1,12 @@
+{
+  "name": "proteus-settings",
+  "terms": [],
+  "paths": [
+    "*/proteus/.claude/settings.json",
+    "*/proteus/.claude/settings.local.json"
+  ],
+  "exclude": [
+    "*/_displaced/*",
+    "*/.sessions/*"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "name": "omlx",
+  "terms": [],
+  "paths": [
+    "*/skills/omlx/*",
+    "/Users/trekell/.claude/skills/omlx",
+    "/Users/trekell/.claude/skills/omlx/*",
+    "/Users/trekell/Repositories/proteus/toolchain/dotfiles/claude/.claude/skills/omlx",
+    "/Users/trekell/Repositories/proteus/toolchain/dotfiles/claude/.claude/skills/omlx/*",
+    "/Users/trekell/evolve/.claude/skills/omlx",
+    "/Users/trekell/evolve/.claude/skills/omlx/*"
+  ],
+  "exclude": [],
+  "library": {
+    "category": "skills",
+    "versions": [
+      "skills/261115-121301/proteus-dotfiles-omlx_v1.0.0",
+      "skills/261119-153749/proteus-dotfiles-omlx_v2.0.0",
+      "skills/261126-092831/evolve-omlx_v3.0.0"
+    ]
+  }
+}

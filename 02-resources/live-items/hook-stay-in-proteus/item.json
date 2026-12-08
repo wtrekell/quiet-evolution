@@ -1,0 +1,13 @@
+{
+  "name": "hook-stay-in-proteus",
+  "terms": [
+    "stay-in-proteus"
+  ],
+  "paths": [
+    "*/hooks/stay-in-proteus.py"
+  ],
+  "exclude": [
+    "*/_displaced/*",
+    "*/.sessions/*"
+  ]
+}

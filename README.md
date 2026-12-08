@@ -1,38 +1,29 @@
 # Quiet Evolution
 
-**UX Design isn’t being replaced. The definition of the role is.**
+Public archive of articles, working logs, prototypes, and Claude Code review artifacts.
 
-We’ve always designed for people. Understanding what they need, reducing friction, providing clear feedback and consistent messaging. **Designing trust.**
+## Repository Layout
 
-Now agents act on people’s behalf. We’re designing how people and systems work together. Defining where boundaries belong, clarifying what can be undone, deciding when to hand off control. **Building trust.**
+| Directory | Contents |
+| --- | --- |
+| [`02-resources/`](02-resources/README.md) | **Claude Code Resources & Review Archive** — 48 reviewed hooks, skills, subagents, rules, `CLAUDE.md` files, settings, and reference files evaluated against 1,011 sessions |
+| [`05-articles/`](05-articles/) | **Articles & Companion Material** — article drafts, working logs, and prototypes |
+| [`09-archive/`](09-archive/) | **Archive (2024–2025)** — earlier essays, the 2024 AI Trials series, and original visual assets |
 
-Practical strategies for working with AI, grounded in UX design and human judgment.
+## 02-resources — Claude Code Review Archive
 
-[Subscribe now](https://quietevolution.substack.com/subscribe?)
+- **[Overview](02-resources/README.md)** — directory layout, verdict totals, and rebuild instructions
+- **[Interactive Report Cards](02-resources/overarching-report-cards.html)** — self-contained HTML page (open locally in a browser) with verdict breakdown chart, table view, and expandable cards for all 48 items
+- **[Overarching Report](02-resources/overarching-report.md)** — executive summary of what worked, open items, mechanism-fit changes, and review limits
+- **[Item Report Index](02-resources/report-index.md)** — all 48 items grouped by type with verdict, status, session count, severity, and links to local reports and snapshots
 
-## Who This Is For
+## 05-articles
 
-What experience design means is changing, regardless of your job title. Maybe you’re starting to integrate AI into your workflows. Or you’re seeing agents become increasingly relevant to the work you do and want to get started. Perhaps you’re already designing how they work with people. Wherever you are, you’re making decisions about interaction, oversight, and trust.
+- **[Claude Design Preview](05-articles/260415-claude-design/260415-claude-design.md)** — hands-on evaluation of Anthropic's design preview, with the [brand log](05-articles/260415-claude-design/claude-design-brand-log.md) and [product log](05-articles/260415-claude-design/claude-design-product-log.md)
+- **[SketchSpark Studio Prototype (Offline HTML)](05-articles/260415-claude-design/sketch-spark-claude/260415-sketchspark-studio-offline.html)** — standalone self-contained HTML prototype (open locally in a browser); source version in [260415-sketchspark-studio.html](05-articles/260415-claude-design/sketch-spark-claude/260415-sketchspark-studio.html) and [`sketch-spark-claude/`](05-articles/260415-claude-design/sketch-spark-claude/)
 
-Quiet Evolution is for designers who’d rather understand three approaches well than collect thirty techniques and half as many tools. It’s for designers who want to expand what they can deliver without chasing every new tool or surrendering the judgment that makes their work theirs.
+## 09-archive
 
-## What You’ll Find
-
-How to collaborate with AI and define systems where people and agents work together. How trust gets built through transparency and lost through hidden automation. What oversight actually looks like when it works.
-
-The practical foundation that matters. Learn to work with agents, evaluate what they produce, and build skills that grow over time instead of collecting tools that become outdated.
-
-Weekly, when I give the agents enough time to send it:
-
-- **Guides** on techniques for research, prototyping, and delivery.
-- **Frameworks** with workflows and patterns you can build on.
-- **Resources** including prompts, templates, and tools ready to use.
-- **Perspective** on what deserves your attention and what doesn’t.
-
-## About Me
-
-I’m William. I’ve spent thirty years solving design problems and building foundational systems at NASA, Amazon, and AWS. I started on an Apple IIe and a Commodore 64, taught myself the first version of Photoshop, and built my first website when you could learn HTML in a week just by viewing someone else’s source code.
-
-I live on Bainbridge Island, Washington, with my wife, our sons, and dogs who think stray LEGO bricks make perfectly good chew toys.
-
-[Subscribe now](https://quietevolution.substack.com/subscribe?)
+- **[2025 Articles](09-archive/2025-articles/index.md)** — 17 archived essays from *Syntax & Empathy*
+- **[2024 AI Trials](09-archive/2024-ai-trials/)** — 55 posts from a year-long series of monthly AI workflow experiments
+- **[2025 Visual Assets](09-archive/2025-s-and-e-banners/README.md)** — original banners and illustrations from *Syntax & Empathy*

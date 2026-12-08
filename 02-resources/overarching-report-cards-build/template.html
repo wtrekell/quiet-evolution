@@ -1,0 +1,583 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Claude Code items: what worked, by type</title>
+    <style>
+      .viz-root {
+        color-scheme: light;
+        --page: #f9f9f9;
+        --surface-1: #ffffff;
+        --text-primary: #191919;
+        --text-secondary: #666666;
+        --grid: #e7e7e7;
+        --axis: #c2c2c2;
+        --border: rgba(11, 11, 11, 0.1);
+        --v-keep: #257de0;
+        --v-update: #f47230;
+        --v-retired: #f2a600;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root:where(:not([data-theme="light"])) .viz-root {
+          color-scheme: dark;
+          --page: #0b0b0b;
+          --surface-1: #191919;
+          --text-primary: #efefef;
+          --text-secondary: #9c9c9c;
+          --grid: #303030;
+          --axis: #474747;
+          --border: rgba(255, 255, 255, 0.1);
+          --v-keep: #338ced;
+          --v-update: #e76624;
+          --v-retired: #d28e05;
+        }
+      }
+      :root[data-theme="dark"] .viz-root {
+        color-scheme: dark;
+        --page: #0b0b0b;
+        --surface-1: #191919;
+        --text-primary: #efefef;
+        --text-secondary: #9c9c9c;
+        --grid: #303030;
+        --axis: #474747;
+        --border: rgba(255, 255, 255, 0.1);
+        --v-keep: #338ced;
+        --v-update: #e76624;
+        --v-retired: #d28e05;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+      }
+      .viz-root {
+        min-height: 100vh;
+        padding: 32px 24px 64px;
+        background: var(--page);
+        color: var(--text-primary);
+        font: 14px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif;
+      }
+      .wrap {
+        max-width: 1240px;
+        margin: 0 auto;
+      }
+      h1 {
+        margin: 0;
+        font-size: 20px;
+        font-weight: 600;
+      }
+      .lede {
+        margin: 4px 0 20px;
+        color: var(--text-secondary);
+        max-width: 80ch;
+      }
+      code {
+        font: 12.5px ui-monospace, SFMono-Regular, Menlo, monospace;
+      }
+      .card {
+        background: var(--surface-1);
+        border: 1px solid var(--border);
+        border-radius: 8px;
+        padding: 16px;
+        margin: 0;
+      }
+
+      figcaption .title {
+        font-size: 16px;
+        font-weight: 600;
+      }
+      figcaption .subtitle {
+        color: var(--text-secondary);
+        margin-bottom: 12px;
+      }
+      .legend {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 16px;
+        margin-bottom: 8px;
+        color: var(--text-secondary);
+        font-size: 13px;
+      }
+      .legend span {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+      }
+      .swatch {
+        width: 12px;
+        height: 12px;
+        border-radius: 2px;
+        flex: none;
+      }
+      .rows {
+        display: grid;
+        grid-template-columns: max-content 1fr;
+        column-gap: 12px;
+        align-items: center;
+      }
+      .rows .name {
+        text-align: right;
+      }
+      .rows .track {
+        display: flex;
+        align-items: center;
+        gap: 2px;
+        min-height: 32px;
+        border-left: 1px solid var(--axis);
+        padding-right: 40px;
+      }
+      .bar {
+        height: 20px;
+        min-width: 2px;
+        position: relative;
+        outline-offset: 2px;
+      }
+      .bar.end {
+        border-radius: 0 4px 4px 0;
+      }
+      .bar:hover,
+      .bar:focus-visible {
+        filter: brightness(1.12);
+      }
+      .bar::before {
+        content: "";
+        position: absolute;
+        inset: -6px -1px;
+      }
+      .bar .in {
+        position: absolute;
+        left: 6px;
+        top: 0;
+        line-height: 20px;
+        font-size: 12px;
+        font-weight: 600;
+        color: #ffffff;
+        font-variant-numeric: tabular-nums;
+      }
+      .bar.v-retired .in {
+        color: #0b0b0b;
+      }
+      .tip-value {
+        margin-left: 6px;
+        font-weight: 600;
+        font-variant-numeric: tabular-nums;
+      }
+      .v-keep {
+        background: var(--v-keep);
+      }
+      .v-update {
+        background: var(--v-update);
+      }
+      .v-retired {
+        background: var(--v-retired);
+      }
+
+      details {
+        margin-top: 12px;
+        font-size: 13px;
+      }
+      summary {
+        cursor: pointer;
+        width: max-content;
+        color: var(--text-secondary);
+      }
+      table {
+        border-collapse: collapse;
+        margin-top: 8px;
+        font-variant-numeric: tabular-nums;
+      }
+      th,
+      td {
+        padding: 4px 16px 4px 0;
+        text-align: left;
+        border-bottom: 1px solid var(--grid);
+        font-weight: 400;
+      }
+      thead th {
+        color: var(--text-secondary);
+      }
+      td.num,
+      th.num {
+        text-align: right;
+      }
+
+      h2 {
+        font-size: 16px;
+        font-weight: 600;
+        margin: 32px 0 12px;
+        display: flex;
+        gap: 8px;
+        align-items: baseline;
+      }
+      h2 .n {
+        color: var(--text-secondary);
+        font-weight: 400;
+        font-size: 13px;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+        gap: 12px;
+        align-items: start;
+      }
+      .item h3 {
+        margin: 0;
+        font: 600 14px ui-monospace, SFMono-Regular, Menlo, monospace;
+        overflow-wrap: anywhere;
+      }
+      .item .type {
+        color: var(--text-secondary);
+        font-size: 12.5px;
+        margin: 2px 0 10px;
+        overflow-wrap: anywhere;
+      }
+      .chips {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px;
+        margin-bottom: 10px;
+      }
+      .chip {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        border: 1px solid var(--axis);
+        border-radius: 999px;
+        padding: 1px 9px;
+        font-size: 12px;
+      }
+      .chip.quiet {
+        color: var(--text-secondary);
+        border-color: var(--grid);
+      }
+      .chip .dot {
+        width: 8px;
+        height: 8px;
+        border-radius: 50%;
+      }
+      .becomes {
+        font-size: 13px;
+        margin: 0 0 10px;
+        padding-left: 10px;
+        border-left: 2px solid var(--axis);
+      }
+      .becomes .k {
+        color: var(--text-secondary);
+      }
+      .item .summary {
+        margin: 0;
+      }
+      .item details h4 {
+        margin: 12px 0 4px;
+        font-size: 12px;
+        font-weight: 600;
+        color: var(--text-secondary);
+        text-transform: none;
+      }
+      .item details p,
+      .item details ul,
+      .item details ol {
+        margin: 0 0 6px;
+        overflow-wrap: anywhere;
+      }
+      .item details ul,
+      .item details ol {
+        padding-left: 18px;
+      }
+      .item a {
+        color: inherit;
+      }
+
+      #tooltip {
+        position: fixed;
+        z-index: 10;
+        pointer-events: none;
+        max-width: 280px;
+        padding: 8px 10px;
+        background: var(--surface-1);
+        border: 1px solid var(--border);
+        border-radius: 6px;
+        box-shadow: 0 4px 16px rgba(0, 0, 0, 0.16);
+        font-size: 13px;
+      }
+      #tooltip[hidden] {
+        display: none;
+      }
+      #tooltip .v {
+        font-weight: 600;
+        font-size: 15px;
+      }
+      #tooltip .k {
+        color: var(--text-secondary);
+        display: flex;
+        align-items: center;
+        gap: 6px;
+      }
+      #tooltip .key {
+        width: 12px;
+        height: 2px;
+        border-radius: 1px;
+        flex: none;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="viz-root">
+      <div class="wrap">
+        <header>
+          <h1>Claude Code items: what worked, by type</h1>
+          <p class="lede">
+            One card per item in <code>report-index.md</code>, grouped by item type. Each card carries the
+            report's verdict, whether the item sat on the right mechanism, and the report's own text on what
+            worked, what failed and why.
+          </p>
+        </header>
+
+        <figure class="card">
+          <figcaption>
+            <div class="title">Verdicts by item type</div>
+            <div class="subtitle">Items per type, split by the report's verdict.</div>
+          </figcaption>
+          <div class="legend" id="legend"></div>
+          <div class="rows" id="chart"></div>
+          <details>
+            <summary>Table view</summary>
+            <table id="chart-table">
+              <thead></thead>
+              <tbody></tbody>
+            </table>
+          </details>
+        </figure>
+
+        <main id="cards"></main>
+      </div>
+      <div id="tooltip" role="status" hidden></div>
+    </div>
+
+    <script>
+      (() => {
+      const ITEMS = __DATA__;
+      const REPO_BASE = "https://github.com/wtrekell/quiet-evolution/blob/main/02-resources/";
+      function reportUrl(path) {
+        if (location.protocol === "file:" || location.hostname === "localhost" || location.hostname === "127.0.0.1") {
+          return path;
+        }
+        const preview = location.search.slice(1);
+        if (/^https:\/\/github\.com\//.test(preview)) {
+          return new URL(path, preview).href;
+        }
+        const raw = preview.match(/^https:\/\/raw\.githubusercontent\.com\/([^/]+)\/([^/]+)\/([^/]+)\/(.*)$/);
+        if (raw) {
+          const [, user, repo, ref, file] = raw;
+          return new URL(path, `https://github.com/${user}/${repo}/blob/${ref}/${file}`).href;
+        }
+        return new URL(path, REPO_BASE).href;
+      }
+      const TYPES = ["Hooks", "Skills", "Subagents", "Rules", "CLAUDE.md files", "Settings", "Reference files"];
+      const VERDICTS = [
+        { key: "keep", name: "Keep", cls: "v-keep" },
+        { key: "update", name: "Update", cls: "v-update" },
+        { key: "retired, correctly", name: "Retired, correctly", cls: "v-retired" },
+      ];
+      const FITS = [
+        { key: "right", name: "Right type" },
+        { key: "part", name: "Right type, part belongs elsewhere" },
+        { key: "wrong", name: "Better as another type" },
+        { key: "moved", name: "Moved to another type" },
+      ];
+      const VERDICT = Object.fromEntries(VERDICTS.map((v) => [v.key, v]));
+      const FIT = Object.fromEntries(FITS.map((f) => [f.key, f]));
+      const order = (list, key) => list.findIndex((x) => x.key === key);
+
+      const el = (tag, cls, text) => {
+        const node = document.createElement(tag);
+        if (cls) node.className = cls;
+        if (text !== undefined) node.textContent = text;
+        return node;
+      };
+
+      // Inline `code` and **bold**, built with text nodes only.
+      function inline(parent, text) {
+        text.split(/(`[^`]+`|\*\*[^*]+\*\*)/).forEach((part) => {
+          if (part.startsWith("`") && part.length > 2) parent.append(el("code", "", part.slice(1, -1)));
+          else if (part.startsWith("**") && part.length > 4) parent.append(el("strong", "", part.slice(2, -2)));
+          else if (part) parent.append(document.createTextNode(part));
+        });
+      }
+      function prose(parent, text) {
+        let list = null;
+        for (const raw of text.split("\n")) {
+          const line = raw.trim();
+          if (!line) continue;
+          const bullet = line.match(/^(-|\d+\.)\s+(.*)$/);
+          if (bullet) {
+            const tag = bullet[1] === "-" ? "ul" : "ol";
+            if (!list || list.tagName.toLowerCase() !== tag) {
+              list = el(tag);
+              parent.append(list);
+            }
+            inline(list.appendChild(el("li")), bullet[2]);
+          } else {
+            list = null;
+            inline(parent.appendChild(el("p")), line);
+          }
+        }
+      }
+
+      // Tooltip
+      const tooltip = document.getElementById("tooltip");
+      function showTip(lines, x, y) {
+        tooltip.replaceChildren(...lines);
+        tooltip.hidden = false;
+        const box = tooltip.getBoundingClientRect();
+        const left = Math.min(x + 12, window.innerWidth - box.width - 8);
+        const top = y - box.height - 12 < 8 ? y + 16 : y - box.height - 12;
+        tooltip.style.left = `${Math.max(8, left)}px`;
+        tooltip.style.top = `${top}px`;
+      }
+      function attachTip(bar, build) {
+        bar.tabIndex = 0;
+        bar.addEventListener("pointermove", (e) => showTip(build(), e.clientX, e.clientY));
+        bar.addEventListener("pointerleave", () => (tooltip.hidden = true));
+        bar.addEventListener("focus", () => {
+          const r = bar.getBoundingClientRect();
+          showTip(build(), r.left + r.width / 2, r.top);
+        });
+        bar.addEventListener("blur", () => (tooltip.hidden = true));
+      }
+
+      // Chart
+      const legend = document.getElementById("legend");
+      for (const v of VERDICTS) {
+        const item = el("span");
+        item.append(el("i", `swatch ${v.cls}`), document.createTextNode(v.name));
+        legend.append(item);
+      }
+      function renderChart(items) {
+        const chart = document.getElementById("chart");
+        const thead = document.querySelector("#chart-table thead");
+        const tbody = document.querySelector("#chart-table tbody");
+        chart.replaceChildren();
+        tbody.replaceChildren();
+        const head = el("tr");
+        head.append(el("th", "", "Type"), ...VERDICTS.map((v) => el("th", "num", v.name)), el("th", "num", "Total"));
+        thead.replaceChildren(head);
+
+        const counts = TYPES.map((t) => {
+          const of = items.filter((i) => i.section === t);
+          return { type: t, total: of.length, by: VERDICTS.map((v) => of.filter((i) => i.verdict === v.key).length) };
+        });
+        const max = Math.max(1, ...counts.map((c) => c.total));
+        const bars = [];
+        for (const c of counts) {
+          const track = el("div", "track");
+          const present = VERDICTS.map((v, k) => ({ v, n: c.by[k] })).filter((s) => s.n > 0);
+          present.forEach(({ v, n }, k) => {
+            const bar = el("div", `bar ${v.cls}${k === present.length - 1 ? " end" : ""}`);
+            bar.style.width = `${(n / max) * 100}%`;
+            bar.setAttribute("role", "img");
+            bar.setAttribute("aria-label", `${c.type}, ${v.name}: ${n} of ${c.total}`);
+            attachTip(bar, () => {
+              const k2 = el("div", "k");
+              k2.append(el("span", `key ${v.cls}`), document.createTextNode(v.name));
+              return [el("div", "v", `${n} of ${c.total}`), k2, el("div", "k", c.type)];
+            });
+            bars.push([bar, n]);
+            track.append(bar);
+          });
+          track.append(el("span", "tip-value", String(c.total)));
+          chart.append(el("div", "name", c.type), track);
+
+          const tr = el("tr");
+          tr.append(el("td", "", c.type), ...c.by.map((n) => el("td", "num", String(n))), el("td", "num", String(c.total)));
+          tbody.append(tr);
+        }
+        // A count goes inside a segment only where it fits.
+        for (const [bar, n] of bars) {
+          if (bar.offsetWidth >= 14 + String(n).length * 8) bar.append(el("span", "in", String(n)));
+        }
+      }
+
+      // Cards
+      function card(i) {
+        const node = el("article", "card item");
+        node.append(el("h3", "", i.name));
+        inline(node.appendChild(el("div", "type")), i.type || i.section);
+
+        const chips = el("div", "chips");
+        const v = el("span", "chip");
+        v.append(el("i", `dot ${VERDICT[i.verdict].cls}`), document.createTextNode(VERDICT[i.verdict].name));
+        chips.append(v, el("span", "chip", FIT[i.fit].name), el("span", "chip quiet", i.status));
+        chips.append(el("span", "chip quiet", `${i.sessions} session${i.sessions === 1 ? "" : "s"}`));
+        node.append(chips);
+
+        if (i.to) {
+          const becomes = el("p", "becomes");
+          becomes.append(el("span", "k", i.fit === "moved" ? "Became: " : "Fits better as: "));
+          inline(becomes, i.to);
+          node.append(becomes);
+        }
+        inline(node.appendChild(el("p", "summary")), i.summary.replace(/\s+/g, " "));
+
+        const details = el("details");
+        details.append(el("summary", "", "What worked, what failed, right mechanism"));
+        details.addEventListener(
+          "toggle",
+          () => {
+            for (const [title, body] of [
+              ["Scope", i.scope],
+              ["What worked", i.worked],
+              ["What failed", i.failed],
+              ["Right mechanism", i.mechanism],
+            ]) {
+              if (!body) continue;
+              details.append(el("h4", "", title));
+              prose(details, body);
+            }
+            if (i.path) {
+              const link = el("a", "", "Open the item report");
+              const href = reportUrl(i.path);
+              link.href = href;
+              if (/^https?:\/\//.test(href)) {
+                link.target = "_blank";
+                link.rel = "noopener noreferrer";
+              }
+              details.appendChild(el("p")).append(link);
+            }
+          },
+          { once: true },
+        );
+        node.append(details);
+        return node;
+      }
+      function renderCards(items) {
+        const root = document.getElementById("cards");
+        root.replaceChildren();
+        for (const t of TYPES) {
+          const of = items
+            .filter((i) => i.section === t)
+            .sort(
+              (a, b) =>
+                order(VERDICTS, a.verdict) - order(VERDICTS, b.verdict) ||
+                b.sessions - a.sessions ||
+                a.name.localeCompare(b.name),
+            );
+          if (!of.length) continue;
+          const h2 = el("h2", "", t);
+          h2.append(el("span", "n", `${of.length} item${of.length === 1 ? "" : "s"}`));
+          const grid = el("div", "grid");
+          grid.append(...of.map(card));
+          root.append(h2, grid);
+        }
+      }
+
+      window.addEventListener("resize", () => renderChart(ITEMS));
+      renderChart(ITEMS);
+      renderCards(ITEMS);
+      })();
+    </script>
+  </body>
+</html>

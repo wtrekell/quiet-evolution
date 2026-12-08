@@ -1,0 +1,211 @@
+{
+  "requirements": [
+    {
+      "id": "R01",
+      "section": "Overview",
+      "level": "must",
+      "need": "The people and the task: who was trying to do what, in what setting.",
+      "why": "A reader has to place the work before judging it. The case-study structure opens with people and task, and the recruiter accounts ask that the problem be identifiable without reading every word.",
+      "evidence": "The person's opening requests; descriptions of the material and its users in the record.",
+      "basis": "case-study-templates/261123-1910-2027-ux-case-study-structure.md §1; portfolio-research/261102-ux-portfolio-recruiter-evidence-corrected-final.md C012/C014"
+    },
+    {
+      "id": "R02",
+      "section": "Overview",
+      "level": "must",
+      "need": "Project type, dates and actual state: employment, client, independent or learning work; concept, working prototype, evaluated, handed off, released or stopped.",
+      "why": "Reviewers discount work whose status is unclear, and an independent project presented as shipped product work damages trust.",
+      "evidence": "Dated session records; commit and file records; the author's statement of project type.",
+      "basis": "case-study-templates/261123-1910-2027-ux-case-study-structure.md §1; evidence-capture/261123-1634-principal-designer-portfolio-template-system.md T2"
+    },
+    {
+      "id": "R03",
+      "section": "Overview",
+      "level": "must",
+      "need": "The author's role and the collaborators, including AI agents treated as collaborators with named responsibilities.",
+      "why": "Unclear personal contribution is the failure the hiring sources return to most. Seniority is read from scope, decisions and influence.",
+      "evidence": "Who gave each instruction and made each choice in the record; agent definitions and briefs.",
+      "basis": "portfolio-research/261102-ux-portfolio-recruiter-evidence-corrected-final.md C010; case-study-templates/261123-1910-2027-ux-case-study-structure.md §3"
+    },
+    {
+      "id": "R04",
+      "section": "Overview",
+      "level": "must",
+      "need": "The supported result, stated at the top, with the main limitation stated in the body where it bears.",
+      "why": "The opening has to carry the case for a reader who reads nothing else: Nielsen Norman Group advises writing so \"Readers can stop reading at any point on the page and still come away with the main point\" (Schade, \"Inverted Pyramid\", 2018). A desired result must not stand in for an achieved one.",
+      "evidence": "Delivered files, check results and recorded decisions; an explicit statement of what was not measured.",
+      "basis": "case-study-templates/261123-1910-2027-ux-case-study-structure.md §1; portfolio-research/261102-ux-portfolio-recruiter-evidence-corrected-final.md C004, C011"
+    },
+    {
+      "id": "R05",
+      "section": "Overview",
+      "level": "helpful",
+      "need": "A representative artifact and a caption that says what to notice and what the author contributed.",
+      "why": "Reviewers look for craft they can inspect. An artifact without a caption proves nothing.",
+      "evidence": "A diagram, schema, table or file the record shows being produced, with its location.",
+      "basis": "evidence-capture/261123-1634-principal-designer-portfolio-template-system.md T9 artifact plan; case-study-templates/261123-1910-2027-ux-case-study-structure.md Presentation rules"
+    },
+    {
+      "id": "R06",
+      "section": "Problem and intended change",
+      "level": "must",
+      "need": "What was difficult or missing at the start, and how that was known.",
+      "why": "The reason for the work has to rest on evidence, kept separate from what someone asked for.",
+      "evidence": "The person's statements of the problem; inventories, counts and audits made before design work.",
+      "basis": "case-study-templates/261123-1910-2027-ux-case-study-structure.md §2"
+    },
+    {
+      "id": "R07",
+      "section": "Problem and intended change",
+      "level": "must",
+      "need": "The change the work was meant to bring about, and the assumptions that remained.",
+      "why": "A hiring manager quoted in the structure guide asks candidates to name the change they intended to create.",
+      "evidence": "Stated goals, success conditions and audiences in requests, briefs and proposals.",
+      "basis": "case-study-templates/261123-1910-2027-ux-case-study-structure.md §2"
+    },
+    {
+      "id": "R08",
+      "section": "Scope and constraints",
+      "level": "must",
+      "need": "What the author owned, decided and produced; what the author recommended; what others, including AI agents, did.",
+      "why": "Reviewers separate leading from contributing. With AI in the work, they also separate direction and judgment from generation.",
+      "evidence": "Instructions, corrections and approvals by the person; outputs attributed to agents.",
+      "basis": "case-study-templates/261123-1910-2027-ux-case-study-structure.md §3; evidence-capture/261123-1634-principal-designer-portfolio-template-system.md T2, T5"
+    },
+    {
+      "id": "R09",
+      "section": "Scope and constraints",
+      "level": "must",
+      "need": "The constraints that changed real choices: confidentiality, scale, tools, time, cost, rules the work had to follow.",
+      "why": "Constraints show the difficulty of the problem beyond its visible output.",
+      "evidence": "Rules and limits stated in requests, briefs and instruction files; refusals and blocked actions.",
+      "basis": "case-study-templates/261123-1910-2027-ux-case-study-structure.md §3; evidence-capture/261123-1634-principal-designer-portfolio-template-system.md T2"
+    },
+    {
+      "id": "R10",
+      "section": "Key decisions",
+      "level": "must",
+      "need": "At least two consequential decisions, each with its question, the evidence available, the alternatives actually considered, the choice, the trade-off and who decided.",
+      "why": "Decisions and their reasons are what the hiring sources ask for in place of a process recital. The portfolio audit sets two substantive decisions as a launch gate.",
+      "evidence": "A proposal, the alternatives on record, the person's choice and the change that followed, each with a locator.",
+      "basis": "case-study-templates/261123-1910-2027-ux-case-study-structure.md §4; portfolio-plan/261123-1402-portfolio-audit-and-2027-hiring-plan.md Launch gate"
+    },
+    {
+      "id": "R11",
+      "section": "Key decisions",
+      "level": "must",
+      "need": "Any reversals, disagreements and corrections the record holds: where direction changed and what caused it. When the record holds none, the requirement is met; none is invented or inflated.",
+      "why": "A changed mind with a stated cause is stronger evidence of judgment than a smooth account, and reviewers distrust accounts with no friction.",
+      "evidence": "The person's corrections; a later decision that undoes an earlier one; the record of both.",
+      "basis": "evidence-capture/261123-1634-principal-designer-portfolio-template-system.md T5; evidence-capture/261123-1910-agy-imported-log-portfolio-evidence-workflow.md §4"
+    },
+    {
+      "id": "R12",
+      "section": "Key decisions",
+      "level": "helpful",
+      "need": "One piece of craft worth close inspection: a structure, rule, label or behavior, and how it changed through review.",
+      "why": "The recruiter accounts name craft as a screening criterion alongside reasoning.",
+      "evidence": "Before and after versions of one artifact, with the reason for the change.",
+      "basis": "portfolio-research/261102-ux-portfolio-recruiter-evidence-corrected-final.md C012/C014; evidence-capture/261123-1634-principal-designer-portfolio-template-system.md T9"
+    },
+    {
+      "id": "R13",
+      "section": "AI contribution",
+      "level": "must",
+      "need": "The task given to AI and why; the setup, in a section of its own: each agent, skill, hook and rule with a direct role in the work, its configuration (model, instructions, tools, inputs, the constraints placed on it) and its part.",
+      "why": "A tool list is not an account of the work. Reviewers want the task, its inputs and its limits.",
+      "evidence": "Agent briefs and definitions; model names in the record; the person's instructions on method.",
+      "basis": "case-study-templates/261123-1910-2027-ux-case-study-structure.md §4 Integrate AI; evidence-capture/261123-1634-principal-designer-portfolio-template-system.md T6A"
+    },
+    {
+      "id": "R14",
+      "section": "AI contribution",
+      "level": "must",
+      "need": "What the author accepted, changed or rejected in AI output, and why.",
+      "why": "The structure guide cites a hiring-side author asking that AI-assisted work show personal thinking and refinement, not the generated artifact alone.",
+      "evidence": "An AI proposal or output followed by the person's acceptance, correction or rejection.",
+      "basis": "case-study-templates/261123-1910-2027-ux-case-study-structure.md §4; evidence-capture/261123-1634-principal-designer-portfolio-template-system.md T6B"
+    },
+    {
+      "id": "R15",
+      "section": "AI contribution",
+      "level": "must",
+      "need": "What was checked, how, by whom and with what result; and what stayed unchecked.",
+      "why": "An assistant saying it did something is not a result. Reviewers look for the check that stands behind a claim.",
+      "evidence": "Check scripts and their output; audits; independent reviewers; counts confirmed against an inventory.",
+      "basis": "evidence-capture/261123-1634-principal-designer-portfolio-template-system.md T6B; evidence-capture/261123-1910-agy-imported-log-portfolio-evidence-workflow.md §3"
+    },
+    {
+      "id": "R16",
+      "section": "AI contribution",
+      "level": "must",
+      "need": "Any failure or misleading output from AI that the record holds, and the recovery. When the record holds none, the requirement is met; none is invented or inflated.",
+      "why": "A flawless account of AI work reads as inexperience. How a failure was caught and handled shows the author's standards.",
+      "evidence": "An error, a wrong or unsupported output, a failed run, and what the person or the system did next.",
+      "basis": "evidence-capture/261123-1634-principal-designer-portfolio-template-system.md T6B; portfolio-plan/261123-1402-portfolio-audit-and-2027-hiring-plan.md §4"
+    },
+    {
+      "id": "R17",
+      "section": "AI contribution",
+      "level": "must",
+      "need": "What stayed human-led, and whether the work is AI used in design work, the design of an AI product, or both.",
+      "why": "The two meanings of AI relevance need different proof, and the portfolio audit asks that the case say which it shows.",
+      "evidence": "Decisions reserved to the person; rules that stop agents deciding; the nature of the thing designed.",
+      "basis": "portfolio-plan/261123-1402-portfolio-audit-and-2027-hiring-plan.md §4; evidence-capture/261123-1634-principal-designer-portfolio-template-system.md T7, T10"
+    },
+    {
+      "id": "R18",
+      "section": "AI contribution",
+      "level": "helpful",
+      "need": "Effort and cost, including review, correction and rework. No saving is claimed without a baseline.",
+      "why": "Speed claims without a comparison are the unsupported numbers reviewers discount.",
+      "evidence": "Recorded time spans, token and cost figures, counts of corrections and failed calls, with their source.",
+      "basis": "evidence-capture/261123-1634-principal-designer-portfolio-template-system.md T8"
+    },
+    {
+      "id": "R19",
+      "section": "Evaluation and result",
+      "level": "must",
+      "need": "Any evaluation the work had: what was evaluated, by what method, involving whom or what, and what was observed. When the work had none, the requirement is met; none is invented.",
+      "why": "Reviewers ask how a finding was reached. Evaluation without human participants has to be named as such.",
+      "evidence": "Audit reports, reviewer comparisons, test runs and their findings.",
+      "basis": "case-study-templates/261123-1910-2027-ux-case-study-structure.md §5"
+    },
+    {
+      "id": "R20",
+      "section": "Evaluation and result",
+      "level": "must",
+      "need": "What was delivered and its actual state, with output, evaluation result, outcome, intended benefit and unknown kept apart.",
+      "why": "Delivery is not proof of benefit. The hiring sources prefer an honest limit to a manufactured metric.",
+      "evidence": "Final files and commits on record; later use of the result; an explicit list of what was not measured.",
+      "basis": "case-study-templates/261123-1910-2027-ux-case-study-structure.md §5; portfolio-research/261102-ux-portfolio-recruiter-evidence-corrected-final.md C011"
+    },
+    {
+      "id": "R21",
+      "section": "Limits and next step",
+      "level": "must",
+      "need": "What remains unresolved, what the evidence taught, and the next check, in an appendix the page reads whole without.",
+      "why": "A specific, evidence-based close is asked for in place of a generic lesson.",
+      "evidence": "Open items, deferred decisions and known flaws on record at the end of the work.",
+      "basis": "case-study-templates/261123-1910-2027-ux-case-study-structure.md §6"
+    },
+    {
+      "id": "R22",
+      "section": "Publication safety",
+      "level": "must",
+      "need": "The disclosure status of every name, artifact and detail the case study would show.",
+      "why": "The portfolio audit puts publication safety before presentation, and the recruiter report states that a reviewer's preference does not authorize disclosure.",
+      "evidence": "The author's ruling on each withheld term and artifact; the project's withheld-terms list.",
+      "basis": "portfolio-plan/261123-1402-portfolio-audit-and-2027-hiring-plan.md §2; portfolio-research/261102-ux-portfolio-recruiter-evidence-corrected-final.md C008"
+    },
+    {
+      "id": "R23",
+      "section": "Publication safety",
+      "level": "must",
+      "need": "The author's confirmation of role, dates and each claim the case study makes.",
+      "why": "Evidence extracted by an agent is a lead. Summary text cannot serve as its own verification.",
+      "evidence": "A dated author note that confirms or corrects the claims register.",
+      "basis": "portfolio-plan/261123-1402-portfolio-audit-and-2027-hiring-plan.md §2; evidence-capture/261123-1910-agy-imported-log-portfolio-evidence-workflow.md §5"
+    }
+  ]
+}

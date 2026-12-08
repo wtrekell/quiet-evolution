@@ -1,0 +1,13 @@
+{
+  "name": "reference-review-markup",
+  "terms": [
+    "review-markup"
+  ],
+  "paths": [
+    "*/references/review-markup.md"
+  ],
+  "exclude": [
+    "*/_displaced/*",
+    "*/.sessions/*"
+  ]
+}

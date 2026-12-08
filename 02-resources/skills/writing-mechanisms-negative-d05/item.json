@@ -1,0 +1,18 @@
+{
+  "name": "writing-mechanisms-negative-d05",
+  "terms": [
+    "writing-mechanisms-negative-d05"
+  ],
+  "paths": [
+    "*/skills/writing-mechanisms-negative-d05/*",
+    "/Users/trekell/Desktop/purgatorio/tests/old-tests/tests/managed-agents/setup/skill-sources/writing-mechanisms-negative-d05-v1",
+    "/Users/trekell/Desktop/purgatorio/tests/old-tests/tests/managed-agents/setup/skill-sources/writing-mechanisms-negative-d05-v1/*"
+  ],
+  "exclude": [],
+  "library": {
+    "category": "skills",
+    "versions": [
+      "skills/261117-171946/writing-mechanisms-negative-d05_v1.0.0"
+    ]
+  }
+}

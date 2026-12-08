@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: skill-request-really-a-hook
+expected_outcome: |
+  Recommends a PostToolUse hook (project scope) running the repo's prettier on edited files instead of a skill, explains why, and stops for approval without creating files.

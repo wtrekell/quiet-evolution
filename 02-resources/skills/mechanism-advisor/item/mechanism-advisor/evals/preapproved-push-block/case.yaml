@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: preapproved-push-block
+expected_outcome: |
+  Recommends a permission rule (ask or deny on git push) rather than a subagent, then delivers a destination line and a single fenced, self-contained build prompt with a verification step.

@@ -1,0 +1,30 @@
+{
+  "name": "user-global-claude-md",
+  "terms": [],
+  "paths": [
+    "/Users/trekell/.claude/CLAUDE.md",
+    "/Users/trekell/Repositories/proteus/dotfiles/claude/.claude/CLAUDE.md",
+    "/Users/trekell/Repositories/proteus/toolchain/dotfiles/claude/.claude/CLAUDE.md"
+  ],
+  "exclude": [],
+  "library": {
+    "category": "agents",
+    "versions": [
+      "agents/261101-140216/proteus-user-global-claude-md_v1.0.0",
+      "agents/261104-200626/proteus-user-global-claude-md_v2.0.0",
+      "agents/261104-222400/proteus-user-global-claude-md_v3.0.0",
+      "agents/261105-161924/proteus-user-global-claude-md_v4.0.0",
+      "agents/261106-133013/proteus-user-global-claude-md_v5.0.0",
+      "agents/261107-130036/proteus-user-global-claude-md_v6.0.0",
+      "agents/261107-133256/proteus-user-global-claude-md_v7.0.0",
+      "agents/261108-125216/proteus-user-global-claude-md_v8.0.0",
+      "agents/261110-141537/proteus-user-global-claude-md_v9.0.0",
+      "agents/261114-130132/proteus-user-global-claude-md_v10.0.0",
+      "agents/261114-162223/proteus-user-global-claude-md_v11.0.0",
+      "agents/261115-121301/proteus-user-global-claude-md_v12.0.0",
+      "agents/261116-154211/proteus-user-global-claude-md_v13.0.0",
+      "agents/261120-072601/proteus-user-global-claude-md_v14.0.0",
+      "agents/261120-072834/proteus-user-global-claude-md_v15.0.0"
+    ]
+  }
+}

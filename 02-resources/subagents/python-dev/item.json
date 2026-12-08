@@ -1,0 +1,22 @@
+{
+  "name": "python-dev",
+  "terms": [
+    "python-dev"
+  ],
+  "paths": [
+    "*/agents/deep-thought-python-dev.md",
+    "/Users/trekell/Repositories/proteus/02-claude-code/cthulhu-deep/agents/deep-thought-python-dev.md",
+    "/Users/trekell/Repositories/proteus/02-claude-code/deep-thought/agents/deep-thought-python-dev.md",
+    "/Users/trekell/Repositories/proteus/toolchain/synced/deep-thought/claude-code/agents/deep-thought-python-dev.md"
+  ],
+  "exclude": [],
+  "library": {
+    "category": "agents",
+    "versions": [
+      "agents/261003-132714/proteus-cthulhu-deep-python-dev_v1.0.0",
+      "agents/261010-173306/solinari-dt-python-dev_v2.0.0",
+      "agents/261101-140216/proteus-deep-thought-python-dev_v3.0.0",
+      "agents/261106-102006/proteus-deep-thought-python-dev_v4.0.0"
+    ]
+  }
+}

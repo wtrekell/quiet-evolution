@@ -1,0 +1,19 @@
+{
+  "name": "process",
+  "terms": [],
+  "paths": [
+    "*/skills/process/*",
+    "/Users/trekell/.gemini/config/skills/process",
+    "/Users/trekell/.gemini/config/skills/process/*",
+    "/Users/trekell/Repositories/proteus/toolchain/dotfiles/gemini/.gemini/config/skills/process",
+    "/Users/trekell/Repositories/proteus/toolchain/dotfiles/gemini/.gemini/config/skills/process/*"
+  ],
+  "exclude": [],
+  "library": {
+    "category": "skills",
+    "versions": [
+      "skills/261110-141537/proteus-dotfiles-agy-process_v1.0.0",
+      "skills/261116-082011/proteus-dotfiles-agy-process_v2.0.0"
+    ]
+  }
+}

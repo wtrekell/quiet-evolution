@@ -1,0 +1,35 @@
+{
+  "name": "hook-format-on-edit",
+  "terms": [
+    "format-on-edit"
+  ],
+  "paths": [
+    "*/hooks/format-on-edit.py",
+    "*/hooks/test_format_on_edit.py",
+    "/Users/trekell/.claude/hooks/format-on-edit.py",
+    "/Users/trekell/.claude/hooks/test_format_on_edit.py",
+    "/Users/trekell/Repositories/marathon/tycho/claude-files/hooks/format-on-edit.py",
+    "/Users/trekell/Repositories/marathon/tycho/claude-files/hooks/test_format_on_edit.py",
+    "/Users/trekell/Repositories/proteus/dotfiles/claude/.claude/hooks/format-on-edit.py",
+    "/Users/trekell/Repositories/proteus/dotfiles/claude/.claude/hooks/test_format_on_edit.py",
+    "/Users/trekell/Repositories/proteus/toolchain/dotfiles/claude/.claude/hooks/format-on-edit.py",
+    "/Users/trekell/Repositories/proteus/toolchain/dotfiles/claude/.claude/hooks/test_format_on_edit.py",
+    "/Users/trekell/evolve/.claude/hooks/format-on-edit.py",
+    "/Users/trekell/evolve/.claude/hooks/test_format_on_edit.py"
+  ],
+  "exclude": [],
+  "library": {
+    "category": "hooks",
+    "versions": [
+      "hooks/261101-140216/proteus-dotfiles-hook-format-on-edit_v1.0.0",
+      "hooks/261101-200733/proteus-dotfiles-hook-format-on-edit_v2.0.0",
+      "hooks/261104-185140/proteus-dotfiles-hook-format-on-edit_v3.0.0",
+      "hooks/261112-150436/proteus-dotfiles-hook-format-on-edit_v4.0.0",
+      "hooks/261115-121301/proteus-dotfiles-hook-format-on-edit_v5.0.0",
+      "hooks/261126-102452/proteus-dotfiles-hook-format-on-edit_v6.0.0",
+      "hooks/261126-165447/evolve-hook-format-on-edit_v7.0.0",
+      "hooks/261129-142516/evolve-hook-format-on-edit_v8.0.0",
+      "hooks/261130-160611/marathon-tycho-hook-format-on-edit_v9.0.0"
+    ]
+  }
+}

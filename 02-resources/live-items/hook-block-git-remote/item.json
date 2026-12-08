@@ -1,0 +1,13 @@
+{
+  "name": "hook-block-git-remote",
+  "terms": [
+    "block-git-remote"
+  ],
+  "paths": [
+    "*/hooks/block-git-remote.py"
+  ],
+  "exclude": [
+    "*/_displaced/*",
+    "*/.sessions/*"
+  ]
+}

@@ -1,0 +1,1 @@
+{ "hooks": { "PreTooluse": [ { "matcher": "Bash", "hooks": [ { "type": "command", "command": "true" } ] } ] } }

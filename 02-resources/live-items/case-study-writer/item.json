@@ -1,0 +1,13 @@
+{
+  "name": "case-study-writer",
+  "terms": [
+    "case-study-writer"
+  ],
+  "paths": [
+    "*/agents/case-study-writer.md"
+  ],
+  "exclude": [
+    "*/_displaced/*",
+    "*/.sessions/*"
+  ]
+}

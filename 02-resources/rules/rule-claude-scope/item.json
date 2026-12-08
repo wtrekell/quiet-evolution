@@ -1,0 +1,22 @@
+{
+  "name": "rule-claude-scope",
+  "terms": [
+    "claude-scope"
+  ],
+  "paths": [
+    "*/rules/claude-scope.md",
+    "/Users/trekell/.claude/rules/claude-scope.md",
+    "/Users/trekell/Repositories/marathon/tycho/claude-files/rules/claude-scope.md",
+    "/Users/trekell/Repositories/proteus/toolchain/dotfiles/claude/.claude/rules/claude-scope.md",
+    "/Users/trekell/evolve/.claude/rules/claude-scope.md"
+  ],
+  "exclude": [],
+  "library": {
+    "category": "agents",
+    "versions": [
+      "agents/261105-161924/proteus-dotfiles-rule-claude-scope_v1.0.0",
+      "agents/261126-125809/evolve-rule-claude-scope_v2.0.0",
+      "agents/261130-160611/marathon-tycho-rule-claude-scope_v3.0.0"
+    ]
+  }
+}

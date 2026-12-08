@@ -1,0 +1,22 @@
+{
+  "name": "rule-model-routing",
+  "terms": [
+    "model-routing"
+  ],
+  "paths": [
+    "*/rules/model-routing.md",
+    "/Users/trekell/.claude/rules/model-routing.md",
+    "/Users/trekell/Repositories/marathon/tycho/claude-files/rules/model-routing.md",
+    "/Users/trekell/Repositories/proteus/toolchain/dotfiles/claude/.claude/rules/model-routing.md",
+    "/Users/trekell/evolve/.claude/rules/model-routing.md"
+  ],
+  "exclude": [],
+  "library": {
+    "category": "agents",
+    "versions": [
+      "agents/261110-141537/proteus-dotfiles-rule-model-routing_v1.0.0",
+      "agents/261129-081844/evolve-rule-model-routing_v2.0.0",
+      "agents/261130-160611/marathon-tycho-rule-model-routing_v3.0.0"
+    ]
+  }
+}

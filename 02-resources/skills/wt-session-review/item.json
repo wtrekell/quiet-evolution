@@ -1,0 +1,29 @@
+{
+  "name": "wt-session-review",
+  "terms": [
+    "wt-session-review"
+  ],
+  "paths": [
+    "*/skills/wt-session-review/*",
+    "/Users/trekell/Desktop/marathon/tycho/claude-files/skills/wt-session-review",
+    "/Users/trekell/Desktop/marathon/tycho/claude-files/skills/wt-session-review/*",
+    "/Users/trekell/Repositories/marathon/tycho/claude-files/skills/wt-session-review",
+    "/Users/trekell/Repositories/marathon/tycho/claude-files/skills/wt-session-review/*",
+    "/Users/trekell/evolve/.claude/skills/wt-session-review",
+    "/Users/trekell/evolve/.claude/skills/wt-session-review/*"
+  ],
+  "exclude": [],
+  "library": {
+    "category": "skills",
+    "versions": [
+      "skills/261126-092831/evolve-wt-session-review_v1.0.0",
+      "skills/261126-133552/evolve-wt-session-review_v2.0.0",
+      "skills/261126-170010/evolve-wt-session-review_v3.0.0",
+      "skills/261128-213747/evolve-wt-session-review_v4.0.0",
+      "skills/261129-081844/evolve-wt-session-review_v5.0.0",
+      "skills/261129-155944/evolve-wt-session-review_v6.0.0",
+      "skills/261130-101221/marathon-tycho-wt-session-review_v7.0.0",
+      "skills/261130-140915/marathon-tycho-wt-session-review_v8.0.0"
+    ]
+  }
+}

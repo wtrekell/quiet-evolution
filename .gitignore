@@ -10,19 +10,3 @@ Icon?
 *~
 .idea/
 .vscode/
-
-# Obsidian per-window UI state (churns constantly, not shared config)
-.obsidian/workspace.json
-
-# Plugin credentials — readwise-official stores a live API token in plain text
-.obsidian/plugins/readwise-official/data.json
-
-# Knowledge corpus — local to each machine, promoted to the beeblebrox hub
-# rather than synced through this repo
-brain/
-
-# Node toolchain — Prettier
-node_modules/
-
-# Vale style packages — synced from Packages in .vale.ini, not committed
-styles/

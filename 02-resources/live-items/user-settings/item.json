@@ -1,0 +1,14 @@
+{
+  "name": "user-settings",
+  "terms": [],
+  "paths": [
+    "/Users/trekell/.claude/settings.json",
+    "/Users/trekell/.claude/settings.local.json",
+    "*/claude-files/settings.json",
+    "*/dotfiles/claude/.claude/settings.json"
+  ],
+  "exclude": [
+    "*/_displaced/*",
+    "*/.sessions/*"
+  ]
+}

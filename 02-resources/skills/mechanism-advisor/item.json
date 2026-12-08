@@ -1,0 +1,31 @@
+{
+  "name": "mechanism-advisor",
+  "terms": [
+    "mechanism-advisor"
+  ],
+  "paths": [
+    "*/skills/mechanism-advisor/*",
+    "/Users/trekell/.claude/skills/mechanism-advisor",
+    "/Users/trekell/.claude/skills/mechanism-advisor/*",
+    "/Users/trekell/Desktop/purgatorio/tests/old-tests/article-work/antigravity/valhalla/topic-5/proteus-items/claude/skills/mechanism-advisor",
+    "/Users/trekell/Desktop/purgatorio/tests/old-tests/article-work/antigravity/valhalla/topic-5/proteus-items/claude/skills/mechanism-advisor/*",
+    "/Users/trekell/Repositories/proteus/dotfiles/claude/.claude/skills/mechanism-advisor",
+    "/Users/trekell/Repositories/proteus/dotfiles/claude/.claude/skills/mechanism-advisor/*",
+    "/Users/trekell/Repositories/proteus/toolchain/dotfiles/claude/.claude/skills/mechanism-advisor",
+    "/Users/trekell/Repositories/proteus/toolchain/dotfiles/claude/.claude/skills/mechanism-advisor/*",
+    "/Users/trekell/evolve/.claude/skills/mechanism-advisor",
+    "/Users/trekell/evolve/.claude/skills/mechanism-advisor/*"
+  ],
+  "exclude": [],
+  "library": {
+    "category": "skills",
+    "versions": [
+      "skills/261101-140216/proteus-dotfiles-mechanism-advisor_v1.0.0",
+      "skills/261101-203849/proteus-dotfiles-mechanism-advisor_v2.0.0",
+      "skills/261106-102006/proteus-dotfiles-mechanism-advisor_v3.0.0",
+      "skills/261112-081759/proteus-mechanism-advisor_v4.0.0",
+      "skills/261126-120832/evolve-mechanism-advisor_v5.0.0",
+      "skills/261129-081844/evolve-mechanism-advisor_v6.0.0"
+    ]
+  }
+}

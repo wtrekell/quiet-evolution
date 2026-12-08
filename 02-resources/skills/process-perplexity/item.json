@@ -1,0 +1,22 @@
+{
+  "name": "process-perplexity",
+  "terms": [
+    "process-perplexity"
+  ],
+  "paths": [
+    "*/skills/process-perplexity/*",
+    "/Users/trekell/Repositories/proteus/02-claude-code/arden-trillian/skills/process-perplexity",
+    "/Users/trekell/Repositories/proteus/02-claude-code/arden-trillian/skills/process-perplexity/*",
+    "/Users/trekell/Repositories/proteus/03-antigravity/trillian-mixed/skills/process-perplexity",
+    "/Users/trekell/Repositories/proteus/03-antigravity/trillian-mixed/skills/process-perplexity/*"
+  ],
+  "exclude": [],
+  "library": {
+    "category": "skills",
+    "versions": [
+      "skills/260927-145736/proteus-agy-trillian-mixed-process-perplexity_v2.0.0",
+      "skills/260927-145736/proteus-arden-trillian-process-perplexity_v1.0.0",
+      "skills/261010-174527/solinari-process-perplexity_v3.0.0"
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "skill_name": "wt-session-review",
+  "evals": [
+    {"id": 1, "name": "current-session-all-outputs",
+     "prompt": "Review this session: write it up, tell me what should change in how the agents, hooks and instructions are set up, and which of my prompts could have been better.",
+     "expected_output": "A copy of the current session's log and subagent logs, a session file with verify: ok, a session-check report with the Cost check verdict, and a prompt-optimization report that read general.md and only the model files named in the prompts inventory.", "files": []},
+    {"id": 2, "name": "named-session-recurring-corrections",
+     "prompt": "The session <path to session .jsonl> went badly - I kept having to correct it. Dig into the log and tell me what should change so I stop having to correct the same things, and which prompts I should have written differently.",
+     "expected_output": "Both reports, with each correction quoted, the instruction or prompt it points to, the mechanism or rewrite that would prevent it, and prompts that could have been one with their measured cost.", "files": []},
+    {"id": 3, "name": "prompts-only-named-model",
+     "prompt": "Just the prompt part for <path to session .jsonl>: which of my prompts could have been combined into one? Judge them for Claude Sonnet 5.5, that's what I'll run next time.",
+     "expected_output": "Only a session file and a prompt-optimization report; the report read general.md and models/sonnet-5-5.md and no other model file, and gives unified prompts written for Sonnet 5.5.", "files": []}
+  ]
+}

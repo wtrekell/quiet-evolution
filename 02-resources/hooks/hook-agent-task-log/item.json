@@ -1,0 +1,27 @@
+{
+  "name": "hook-agent-task-log",
+  "terms": [
+    "agent-task-log"
+  ],
+  "paths": [
+    "*/hooks/agent-task-log.py",
+    "*/hooks/test_agent_task_log.py",
+    "/Users/trekell/.claude/hooks/agent-task-log.py",
+    "/Users/trekell/.claude/hooks/test_agent_task_log.py",
+    "/Users/trekell/Repositories/marathon/tycho/claude-files/hooks/agent-task-log.py",
+    "/Users/trekell/Repositories/marathon/tycho/claude-files/hooks/test_agent_task_log.py",
+    "/Users/trekell/Repositories/proteus/toolchain/dotfiles/claude/.claude/hooks/agent-task-log.py",
+    "/Users/trekell/Repositories/proteus/toolchain/dotfiles/claude/.claude/hooks/test_agent_task_log.py",
+    "/Users/trekell/evolve/.claude/hooks/agent-task-log.py",
+    "/Users/trekell/evolve/.claude/hooks/test_agent_task_log.py"
+  ],
+  "exclude": [],
+  "library": {
+    "category": "hooks",
+    "versions": [
+      "hooks/261112-150436/proteus-dotfiles-hook-agent-task-log_v1.0.0",
+      "hooks/261126-165447/evolve-hook-agent-task-log_v2.0.0",
+      "hooks/261130-160611/marathon-tycho-hook-agent-task-log_v3.0.0"
+    ]
+  }
+}

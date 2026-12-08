@@ -1,0 +1,14 @@
+{
+  "name": "hook-verify-on-stop",
+  "terms": [
+    "verify-on-stop"
+  ],
+  "paths": [
+    "*/hooks/verify-on-stop.py",
+    "*/hooks/test_verify_on_stop.py"
+  ],
+  "exclude": [
+    "*/_displaced/*",
+    "*/.sessions/*"
+  ]
+}

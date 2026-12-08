@@ -1,0 +1,33 @@
+{
+  "name": "wt-session-clean",
+  "terms": [
+    "wt-session-clean"
+  ],
+  "paths": [
+    "*/skills/wt-session-clean/*",
+    "/Users/trekell/.claude/skills/wt-session-clean",
+    "/Users/trekell/.claude/skills/wt-session-clean/*",
+    "/Users/trekell/Repositories/azathoth/.claude/skills/wt-session-clean",
+    "/Users/trekell/Repositories/azathoth/.claude/skills/wt-session-clean/*",
+    "/Users/trekell/Repositories/proteus/00-new/user/skills/wt-session-clean",
+    "/Users/trekell/Repositories/proteus/00-new/user/skills/wt-session-clean/*",
+    "/Users/trekell/Repositories/proteus/03-antigravity/dotfiles/.gemini/config/skills/wt-session-clean",
+    "/Users/trekell/Repositories/proteus/03-antigravity/dotfiles/.gemini/config/skills/wt-session-clean/*",
+    "/Users/trekell/Repositories/proteus/dotfiles/claude/.claude/skills/wt-session-clean",
+    "/Users/trekell/Repositories/proteus/dotfiles/claude/.claude/skills/wt-session-clean/*",
+    "/Users/trekell/Repositories/proteus/toolchain/dotfiles/claude/.claude/skills/wt-session-clean",
+    "/Users/trekell/Repositories/proteus/toolchain/dotfiles/claude/.claude/skills/wt-session-clean/*"
+  ],
+  "exclude": [],
+  "library": {
+    "category": "skills",
+    "versions": [
+      "skills/261031-131325/proteus-wt-session-clean_v1.0.0",
+      "skills/261101-140216/proteus-dotfiles-wt-session-clean_v2.0.0",
+      "skills/261103-132356/proteus-agy-dotfiles-wt-session-clean_v3.0.0",
+      "skills/261105-161924/proteus-dotfiles-wt-session-clean_v4.0.0",
+      "skills/261114-130132/proteus-dotfiles-wt-session-clean_v5.0.0",
+      "skills/261117-155100/azathoth-wt-session-clean_v6.0.0"
+    ]
+  }
+}

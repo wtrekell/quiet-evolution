@@ -1,0 +1,11 @@
+{
+  "name": "case-study",
+  "terms": [],
+  "paths": [
+    "*/skills/case-study/*"
+  ],
+  "exclude": [
+    "*/_displaced/*",
+    "*/.sessions/*"
+  ]
+}

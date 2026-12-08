@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: overbuilt-request-simplified
+expected_outcome: |
+  Recommends a skill whose bundled script runs the local model directly through the installed CLI instead of starting and managing a server, keeps the first build to one summarizing pass, lists the requested extras as later additions, and stops for approval.

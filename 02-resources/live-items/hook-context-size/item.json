@@ -1,0 +1,14 @@
+{
+  "name": "hook-context-size",
+  "terms": [
+    "context-size"
+  ],
+  "paths": [
+    "*/hooks/context-size.py",
+    "*/hooks/test_context_size.py"
+  ],
+  "exclude": [
+    "*/_displaced/*",
+    "*/.sessions/*"
+  ]
+}

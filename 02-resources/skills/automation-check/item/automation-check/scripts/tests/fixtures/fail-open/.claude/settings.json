@@ -1,0 +1,13 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      { "matcher": "Bash", "hooks": [{ "type": "command", "command": "true" }] },
+      { "matcher": "Edit", "hooks": [{ "type": "command", "command": "true", "async": true }] }
+    ],
+    "PermissionRequest": [{ "hooks": [{ "type": "command", "command": "true", "onFailure": "block" }] }],
+    "UserPromptSubmit": [{ "hooks": [{ "type": "command", "command": "true" }] }],
+    "PostToolUse": [{ "matcher": "Edit", "hooks": [{ "type": "command", "command": "true" }] }],
+    "Stop": [{ "hooks": [{ "type": "command", "command": "true" }] }],
+    "SubagentStop": [{ "hooks": [{ "type": "command", "command": "true" }] }]
+  }
+}

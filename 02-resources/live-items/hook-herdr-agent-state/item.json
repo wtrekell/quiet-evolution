@@ -1,0 +1,13 @@
+{
+  "name": "hook-herdr-agent-state",
+  "terms": [
+    "herdr-agent-state"
+  ],
+  "paths": [
+    "*/hooks/herdr-agent-state.sh"
+  ],
+  "exclude": [
+    "*/_displaced/*",
+    "*/.sessions/*"
+  ]
+}

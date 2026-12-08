@@ -1,0 +1,14 @@
+{
+  "name": "hook-feedback-guard",
+  "terms": [
+    "feedback-guard"
+  ],
+  "paths": [
+    "*/hooks/feedback-guard.py",
+    "*/hooks/test_feedback_guard.py"
+  ],
+  "exclude": [
+    "*/_displaced/*",
+    "*/.sessions/*"
+  ]
+}

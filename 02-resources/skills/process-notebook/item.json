@@ -1,0 +1,25 @@
+{
+  "name": "process-notebook",
+  "terms": [
+    "process-notebook"
+  ],
+  "paths": [
+    "*/skills/process-notebook/*",
+    "/Users/trekell/Repositories/proteus/02-claude-code/arden-trillian/skills/process-notebook",
+    "/Users/trekell/Repositories/proteus/02-claude-code/arden-trillian/skills/process-notebook/*",
+    "/Users/trekell/Repositories/proteus/03-antigravity/global/skills/process-notebook",
+    "/Users/trekell/Repositories/proteus/03-antigravity/global/skills/process-notebook/*",
+    "/Users/trekell/Repositories/proteus/03-antigravity/trillian-mixed/skills/process-notebook",
+    "/Users/trekell/Repositories/proteus/03-antigravity/trillian-mixed/skills/process-notebook/*"
+  ],
+  "exclude": [],
+  "library": {
+    "category": "skills",
+    "versions": [
+      "skills/260927-145736/proteus-arden-trillian-process-notebook_v1.0.0",
+      "skills/260927-162852/proteus-agy-trillian-mixed-process-notebook_v2.0.0",
+      "skills/261008-125721/proteus-agy-global-process-notebook_v3.0.0",
+      "skills/261010-174452/solinari-process-notebook_v4.0.0"
+    ]
+  }
+}

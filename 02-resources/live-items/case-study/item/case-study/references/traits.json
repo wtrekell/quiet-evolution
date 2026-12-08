@@ -1,0 +1,167 @@
+{
+  "note": "How the author operates when working with AI: qualities of conduct a hiring reader looks for, each shown through behavior and never asserted. `support` is hiring (a hiring manager or recruiter says it first-hand), practice (practitioners, design leaders or a published framework say it) or reports (only research reports say it). A trait is shown by a claim about what the author did; a page never names a trait.",
+  "traits": [
+    {
+      "id": "T01",
+      "name": "Judgment on AI output",
+      "definition": "Decides what to accept, change or reject in AI output, and on what grounds.",
+      "shown_by": "A specific output the author rejected, overrode or changed, with the reason given at the time.",
+      "counter_signal": "Output accepted without a stated reason; generated but not steered.",
+      "support": "hiring",
+      "basis": "A hiring manager: \"The AI message is specifically to use it wisely and apply judgement.\" (reference/hiring-perspectives/06-reddit-ai-generated-portfolios.md). NN/g, State of UX 2026, on what is not easy to automate: \"Curated taste, research-informed contextual understanding, critical thinking, and careful judgment\". Anthropic AI Fluency framework: Discernment."
+    },
+    {
+      "id": "T02",
+      "name": "Verification and skepticism",
+      "definition": "Treats AI output as unverified and checks it against sources, data or people before relying on it.",
+      "shown_by": "A check the author required or ran, what it was checked against, what it found, and what stayed unchecked.",
+      "counter_signal": "An agent's statement that something was done, repeated as a result.",
+      "support": "practice",
+      "basis": "Deb Howell, principal AI designer, in Designlab (October 2026): \"Always verify against the source, since AI can hallucinate.\" Salesforce designers (May 2026): \"Someone must review, filter, and verify after it.\" Anthropic AI Fluency framework: Diligence. No hiring manager in reference/ says it in these words."
+    },
+    {
+      "id": "T03",
+      "name": "Framing before prompting",
+      "definition": "Settles the problem, the intent and what success means before involving AI.",
+      "shown_by": "The author stating the problem, the audience or the success measure before the first task was given, or stopping work to reframe it.",
+      "counter_signal": "The task defined by what the tool could produce.",
+      "support": "hiring",
+      "basis": "A reviewer of five years: \"I'd definitely feature the AI framing work, hiring teams are asking about exactly that right now\" (reference/hiring-perspectives/01-reddit-omerari-5-years-reviewing-portfolios.md). Jakob Nielsen: \"A prompt is not intent.\" (reference/ux-ai-practice-research/08-article-jakob-nielsen-artifact-to-intent.md)."
+    },
+    {
+      "id": "T04",
+      "name": "Choosing where AI belongs",
+      "definition": "Decides which work goes to AI and which stays with a person, and can say where AI was kept out and why.",
+      "shown_by": "A task the author kept from AI, limited, or took back, with the reason.",
+      "counter_signal": "AI applied to everything; a tool list.",
+      "support": "hiring",
+      "basis": "A recruiter's research into job postings: \"they want to have designers who make their own calls on where AI needs to be and where it does not\" (reference/hiring-perspectives/03-article-lena-kul-getting-hired-as-a-designer-in-2026.md). Designlab (October 2026): \"Saying where AI doesn't belong proves you can tell the difference.\" Anthropic AI Fluency framework: Delegation."
+    },
+    {
+      "id": "T05",
+      "name": "Direction",
+      "definition": "Directs the AI with deliberate inputs, context and constraints instead of prompting once and accepting.",
+      "shown_by": "A brief, rule or constraint the author set, what it was meant to prevent, and how the output changed with it.",
+      "counter_signal": "One prompt and its output shown as the work.",
+      "support": "practice",
+      "basis": "A portfolio reviewer: \"Don't care what they use to make it, but I expect them to steer it at the very least.\" (reference/hiring-perspectives/06-reddit-ai-generated-portfolios.md). Anthropic AI Fluency framework: Description."
+    },
+    {
+      "id": "T06",
+      "name": "Ownership",
+      "definition": "Keeps the decisions and answers for the result, including what an agent did on the author's behalf.",
+      "shown_by": "Who decided at each turning point, a decision the author took back from an agent, and the author answering for an outcome that went wrong.",
+      "counter_signal": "A decision made by accepting a recommendation unseen; \"we\" or \"the agent\" where the author should be.",
+      "support": "hiring",
+      "basis": "A reviewer of five years: \"Team work is normal, but I need to know which decisions were yours.\" (reference/hiring-perspectives/01-reddit-omerari-5-years-reviewing-portfolios.md). A designer at Intercom (March 2026): \"Otherwise you risk shipping things you do not fully understand.\" Anthropic AI Fluency framework: Diligence."
+    },
+    {
+      "id": "T07",
+      "name": "Honesty about AI's part and the limits",
+      "definition": "Says plainly what the AI did, what the author did, and what is unknown, unmeasured or unfinished.",
+      "shown_by": "Attribution a reader can check, a result stated with its limit, and nothing presented as measured that was not.",
+      "counter_signal": "A flawless account; a number with no baseline; AI use left out.",
+      "support": "hiring",
+      "basis": "A reviewer of five years: \"An honest qualitative outcome reads as more senior than an inflated metric.\" (reference/hiring-perspectives/01-reddit-omerari-5-years-reviewing-portfolios.md). ADPList (January 2026): \"those who can explain how they worked with it rather than around it tend to build more trust\"."
+    },
+    {
+      "id": "T08",
+      "name": "Reasoning in the open",
+      "definition": "Gives the reason for each call: what was on the table, what was ruled out, and what it cost.",
+      "shown_by": "The author's reason in their own words at the moment of the decision, with the alternative not taken.",
+      "counter_signal": "Activity shown and the reasoning hidden.",
+      "support": "hiring",
+      "basis": "A reviewer of five years: \"the write-up shows the activity and hides the reasoning\" (reference/hiring-perspectives/01-reddit-omerari-5-years-reviewing-portfolios.md)."
+    },
+    {
+      "id": "T09",
+      "name": "Handling AI failure",
+      "definition": "Notices when the AI got it wrong, finds why, and changes something so it does not recur.",
+      "shown_by": "A wrong, misleading or unsupported output, how it was caught, its cause, and the fix.",
+      "counter_signal": "No failure anywhere in the account.",
+      "support": "practice",
+      "basis": "ADPList portfolio checklist (August 2025): \"Screens or flows demonstrating how you handled AI mistakes with grace.\" Research reports in reference/portfolio-guidance/ list no mention of what the model got wrong as a red flag. No hiring manager in reference/ says it first-hand."
+    },
+    {
+      "id": "T10",
+      "name": "Knowledge the AI lacked",
+      "definition": "Applies knowledge of the domain, the history, the people or the constraints that the AI could not have.",
+      "shown_by": "A correction or a ruling that rests on what only the author knew, and what it changed.",
+      "counter_signal": "Nothing in the account that needed the author in particular.",
+      "support": "practice",
+      "basis": "Salesforce designers (May 2026): \"expert judgment and experience applied on top transforms it into something a client trusts.\" A practitioner in reference/hiring-perspectives/04-reddit-product-designers-adapting-portfolio-ai-era.md: \"it proves you have experience navigating messy human constraints\"."
+    },
+    {
+      "id": "T11",
+      "name": "Taste and quality bar",
+      "definition": "Holds the result to a standard above acceptable AI output and can say why it is right.",
+      "shown_by": "An acceptable-looking output the author raised or replaced, with the criterion, and the before and after.",
+      "counter_signal": "Polished output with no sign of a standard applied. Contested: Jakob Nielsen argues \"Taste will be AI's domain. Opinion will be human.\"",
+      "support": "hiring",
+      "basis": "A recruiter: \"Having a strong skillset and a taste wont go anywhere.\" (reference/hiring-perspectives/03-article-lena-kul-getting-hired-as-a-designer-in-2026.md). Figma (February 2026): \"When anyone can make things, teams need designers who will raise the bar higher and push their craft further.\""
+    },
+    {
+      "id": "T12",
+      "name": "The user and the outcome at the center",
+      "definition": "Judges AI-assisted work by whether it fits the people it is for and whether it worked for them.",
+      "shown_by": "Evidence from the people the work serves, or the author measuring the work against their need.",
+      "counter_signal": "Volume of output presented as the result.",
+      "support": "hiring",
+      "basis": "A hiring manager: \"I'm not looking for an AI jockey who churns out generic work that doesn't fit the user and business needs.\" (reference/hiring-perspectives/06-reddit-ai-generated-portfolios.md). Salesforce designers (May 2026): \"Teams will need to evaluate not how much was made, but how much it mattered.\""
+    },
+    {
+      "id": "T13",
+      "name": "Learning and adapting the method",
+      "definition": "Changes how they work with AI from what the work taught them, and can say what changed and why.",
+      "shown_by": "The earlier approach, what went wrong or was learned, and the changed approach.",
+      "counter_signal": "The same method from start to finish despite failures.",
+      "support": "hiring",
+      "basis": "A recruiter: \"Experiment with AI tools hands-on instead of doom-scrolling about them.\" (reference/hiring-perspectives/03-article-lena-kul-getting-hired-as-a-designer-in-2026.md). A hiring manager, Tanya Rao (April 2025): \"Look for fluency, not fear. Curiosity, not complacency.\""
+    },
+    {
+      "id": "T14",
+      "name": "Systems thinking and reusable method",
+      "definition": "Works on the rules, the structure and the repeatable method, not on one output at a time.",
+      "shown_by": "A rule, check or reusable set of instructions the author had built, and its use beyond the first occasion.",
+      "counter_signal": "One-off prompting presented as a method.",
+      "support": "practice",
+      "basis": "A designer at Intercom (March 2026): \"One-time engineering setup, permanent payoff.\" A practitioner in reference/hiring-perspectives/05-reddit-great-portfolio-examples-referencing-ai.md contrasts writing a reusable skill with naive prompting. No hiring manager in reference/ says it first-hand."
+    },
+    {
+      "id": "T15",
+      "name": "Calibrated trust",
+      "definition": "Gives the AI more or less autonomy according to evidence and risk, and knows where to stop it.",
+      "shown_by": "A point where the author required review before the agent went on, or widened or narrowed what an agent could do, with the reason.",
+      "counter_signal": "Rubber-stamping, or reviewing everything equally.",
+      "support": "reports",
+      "basis": "Jakob Nielsen on directing agents: \"where to tell it to proceed and when to stop it\" (reference/ux-ai-practice-research/08-article-jakob-nielsen-artifact-to-intent.md). Otherwise research reports in reference/portfolio-guidance/ only."
+    },
+    {
+      "id": "T16",
+      "name": "Care with data",
+      "definition": "Controls what confidential or personal material goes into AI tools and what is published.",
+      "shown_by": "A decision about what could be sent to a model or made public, who approved it, and what was held back.",
+      "counter_signal": "Confidential material in a prompt or on the page with no decision recorded.",
+      "support": "practice",
+      "basis": "ADPList portfolio checklist (August 2025): \"Ethical trade-off discussions (privacy vs. personalization, accuracy vs. speed).\" Anthropic AI Fluency framework: Diligence. Hiring managers in reference/ speak of confidentiality agreements, not of data handling in AI tools."
+    },
+    {
+      "id": "T17",
+      "name": "Working with people on AI work",
+      "definition": "Brings other people along: explains the AI's part, takes their challenge, and influences what they do.",
+      "shown_by": "Another person reviewing, disputing or adopting the AI-assisted work, and what the author did about it.",
+      "counter_signal": "No other person anywhere in the account.",
+      "support": "hiring",
+      "basis": "A recruiter on what companies ask for: \"people who can influence engineering and product rather than just deliver screens\" (reference/hiring-perspectives/03-article-lena-kul-getting-hired-as-a-designer-in-2026.md)."
+    },
+    {
+      "id": "T18",
+      "name": "Awareness of cost and effort",
+      "definition": "Counts the review, correction and rework that AI adds, not only what it saves.",
+      "shown_by": "The author stopping or changing work for its cost, or stating effort including rework, with no saving claimed without a baseline.",
+      "counter_signal": "A time-saved or speed claim with no baseline. Raw speed alone is a contested signal in reference/.",
+      "support": "reports",
+      "basis": "A research brief in reference/ux-ai-practice-research/: \"Measure verification and correction cost, not only speed.\" No hiring source found says it."
+    }
+  ]
+}

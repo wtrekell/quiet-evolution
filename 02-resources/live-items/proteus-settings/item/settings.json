@@ -1,0 +1,32 @@
+{
+  "claudeMdExcludes": ["**/toolchain/dotfiles/claude/.claude/CLAUDE.md"],
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 -I \"$CLAUDE_PROJECT_DIR/.claude/hooks/block-git-remote.py\"",
+            "timeout": 10
+          },
+          {
+            "type": "command",
+            "command": "python3 -I \"$CLAUDE_PROJECT_DIR/.claude/hooks/stay-in-proteus.py\"",
+            "timeout": 10
+          }
+        ]
+      },
+      {
+        "matcher": "^(Write|Edit|MultiEdit|NotebookEdit|Agent|Task|Workflow)$|^mcp__",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 -I \"$CLAUDE_PROJECT_DIR/.claude/hooks/stay-in-proteus.py\"",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

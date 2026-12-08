@@ -1,0 +1,29 @@
+{
+  "name": "ia-proposal",
+  "terms": [
+    "ia-proposal"
+  ],
+  "paths": [
+    "*/skills/ia-proposal/*",
+    "/Users/trekell/.claude/skills/ia-proposal",
+    "/Users/trekell/.claude/skills/ia-proposal/*",
+    "/Users/trekell/Repositories/proteus/toolchain/dotfiles/claude/.claude/skills/ia-proposal",
+    "/Users/trekell/Repositories/proteus/toolchain/dotfiles/claude/.claude/skills/ia-proposal/*",
+    "/Users/trekell/evolve/.claude/skills/ia-proposal",
+    "/Users/trekell/evolve/.claude/skills/ia-proposal/*"
+  ],
+  "exclude": [],
+  "library": {
+    "category": "skills",
+    "versions": [
+      "skills/261106-102006/proteus-dotfiles-ia-proposal_v1.0.0",
+      "skills/261106-133013/proteus-dotfiles-ia-proposal_v2.0.0",
+      "skills/261108-125216/proteus-dotfiles-ia-proposal_v3.0.0",
+      "skills/261110-141537/proteus-dotfiles-ia-proposal_v4.0.0",
+      "skills/261114-130132/proteus-dotfiles-ia-proposal_v5.0.0",
+      "skills/261125-170412/proteus-dotfiles-ia-proposal_v6.0.0",
+      "skills/261126-092831/evolve-ia-proposal_v7.0.0",
+      "skills/261128-213747/evolve-ia-proposal_v8.0.0"
+    ]
+  }
+}

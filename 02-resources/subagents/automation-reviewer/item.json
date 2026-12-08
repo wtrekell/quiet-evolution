@@ -1,0 +1,24 @@
+{
+  "name": "automation-reviewer",
+  "terms": [
+    "automation-reviewer"
+  ],
+  "paths": [
+    "*/agents/automation-reviewer.md",
+    "/Users/trekell/.claude/agents/automation-reviewer.md",
+    "/Users/trekell/Repositories/proteus/dotfiles/claude/.claude/agents/automation-reviewer.md",
+    "/Users/trekell/Repositories/proteus/toolchain/dotfiles/claude/.claude/agents/automation-reviewer.md",
+    "/Users/trekell/evolve/.claude/agents/automation-reviewer.md"
+  ],
+  "exclude": [],
+  "library": {
+    "category": "agents",
+    "versions": [
+      "agents/261101-140216/proteus-dotfiles-automation-reviewer_v1.0.0",
+      "agents/261101-203849/proteus-dotfiles-automation-reviewer_v2.0.0",
+      "agents/261106-102006/proteus-dotfiles-automation-reviewer_v3.0.0",
+      "agents/261110-141537/proteus-dotfiles-automation-reviewer_v4.0.0",
+      "agents/261126-092831/evolve-automation-reviewer_v5.0.0"
+    ]
+  }
+}
