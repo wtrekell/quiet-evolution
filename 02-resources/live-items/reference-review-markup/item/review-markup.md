@@ -10,12 +10,12 @@ The owner marks passages for review, and agents answer them, with Obsidian highl
 
 | Color | Marker | Meaning |
 | --- | --- | --- |
-| Purple | `==🟣 …==` | The owner's input, which is both protected and how the owner comments on documentation. It holds a comment, a question, a requested change, a decision, or content the owner added or changed. It is kept to inform portfolio case studies and further audits and reviews. Do not alter it unless the owner explicitly instructs it. An instruction to alter the file that holds the passage is not an instruction to alter the passage. |
-| Green | `==🟢 …==` | An agent's answer to a purple passage or to a user note. It is protected like purple, for the same reasons: together they document the discourse. |
 | Red | `==🔴 …==` | Critical severity, or three overlapping review issues. See [[#Red, orange and yellow]]. |
 | Orange | `==🟠 …==` | High severity, or two overlapping review issues. See [[#Red, orange and yellow]]. |
 | Yellow | `==🟡 …==` | Medium severity, or one review issue. See [[#Red, orange and yellow]]. |
+| Green | `==🟢 …==` | An agent's answer to a purple passage or to a user note. It is protected like purple, for the same reasons: together they document the discourse. |
 | Blue | `==🔵 …==` | To be defined. |
+| Purple | `==🟣 …==` | The owner's input, which is both protected and how the owner comments on documentation. It holds a comment, a question, a requested change, a decision, or content the owner added or changed. It is kept to inform portfolio case studies and further audits and reviews. Do not alter it unless the owner explicitly instructs it. An instruction to alter the file that holds the passage is not an instruction to alter the passage. |
 
 ## Red, orange and yellow
 
